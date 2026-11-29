@@ -1,0 +1,1880 @@
+{
+ "lessons": [
+  {
+   "id": "tac-fork",
+   "topic": "tactics",
+   "level": 2,
+   "order": 1,
+   "title": {
+    "ar": "الشوكة",
+    "fr": "La fourchette",
+    "en": "The fork"
+   },
+   "summary": {
+    "ar": "قطعة واحدة تهاجم قطعتين في الوقت نفسه.",
+    "fr": "Une pièce attaque deux pièces en même temps."
+   },
+   "steps": [
+    {
+     "fen": "q3k3/8/8/3N4/8/8/PPP5/4K3 w - - 0 1",
+     "text": {
+      "ar": "الشوكة: قطعة تهاجم هدفين معًا، والخصم لا يستطيع إنقاذ الاثنين. الحصان أخطر قطعة في هذا النوع من الهجمات.",
+      "fr": "La fourchette : une pièce attaque deux cibles à la fois et l’adversaire ne peut pas sauver les deux. Le cavalier en est le spécialiste."
+     }
+    },
+    {
+     "fen": "q3k3/8/8/3N4/8/8/PPP5/4K3 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Nc7+",
+      "Kd8",
+      "Nxa8"
+     ],
+     "notes": [
+      {
+       "ar": "الحصان يذهب إلى c7 مع كش للملك ويهاجم الوزير على a8 في الوقت نفسه.",
+       "fr": "Le cavalier va en c7 : échec au roi ET attaque de la dame en a8."
+      },
+      {
+       "ar": "الملك يجب أن يتحرك (الكش أولًا).",
+       "fr": "Le roi doit bouger (l’échec passe en premier)."
+      },
+      {
+       "ar": "الحصان يأكل الوزير. ربح الأبيض وزيرًا كاملًا!",
+       "fr": "Le cavalier prend la dame : les Blancs gagnent une dame entière !"
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "q3k3/8/8/3N4/8/8/PPP5/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "جد الشوكة: نقلة تعمل كش وتهاجم الوزير.",
+      "fr": "Trouve la fourchette : un coup qui donne échec et attaque la dame."
+     },
+     "hint": {
+      "ar": "الحصان يقفز إلى مربع يهاجم الملك والوزير معًا.",
+      "fr": "Le cavalier saute sur une case qui attaque le roi et la dame."
+     },
+     "why": {
+      "ar": "Nc7+ شوكة ملكية: كش على e8 وتهديد a8.",
+      "fr": "Cc7+ est une fourchette royale : échec en e8 et menace sur a8."
+     },
+     "line": [
+      "Nc7+",
+      "Kd8",
+      "Nxa8"
+     ],
+     "accept": [
+      "Nc7+"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما هي الشوكة؟",
+      "fr": "Qu’est-ce qu’une fourchette ?"
+     },
+     "options": [
+      {
+       "ar": "قطعة تهاجم قطعتين معًا",
+       "fr": "Une pièce qui attaque deux pièces à la fois"
+      },
+      {
+       "ar": "قطعة تحمي قطعتين",
+       "fr": "Une pièce qui en protège deux"
+      },
+      {
+       "ar": "تبادل قطع",
+       "fr": "Un échange de pièces"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الشوكة = هجوم مزدوج بقطعة واحدة.",
+      "fr": "Fourchette = double attaque avec une seule pièce."
+     }
+    },
+    {
+     "q": {
+      "ar": "لماذا تنجح الشوكة هنا؟",
+      "fr": "Pourquoi la fourchette réussit-elle ici ?"
+     },
+     "options": [
+      {
+       "ar": "لأن الملك مجبر على الرد على الكش",
+       "fr": "Car le roi doit répondre à l’échec"
+      },
+      {
+       "ar": "لأن الوزير محمي",
+       "fr": "Car la dame est protégée"
+      },
+      {
+       "ar": "لأن الحصان لا يؤكل",
+       "fr": "Car le cavalier est imprenable"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الكش يفرض الرد، فيضيع الوزير.",
+      "fr": "L’échec impose la réponse, et la dame tombe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-pin",
+   "topic": "tactics",
+   "level": 2,
+   "order": 2,
+   "title": {
+    "ar": "التثبيت",
+    "fr": "Le clouage",
+    "en": "The pin"
+   },
+   "summary": {
+    "ar": "قطعة لا تستطيع التحرك لأنها تحمي ما وراءها.",
+    "fr": "Une pièce ne peut pas bouger car elle protège ce qui est derrière."
+   },
+   "steps": [
+    {
+     "fen": "4k3/4n3/8/8/8/8/8/2B1R1K1 w - - 0 1",
+     "text": {
+      "ar": "القطعة المثبّتة لا تستطيع التحرك دون كشف قطعة أثمن خلفها (غالبًا الملك). نهاجمها مرة ثانية لنربحها.",
+      "fr": "Une pièce clouée ne peut pas bouger sans exposer une pièce plus précieuse derrière elle (souvent le roi). On l’attaque une 2e fois pour la gagner."
+     }
+    },
+    {
+     "fen": "4k3/4n3/8/8/8/8/8/2B1R1K1 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Ba3"
+     ],
+     "notes": [
+      {
+       "ar": "الحصان e7 مثبّت أصلًا بالرخ على الملك. الفيل يهاجمه الآن للمرة الثانية.",
+       "fr": "Le cavalier e7 est déjà cloué par la tour contre le roi. Le fou l’attaque maintenant une 2e fois."
+      }
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "4k3/4n3/8/8/8/8/8/2B1R1K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "هاجم الحصان المثبّت بالفيل.",
+      "fr": "Attaque le cavalier cloué avec le fou."
+     },
+     "hint": {
+      "ar": "الفيل يستطيع الوصول إلى قطر يمر بـ e7.",
+      "fr": "Le fou peut aller sur une diagonale qui passe par e7."
+     },
+     "why": {
+      "ar": "الحصان لا يتحرك (مثبّت) ولا يمكن حمايته بسهولة، فهو ضائع.",
+      "fr": "Le cavalier ne peut pas bouger (cloué) et se défend mal : il est perdu."
+     },
+     "line": [
+      "Ba3"
+     ],
+     "accept": [
+      "Ba3",
+      "Bg5"
+     ],
+     "pinned": "e7"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "لماذا لا يستطيع الحصان e7 التحرك؟",
+      "fr": "Pourquoi le cavalier e7 ne peut-il pas bouger ?"
+     },
+     "options": [
+      {
+       "ar": "لأن الملك سيصبح في كش",
+       "fr": "Car le roi serait alors en échec"
+      },
+      {
+       "ar": "لأنه محاصر بالبيادق",
+       "fr": "Car il est bloqué par des pions"
+      },
+      {
+       "ar": "لأن دوره لم يحن",
+       "fr": "Car ce n’est pas son tour"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نقلة تكشف الملك غير قانونية.",
+      "fr": "Un coup qui expose son roi est illégal."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما أفضل طريقة لاستغلال قطعة مثبّتة؟",
+      "fr": "Comment exploiter une pièce clouée ?"
+     },
+     "options": [
+      {
+       "ar": "مهاجمتها مرة أخرى",
+       "fr": "L’attaquer une fois de plus"
+      },
+      {
+       "ar": "تجاهلها",
+       "fr": "L’ignorer"
+      },
+      {
+       "ar": "تبديل الملكين",
+       "fr": "Échanger les rois"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "القطعة المثبّتة لا تهرب؛ نهاجمها حتى نربحها.",
+      "fr": "Une pièce clouée ne peut pas fuir : on l’attaque pour la gagner."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-skewer",
+   "topic": "tactics",
+   "level": 2,
+   "order": 3,
+   "title": {
+    "ar": "السيخ",
+    "fr": "L’enfilade",
+    "en": "The skewer"
+   },
+   "summary": {
+    "ar": "هجوم على قطعة ثمينة تُجبرها على التحرك فتسقط التي خلفها.",
+    "fr": "On attaque une pièce de valeur : elle bouge et celle de derrière tombe."
+   },
+   "steps": [
+    {
+     "fen": "8/1q6/8/3k4/8/8/P3B3/4K3 w - - 0 1",
+     "text": {
+      "ar": "السيخ عكس التثبيت: القطعة الأثمن في المقدمة. تهرب، فتؤكل القطعة التي خلفها على الخط نفسه.",
+      "fr": "L’enfilade est l’inverse du clouage : la pièce la plus précieuse est devant. Elle s’écarte, et on prend celle qui est derrière sur la même ligne."
+     }
+    },
+    {
+     "fen": "8/1q6/8/3k4/8/8/P3B3/4K3 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Bf3+",
+      "Kd6",
+      "Bxb7"
+     ],
+     "notes": [
+      {
+       "ar": "كش بالفيل على القطر؛ الوزير الأسود ينتظر في نهاية القطر.",
+       "fr": "Échec du fou sur la diagonale ; la dame noire attend au bout de cette diagonale."
+      },
+      {
+       "ar": "الملك يغادر القطر.",
+       "fr": "Le roi quitte la diagonale."
+      },
+      {
+       "ar": "الفيل يأكل الوزير!",
+       "fr": "Le fou prend la dame !"
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "8/1q6/8/3k4/8/8/P3B3/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "اعمل كش يجبر الملك على ترك القطر ويكشف الوزير.",
+      "fr": "Donne un échec qui force le roi à quitter la ligne et laisse la dame."
+     },
+     "hint": {
+      "ar": "الفيل يذهب إلى القطر الذي يضم الملك والوزير.",
+      "fr": "Le fou va sur la diagonale du roi et de la dame."
+     },
+     "why": {
+      "ar": "Bf3+ يضع الملك والوزير على قطر واحد؛ الملك يتحرك فيسقط الوزير.",
+      "fr": "Bf3+ aligne le roi et la dame : le roi bouge, la dame tombe."
+     },
+     "line": [
+      "Bf3+",
+      "Kd6",
+      "Bxb7"
+     ],
+     "accept": [
+      "Bf3+"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "في السيخ، أي قطعة تكون في المقدمة؟",
+      "fr": "Dans une enfilade, quelle pièce est devant ?"
+     },
+     "options": [
+      {
+       "ar": "الأثمن",
+       "fr": "La plus précieuse"
+      },
+      {
+       "ar": "الأقل قيمة",
+       "fr": "La moins précieuse"
+      },
+      {
+       "ar": "لا فرق",
+       "fr": "Peu importe"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الأثمن في المقدمة (عكس التثبيت).",
+      "fr": "La plus précieuse est devant (contraire du clouage)."
+     }
+    },
+    {
+     "q": {
+      "ar": "أي قطع تقوم بالسيخ؟",
+      "fr": "Quelles pièces peuvent enfiler ?"
+     },
+     "options": [
+      {
+       "ar": "الفيل والرخ والوزير",
+       "fr": "Fou, tour et dame"
+      },
+      {
+       "ar": "الحصان فقط",
+       "fr": "Le cavalier seul"
+      },
+      {
+       "ar": "البيدق",
+       "fr": "Le pion"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "القطع الطويلة المدى فقط.",
+      "fr": "Seules les pièces à longue portée."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-discovered",
+   "topic": "tactics",
+   "level": 3,
+   "order": 4,
+   "title": {
+    "ar": "الهجوم المكشوف",
+    "fr": "L’attaque à la découverte",
+    "en": "Discovered attack"
+   },
+   "summary": {
+    "ar": "تحريك قطعة يكشف هجوم قطعة أخرى خلفها.",
+    "fr": "Un coup démasque l’attaque d’une autre pièce."
+   },
+   "steps": [
+    {
+     "fen": "7k/4q1pp/8/4N3/8/8/8/4R1K1 w - - 0 1",
+     "text": {
+      "ar": "نحرك قطعة كانت تحجب خط الرخ أو الفيل: القطعة المتحركة تهدد شيئًا، والقطعة المكشوفة تهدد شيئًا آخر. خصم واحد لا يتصدى للاثنين.",
+      "fr": "On déplace une pièce qui masquait la ligne d’une tour ou d’un fou : la pièce qui bouge menace quelque chose, la pièce démasquée aussi. L’adversaire ne peut pas tout parer."
+     }
+    },
+    {
+     "fen": "7k/4q1pp/8/4N3/8/8/8/4R1K1 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Ng6+",
+      "hxg6",
+      "Rxe7"
+     ],
+     "notes": [
+      {
+       "ar": "الحصان يعمل كش، ويكشف هجوم الرخ على الوزير e7.",
+       "fr": "Le cavalier donne échec et démasque la tour qui attaque la dame e7."
+      },
+      {
+       "ar": "الأسود يأكل الحصان، لكن...",
+       "fr": "Les Noirs prennent le cavalier, mais…"
+      },
+      {
+       "ar": "الرخ يأكل الوزير. ربح الأبيض الوزير مقابل حصان.",
+       "fr": "la tour prend la dame : les Blancs gagnent la dame pour un cavalier."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "7k/4q1pp/8/4N3/8/8/8/4R1K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "حرّك الحصان بكش ليكشف هجوم الرخ.",
+      "fr": "Déplace le cavalier avec échec pour démasquer la tour."
+     },
+     "hint": {
+      "ar": "الحصان يحجب عمود e.",
+      "fr": "Le cavalier masque la colonne e."
+     },
+     "why": {
+      "ar": "Ng6+ يكشف الرخ على e7: تهديدان في وقت واحد.",
+      "fr": "Cg6+ démasque la tour en e7 : deux menaces à la fois."
+     },
+     "line": [
+      "Ng6+",
+      "hxg6",
+      "Rxe7"
+     ],
+     "accept": [
+      "Ng6+"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما الذي يميز الهجوم المكشوف؟",
+      "fr": "Quelle est la clé de l’attaque à la découverte ?"
+     },
+     "options": [
+      {
+       "ar": "القطعة المتحركة تكشف خطًا لقطعة أخرى",
+       "fr": "La pièce qui bouge ouvre la ligne d’une autre"
+      },
+      {
+       "ar": "ضحية دائمة",
+       "fr": "Un sacrifice permanent"
+      },
+      {
+       "ar": "بيدق ممرّر",
+       "fr": "Un pion passé"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نتحرك بقطعة فنفتح خط قطعة ثانية.",
+      "fr": "On bouge une pièce pour ouvrir la ligne d’une seconde."
+     }
+    },
+    {
+     "q": {
+      "ar": "متى يكون الهجوم المكشوف أقوى؟",
+      "fr": "Quand est-elle la plus forte ?"
+     },
+     "options": [
+      {
+       "ar": "عندما تعطي القطعة المتحركة كشًا",
+       "fr": "Quand la pièce qui bouge donne échec"
+      },
+      {
+       "ar": "عندما لا يوجد ملك",
+       "fr": "Quand il n’y a pas de roi"
+      },
+      {
+       "ar": "في النهاية فقط",
+       "fr": "Seulement en finale"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الكش يفرض الرد فلا يتمكن الخصم من إنقاذ القطعة الأخرى.",
+      "fr": "L’échec impose la réponse : l’autre cible ne peut être sauvée."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-doublecheck",
+   "topic": "tactics",
+   "level": 3,
+   "order": 5,
+   "title": {
+    "ar": "الكش المزدوج",
+    "fr": "L’échec double",
+    "en": "Double check"
+   },
+   "summary": {
+    "ar": "قطعتان تعملان كش في نقلة واحدة: لا يوجد دفاع إلا بتحريك الملك.",
+    "fr": "Deux pièces donnent échec en un coup : seul le roi peut bouger."
+   },
+   "steps": [
+    {
+     "fen": "4k3/ppp2ppp/8/8/8/8/4B3/4R1K1 w - - 0 1",
+     "text": {
+      "ar": "في الكش المزدوج لا يمكن الاعتراض ولا الأكل، يجب تحريك الملك. لذلك هو سلاح قوي لكش مات.",
+      "fr": "En échec double, on ne peut ni interposer ni capturer : le roi doit bouger. C’est une arme redoutable pour mater."
+     }
+    },
+    {
+     "fen": "4k3/ppp2ppp/8/8/8/8/4B3/4R1K1 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Bb5+",
+      "Kd8",
+      "Re8#"
+     ],
+     "notes": [
+      {
+       "ar": "الفيل يترك عمود e (فيكشف الرخ) ويعمل كش بنفسه: كش مزدوج.",
+       "fr": "Le fou quitte la colonne e (démasque la tour) et donne échec lui-même : échec double."
+      },
+      {
+       "ar": "الملك يتحرك فقط.",
+       "fr": "Le roi n’a d’autre choix que de bouger."
+      },
+      {
+       "ar": "الرخ يعمل كش مات، والفيل يحميه.",
+       "fr": "La tour donne mat, protégée par le fou."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "4k3/ppp2ppp/8/8/8/8/4B3/4R1K1 w - - 0 1",
+     "goal": "doublecheck",
+     "prompt": {
+      "ar": "جد النقلة التي تعطي كشًا مزدوجًا.",
+      "fr": "Trouve le coup qui donne échec double."
+     },
+     "hint": {
+      "ar": "حرّك الفيل بحيث يعمل كش هو والرخ.",
+      "fr": "Déplace le fou pour que lui et la tour donnent échec."
+     },
+     "why": {
+      "ar": "Bb5+ كش من الفيل والرخ معًا.",
+      "fr": "Fb5+ : échec du fou et de la tour ensemble."
+     },
+     "line": [
+      "Bb5+",
+      "Kd8",
+      "Re8#"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "كيف نرد على كش مزدوج؟",
+      "fr": "Comment répondre à un échec double ?"
+     },
+     "options": [
+      {
+       "ar": "بتحريك الملك فقط",
+       "fr": "En déplaçant le roi seulement"
+      },
+      {
+       "ar": "بالاعتراض",
+       "fr": "En s’interposant"
+      },
+      {
+       "ar": "بأكل إحدى القطعتين",
+       "fr": "En prenant l’une des pièces"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا يمكن إيقاف قطعتين بنقلة واحدة.",
+      "fr": "On ne peut pas parer deux pièces en un coup."
+     }
+    },
+    {
+     "q": {
+      "ar": "كم قطعة تعمل كش في الكش المزدوج؟",
+      "fr": "Combien de pièces donnent échec ?"
+     },
+     "options": [
+      {
+       "ar": "اثنتان",
+       "fr": "Deux"
+      },
+      {
+       "ar": "واحدة",
+       "fr": "Une"
+      },
+      {
+       "ar": "ثلاث دائمًا",
+       "fr": "Toujours trois"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "اسمه مزدوج.",
+      "fr": "Le nom le dit : double."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-deflection",
+   "topic": "tactics",
+   "level": 3,
+   "order": 6,
+   "title": {
+    "ar": "الإبعاد",
+    "fr": "La déviation",
+    "en": "Deflection"
+   },
+   "summary": {
+    "ar": "نُبعد مدافعًا عن مهمته.",
+    "fr": "On détourne un défenseur de sa tâche."
+   },
+   "steps": [
+    {
+     "fen": "q5k1/5ppp/8/8/8/8/2Q2P1P/2R3K1 w - - 0 1",
+     "text": {
+      "ar": "نُجبر قطعة مدافعة على ترك مربع مهم، بتضحية أو بكش، فيصبح الهدف بلا حماية.",
+      "fr": "On force une pièce défensive à quitter une case clé, par un sacrifice ou un échec : la cible reste sans défense."
+     }
+    },
+    {
+     "fen": "q5k1/5ppp/8/8/8/8/2Q2P1P/2R3K1 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Qc8+",
+      "Qxc8",
+      "Rxc8#"
+     ],
+     "notes": [
+      {
+       "ar": "الوزير يضحي على c8 مع كش: الوزير الأسود يحرس الصف الأخير.",
+       "fr": "La dame se sacrifie en c8 avec échec : la dame noire garde la dernière rangée."
+      },
+      {
+       "ar": "الوزير الأسود مجبر على الأكل (وإلا كش مات).",
+       "fr": "La dame noire doit prendre (sinon mat)."
+      },
+      {
+       "ar": "الرخ يعمل كش مات على الصف الأخير الذي تخلى عنه الدفاع.",
+       "fr": "La tour mate sur la rangée abandonnée par le défenseur."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "q5k1/5ppp/8/8/8/8/2Q2P1P/2R3K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "اضحِّ بالوزير لإبعاد مدافع الصف الأخير.",
+      "fr": "Sacrifie la dame pour détourner le défenseur de la dernière rangée."
+     },
+     "hint": {
+      "ar": "الوزير الأسود يحمي الصف الأخير بمفرده.",
+      "fr": "La dame noire garde seule la dernière rangée."
+     },
+     "why": {
+      "ar": "بعد Qxc8 لا يدافع أحد عن c8: Rxc8#.",
+      "fr": "Après Qxc8, plus personne ne garde c8 : Txc8#."
+     },
+     "line": [
+      "Qc8+",
+      "Qxc8",
+      "Rxc8#"
+     ],
+     "accept": [
+      "Qc8+"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما هدف الإبعاد؟",
+      "fr": "Quel est le but de la déviation ?"
+     },
+     "options": [
+      {
+       "ar": "جذب المدافع بعيدًا عن واجبه",
+       "fr": "Attirer le défenseur loin de son devoir"
+      },
+      {
+       "ar": "بناء قلعة",
+       "fr": "Construire un roque"
+      },
+      {
+       "ar": "تبديل الألوان",
+       "fr": "Changer de couleur"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "بعد الإبعاد يسقط الهدف.",
+      "fr": "Une fois dévié, la cible tombe."
+     }
+    },
+    {
+     "q": {
+      "ar": "لماذا يضطر الأسود لأكل الوزير؟",
+      "fr": "Pourquoi les Noirs doivent-ils prendre la dame ?"
+     },
+     "options": [
+      {
+       "ar": "لأنه في كش",
+       "fr": "Car ils sont en échec"
+      },
+      {
+       "ar": "لأنه يحب ذلك",
+       "fr": "Par goût"
+      },
+      {
+       "ar": "لا يضطر",
+       "fr": "Ils n’y sont pas obligés"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الكش يجبر الرد.",
+      "fr": "L’échec impose la réponse."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-decoy",
+   "topic": "tactics",
+   "level": 3,
+   "order": 7,
+   "title": {
+    "ar": "الاستدراج",
+    "fr": "L’attraction (leurre)",
+    "en": "Decoy"
+   },
+   "summary": {
+    "ar": "نجذب قطعة (غالبًا الملك) إلى مربع سيئ.",
+    "fr": "On attire une pièce (souvent le roi) sur une mauvaise case."
+   },
+   "steps": [
+    {
+     "fen": "R4rk1/5ppp/1Q6/2n5/8/8/6PP/6K1 w - - 0 1",
+     "text": {
+      "ar": "الاستدراج: نضحي لنجبر قطعة خصم على الذهاب إلى مربع حيث تتعرض للضربة القاضية.",
+      "fr": "L’attraction : on sacrifie pour forcer une pièce adverse à venir sur une case où elle subira le coup décisif."
+     }
+    },
+    {
+     "fen": "R4rk1/5ppp/1Q6/2n5/8/8/6PP/6K1 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Rxf8+",
+      "Kxf8",
+      "Qd8#"
+     ],
+     "notes": [
+      {
+       "ar": "الرخ يضحي بنفسه مع كش.",
+       "fr": "La tour se sacrifie avec échec."
+      },
+      {
+       "ar": "الملك مجبر على الأكل فينتقل إلى f8.",
+       "fr": "Le roi doit prendre et vient en f8."
+      },
+      {
+       "ar": "الوزير يعمل كش مات على d8.",
+       "fr": "La dame mate en d8."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "R4rk1/5ppp/1Q6/2n5/8/8/6PP/6K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "استدرج الملك الأسود إلى f8.",
+      "fr": "Attire le roi noir en f8."
+     },
+     "hint": {
+      "ar": "اضحِّ بالرخ مع كش.",
+      "fr": "Sacrifie la tour avec échec."
+     },
+     "why": {
+      "ar": "بعد Kxf8 الوزير يصل إلى d8 مع كش مات.",
+      "fr": "Après Rxf8, la dame arrive en d8 : mat."
+     },
+     "line": [
+      "Rxf8+",
+      "Kxf8",
+      "Qd8#"
+     ],
+     "accept": [
+      "Rxf8+"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما الفرق بين الاستدراج والإبعاد؟",
+      "fr": "Différence entre attraction et déviation ?"
+     },
+     "options": [
+      {
+       "ar": "الاستدراج يجذب القطعة إلى مربع، والإبعاد يُخرجها منه",
+       "fr": "L’attraction attire sur une case, la déviation en éloigne"
+      },
+      {
+       "ar": "لا فرق",
+       "fr": "Aucune"
+      },
+      {
+       "ar": "الاستدراج للبيادق فقط",
+       "fr": "Seulement pour les pions"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الأول يجذب والثاني يُبعد.",
+      "fr": "L’une attire, l’autre éloigne."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما القطعة التي استُدرجت هنا؟",
+      "fr": "Quelle pièce est attirée ici ?"
+     },
+     "options": [
+      {
+       "ar": "الملك",
+       "fr": "Le roi"
+      },
+      {
+       "ar": "الحصان",
+       "fr": "Le cavalier"
+      },
+      {
+       "ar": "الوزير",
+       "fr": "La dame"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الملك ذهب إلى f8.",
+      "fr": "Le roi va en f8."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-removedefender",
+   "topic": "tactics",
+   "level": 3,
+   "order": 8,
+   "title": {
+    "ar": "إزالة المدافع",
+    "fr": "Détruire le défenseur",
+    "en": "Removing the defender"
+   },
+   "summary": {
+    "ar": "نأكل القطعة التي تحمي هدفنا.",
+    "fr": "On capture la pièce qui protège notre cible."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/2p5/1B1n4/8/8/8/3RK3 w - - 0 1",
+     "text": {
+      "ar": "إذا كان هدف محميًا بقطعة واحدة، نأكل أو نبعد هذه القطعة أولًا، ثم نأخذ الهدف.",
+      "fr": "Si une cible n’est défendue que par une pièce, on capture (ou chasse) ce défenseur d’abord, puis on prend la cible."
+     }
+    },
+    {
+     "fen": "4k3/8/2p5/1B1n4/8/8/8/3RK3 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Bxc6+",
+      "Ke7",
+      "Bxd5"
+     ],
+     "notes": [
+      {
+       "ar": "الفيل يأكل البيدق c6 مع كش: هذا البيدق كان يحمي الحصان d5.",
+       "fr": "Le fou prend c6 avec échec : ce pion défendait le cavalier d5."
+      },
+      {
+       "ar": "الملك يتحرك.",
+       "fr": "Le roi bouge."
+      },
+      {
+       "ar": "الآن الحصان d5 بلا حماية: الفيل يأكله.",
+       "fr": "Le cavalier d5 n’est plus défendu : le fou le prend."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "4k3/8/2p5/1B1n4/8/8/8/3RK3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "أكل المدافع بكش.",
+      "fr": "Capture le défenseur avec échec."
+     },
+     "hint": {
+      "ar": "من يحمي الحصان d5؟",
+      "fr": "Qui défend le cavalier d5 ?"
+     },
+     "why": {
+      "ar": "البيدق c6 هو المدافع الوحيد.",
+      "fr": "Le pion c6 est le seul défenseur."
+     },
+     "line": [
+      "Bxc6+",
+      "Ke7",
+      "Bxd5"
+     ],
+     "accept": [
+      "Bxc6+"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما أول خطوة؟",
+      "fr": "Première étape ?"
+     },
+     "options": [
+      {
+       "ar": "أزيل المدافع",
+       "fr": "Éliminer le défenseur"
+      },
+      {
+       "ar": "أحرك الملك",
+       "fr": "Bouger le roi"
+      },
+      {
+       "ar": "أنتظر",
+       "fr": "Attendre"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "بدون مدافع يسقط الهدف.",
+      "fr": "Sans défenseur, la cible tombe."
+     }
+    },
+    {
+     "q": {
+      "ar": "لماذا نقلة بكش مفيدة؟",
+      "fr": "Pourquoi un échec est-il utile ?"
+     },
+     "options": [
+      {
+       "ar": "تمنع الخصم من إنقاذ الهدف",
+       "fr": "Il empêche l’adversaire de sauver la cible"
+      },
+      {
+       "ar": "لا فائدة",
+       "fr": "Aucune utilité"
+      },
+      {
+       "ar": "تنهي المباراة دائمًا",
+       "fr": "Il finit toujours la partie"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الخصم مشغول بالكش.",
+      "fr": "L’adversaire est occupé par l’échec."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-overloading",
+   "topic": "tactics",
+   "level": 3,
+   "order": 9,
+   "title": {
+    "ar": "تحميل زائد على المدافع",
+    "fr": "La surcharge",
+    "en": "Overloading"
+   },
+   "summary": {
+    "ar": "مدافع واحد عليه واجبان فلا يقدر على الاثنين.",
+    "fr": "Un défenseur a deux tâches : il ne peut pas les remplir toutes."
+   },
+   "steps": [
+    {
+     "fen": "2r3k1/5ppp/8/2b5/8/8/5PPP/2R1R1K1 w - - 0 1",
+     "text": {
+      "ar": "الرخ الأسود يحمي الفيل c5 ويحرس الصف الأخير. إن أكلنا الفيل وأعاد الرخ الأكل فُتح الصف الأخير وجاء كش مات.",
+      "fr": "La tour noire protège le fou c5 ET garde la dernière rangée. Si on prend le fou et que la tour reprend, la rangée est ouverte."
+     }
+    },
+    {
+     "fen": "2r3k1/5ppp/8/2b5/8/8/5PPP/2R1R1K1 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Rxc5",
+      "Rxc5",
+      "Re8#"
+     ],
+     "notes": [
+      {
+       "ar": "نأكل الفيل. لو أخذ الرخ الأسود...",
+       "fr": "On prend le fou. Si la tour noire reprend…"
+      },
+      {
+       "ar": "…ترك الصف الأخير.",
+       "fr": "…elle quitte la dernière rangée."
+      },
+      {
+       "ar": "رخ على e8: كش مات!",
+       "fr": "Tour en e8 : mat !"
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "2r3k1/5ppp/8/2b5/8/8/5PPP/2R1R1K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "اربح الفيل مستفيدًا من مدافع مُحمَّل زيادة.",
+      "fr": "Gagne le fou en exploitant un défenseur surchargé."
+     },
+     "hint": {
+      "ar": "الرخ c8 عليه مهمتان.",
+      "fr": "La tour c8 a deux tâches."
+     },
+     "why": {
+      "ar": "Rxc5 يربح قطعة؛ وإن أعاد الرخ الأكل فكش مات.",
+      "fr": "Txc5 gagne une pièce ; si la tour reprend, mat."
+     },
+     "line": [
+      "Rxc5",
+      "Rxc5",
+      "Re8#"
+     ],
+     "accept": [
+      "Rxc5"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما معنى مدافع محمَّل زيادة؟",
+      "fr": "Que signifie défenseur surchargé ?"
+     },
+     "options": [
+      {
+       "ar": "عليه حماية هدفين",
+       "fr": "Il doit protéger deux cibles"
+      },
+      {
+       "ar": "قطعة ثقيلة",
+       "fr": "Une pièce lourde"
+      },
+      {
+       "ar": "بيدق متقدم",
+       "fr": "Un pion avancé"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا يستطيع القيام بالمهمتين.",
+      "fr": "Il ne peut pas tout garder."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما الذي يحرسه الرخ الأسود؟",
+      "fr": "Que garde la tour noire ?"
+     },
+     "options": [
+      {
+       "ar": "الفيل والصف الأخير",
+       "fr": "Le fou et la dernière rangée"
+      },
+      {
+       "ar": "الوزير",
+       "fr": "La dame"
+      },
+      {
+       "ar": "لا شيء",
+       "fr": "Rien"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "هذا سبب الضعف.",
+      "fr": "C’est sa faiblesse."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-backrank",
+   "topic": "tactics",
+   "level": 2,
+   "order": 10,
+   "title": {
+    "ar": "كش مات الصف الأخير",
+    "fr": "Le mat du couloir",
+    "en": "Back rank mate"
+   },
+   "summary": {
+    "ar": "الملك محاصَر ببيادقه على الصف الأخير.",
+    "fr": "Le roi est enfermé par ses propres pions."
+   },
+   "steps": [
+    {
+     "fen": "6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1",
+     "text": {
+      "ar": "إذا كان الملك على صفه الأخير وأمامه بيادقه، فرخ أو وزير على هذا الصف يعطي كش مات.",
+      "fr": "Quand le roi est sur sa dernière rangée, bloqué par ses pions, une tour ou une dame sur cette rangée donne mat."
+     }
+    },
+    {
+     "fen": "6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Ra8#"
+     ],
+     "notes": [
+      {
+       "ar": "الرخ يصل إلى الصف الأخير: كش مات.",
+       "fr": "La tour arrive sur la dernière rangée : mat."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل كش مات في نقلة واحدة.",
+      "fr": "Mate en un coup."
+     },
+     "hint": {
+      "ar": "الرخ يذهب إلى الصف الثامن.",
+      "fr": "La tour va à la 8e rangée."
+     },
+     "why": {
+      "ar": "البيادق f7 g7 h7 تمنع هروب الملك.",
+      "fr": "Les pions f7, g7, h7 bloquent la fuite du roi."
+     },
+     "line": [
+      "Ra8#"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "لماذا لا يهرب الملك؟",
+      "fr": "Pourquoi le roi ne peut-il pas fuir ?"
+     },
+     "options": [
+      {
+       "ar": "بيادقه تسد الطريق",
+       "fr": "Ses pions bloquent la route"
+      },
+      {
+       "ar": "الملك لا يتحرك",
+       "fr": "Le roi est immobile"
+      },
+      {
+       "ar": "الرخ مغطى",
+       "fr": "La tour est protégée"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "البيادق تسد المربعات.",
+      "fr": "Les pions bouchent les cases."
+     }
+    },
+    {
+     "q": {
+      "ar": "كيف نتجنب هذا المات؟",
+      "fr": "Comment l’éviter ?"
+     },
+     "options": [
+      {
+       "ar": "نصنع نافذة للملك (تحريك بيدق)",
+       "fr": "Créer une case de fuite (« luft »)"
+      },
+      {
+       "ar": "نخسر الرخ",
+       "fr": "Perdre une tour"
+      },
+      {
+       "ar": "نبادل الوزراء",
+       "fr": "Échanger les dames"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نافذة الملك تحميه.",
+      "fr": "Une case de fuite protège le roi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-anastasia",
+   "topic": "tactics",
+   "level": 3,
+   "order": 11,
+   "title": {
+    "ar": "كش مات أناستاسيا",
+    "fr": "Le mat d’Anastasie",
+    "en": "Anastasia’s mate"
+   },
+   "summary": {
+    "ar": "حصان ورخ يحاصران الملك على حافة الرقعة.",
+    "fr": "Cavalier et tour piègent le roi au bord de l’échiquier."
+   },
+   "steps": [
+    {
+     "fen": "8/4N1pk/8/8/8/R7/8/K7 w - - 0 1",
+     "text": {
+      "ar": "الحصان يغطي مربعين للهروب، والرخ يعمل كش على العمود h، وبيدق الملك يسد الباقي.",
+      "fr": "Le cavalier couvre deux cases de fuite, la tour donne échec sur la colonne h et le pion du roi bloque le reste."
+     }
+    },
+    {
+     "fen": "8/4N1pk/8/8/8/R7/8/K7 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Rh3#"
+     ],
+     "notes": [
+      {
+       "ar": "الرخ يذهب إلى h3: كش مات.",
+       "fr": "La tour va en h3 : mat."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "8/4N1pk/8/8/8/R7/8/K7 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "جد كش مات أناستاسيا.",
+      "fr": "Trouve le mat d’Anastasie."
+     },
+     "hint": {
+      "ar": "الرخ يصل إلى عمود h.",
+      "fr": "La tour va sur la colonne h."
+     },
+     "why": {
+      "ar": "الحصان e7 يحرس g8 وg6، والبيدق g7 يسد g7.",
+      "fr": "Le cavalier e7 garde g8 et g6, le pion g7 bloque."
+     },
+     "line": [
+      "Rh3#"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "أي قطعتين تصنعان هذا المات؟",
+      "fr": "Quelles pièces font ce mat ?"
+     },
+     "options": [
+      {
+       "ar": "حصان ورخ",
+       "fr": "Cavalier et tour"
+      },
+      {
+       "ar": "فيلان",
+       "fr": "Deux fous"
+      },
+      {
+       "ar": "وزيران",
+       "fr": "Deux dames"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "حصان ورخ.",
+      "fr": "Cavalier + tour."
+     }
+    },
+    {
+     "q": {
+      "ar": "أين يكون الملك؟",
+      "fr": "Où est le roi ?"
+     },
+     "options": [
+      {
+       "ar": "على حافة الرقعة",
+       "fr": "Au bord de l’échiquier"
+      },
+      {
+       "ar": "في الوسط",
+       "fr": "Au centre"
+      },
+      {
+       "ar": "لا يهم",
+       "fr": "Peu importe"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الحافة تقلل مربعات الهروب.",
+      "fr": "Le bord réduit les cases de fuite."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-smothered",
+   "topic": "tactics",
+   "level": 3,
+   "order": 12,
+   "title": {
+    "ar": "كش مات الاختناق",
+    "fr": "Le mat étouffé",
+    "en": "Smothered mate"
+   },
+   "summary": {
+    "ar": "حصان يعمل مات والملك محاط بقطعه.",
+    "fr": "Un cavalier mate le roi entouré de ses propres pièces."
+   },
+   "steps": [
+    {
+     "fen": "6rk/6pp/8/6N1/8/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "الملك محاصر بقطع فريقه، فلا يهرب من كش الحصان لأن الحصان لا يمكن حجبه.",
+      "fr": "Le roi est entouré de ses propres pièces et ne peut fuir l’échec du cavalier, que l’on ne peut jamais bloquer."
+     }
+    },
+    {
+     "fen": "6rk/6pp/8/6N1/8/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Nf7#"
+     ],
+     "notes": [
+      {
+       "ar": "الحصان إلى f7: كش مات.",
+       "fr": "Le cavalier va en f7 : mat."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "6rk/6pp/8/6N1/8/8/8/4K3 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "جد كش مات الاختناق.",
+      "fr": "Trouve le mat étouffé."
+     },
+     "hint": {
+      "ar": "الحصان يقفز إلى مربع يهاجم h8.",
+      "fr": "Le cavalier saute sur une case qui attaque h8."
+     },
+     "why": {
+      "ar": "الرخ g8 والبيادق تخنق الملك.",
+      "fr": "La tour g8 et les pions étouffent le roi."
+     },
+     "line": [
+      "Nf7#"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "لماذا لا يمكن إيقاف كش الحصان بالاعتراض؟",
+      "fr": "Pourquoi ne peut-on pas bloquer l’échec du cavalier ?"
+     },
+     "options": [
+      {
+       "ar": "لأنه يقفز",
+       "fr": "Parce qu’il saute"
+      },
+      {
+       "ar": "لأنه سريع",
+       "fr": "Parce qu’il est rapide"
+      },
+      {
+       "ar": "لا يمكن إيقافه أبدًا",
+       "fr": "On ne peut jamais"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "القفز يتخطى القطع.",
+      "fr": "Il saute par-dessus les pièces."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما الذي يخنق الملك؟",
+      "fr": "Qui étouffe le roi ?"
+     },
+     "options": [
+      {
+       "ar": "قطع فريقه",
+       "fr": "Ses propres pièces"
+      },
+      {
+       "ar": "الحصان",
+       "fr": "Le cavalier"
+      },
+      {
+       "ar": "الرخ الأبيض",
+       "fr": "La tour blanche"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "قطعه تسد المربعات.",
+      "fr": "Ses pièces bouchent les cases."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-arabian",
+   "topic": "tactics",
+   "level": 3,
+   "order": 13,
+   "title": {
+    "ar": "كش مات العربي",
+    "fr": "Le mat arabe",
+    "en": "Arabian mate"
+   },
+   "summary": {
+    "ar": "رخ وحصان يحاصران الملك في الزاوية.",
+    "fr": "Tour et cavalier piègent le roi dans le coin."
+   },
+   "steps": [
+    {
+     "fen": "7k/R7/5N2/8/8/8/8/K7 w - - 0 1",
+     "text": {
+      "ar": "الملك في الزاوية، الرخ يعمل كش من الجانب بحماية الحصان. اسمه قديم من الشطرنج العربي.",
+      "fr": "Le roi est dans le coin, la tour donne échec à côté de lui, protégée par le cavalier. Nom hérité du jeu arabe ancien."
+     }
+    },
+    {
+     "fen": "7k/R7/5N2/8/8/8/8/K7 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Rh7#"
+     ],
+     "notes": [
+      {
+       "ar": "الرخ يذهب إلى h7: كش مات.",
+       "fr": "La tour va en h7 : mat."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "7k/R7/5N2/8/8/8/8/K7 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "جد كش مات العربي.",
+      "fr": "Trouve le mat arabe."
+     },
+     "hint": {
+      "ar": "الحصان يحمي الرخ.",
+      "fr": "Le cavalier protégera la tour."
+     },
+     "why": {
+      "ar": "الحصان f6 يحمي h7 ويغطي g8.",
+      "fr": "Le cavalier f6 protège h7 et couvre g8."
+     },
+     "line": [
+      "Rh7#"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "لماذا لا يأكل الملك الرخ؟",
+      "fr": "Pourquoi le roi ne prend-il pas la tour ?"
+     },
+     "options": [
+      {
+       "ar": "لأن الحصان يحميه",
+       "fr": "Car le cavalier la protège"
+      },
+      {
+       "ar": "القواعد تمنع",
+       "fr": "Les règles l’interdisent"
+      },
+      {
+       "ar": "لأنه بعيد",
+       "fr": "Car elle est loin"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا يأكل الملك قطعة محمية.",
+      "fr": "Le roi ne prend pas une pièce protégée."
+     }
+    },
+    {
+     "q": {
+      "ar": "أين يكون الملك؟",
+      "fr": "Où est le roi ?"
+     },
+     "options": [
+      {
+       "ar": "في الزاوية",
+       "fr": "Dans le coin"
+      },
+      {
+       "ar": "في الوسط",
+       "fr": "Au centre"
+      },
+      {
+       "ar": "على الصف الرابع",
+       "fr": "En 4e rangée"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الزاوية تحاصره.",
+      "fr": "Le coin l’enferme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-clearance",
+   "topic": "tactics",
+   "level": 4,
+   "order": 14,
+   "title": {
+    "ar": "إخلاء الخط",
+    "fr": "Le dégagement",
+    "en": "Clearance"
+   },
+   "summary": {
+    "ar": "نُخلي مربعًا أو خطًا لقطعة أخرى.",
+    "fr": "On libère une case ou une ligne pour une autre pièce."
+   },
+   "steps": [
+    {
+     "fen": "6k1/2n4p/8/7B/8/3R4/6PP/3Q2K1 w - - 0 1",
+     "text": {
+      "ar": "نحرك قطعة بكش لتفتح الخط للوزير. القطعة المتحركة تستفيد من الإيقاع (الكش) والوزير يضرب بعدها.",
+      "fr": "On déplace une pièce avec échec pour ouvrir la ligne de la dame, qui frappe ensuite."
+     }
+    },
+    {
+     "fen": "6k1/2n4p/8/7B/8/3R4/6PP/3Q2K1 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Rg3+",
+      "Kh8",
+      "Qd4#"
+     ],
+     "notes": [
+      {
+       "ar": "الرخ يغادر عمود d بكش.",
+       "fr": "La tour quitte la colonne d avec échec."
+      },
+      {
+       "ar": "الملك يتحرك.",
+       "fr": "Le roi bouge."
+      },
+      {
+       "ar": "الوزير يستعمل العمود الحر: كش مات.",
+       "fr": "La dame utilise la colonne libre : mat."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "6k1/2n4p/8/7B/8/3R4/6PP/3Q2K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "أخلِ عمود d بكش.",
+      "fr": "Libère la colonne d avec échec."
+     },
+     "hint": {
+      "ar": "الرخ يتحرك بكش.",
+      "fr": "La tour bouge avec échec."
+     },
+     "why": {
+      "ar": "Rg3+ تُحرّر الوزير فيتم المات.",
+      "fr": "Tg3+ libère la dame : mat."
+     },
+     "line": [
+      "Rg3+",
+      "Kh8",
+      "Qd4#"
+     ],
+     "accept": [
+      "Rg3+"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما معنى الإخلاء؟",
+      "fr": "Que signifie dégager ?"
+     },
+     "options": [
+      {
+       "ar": "فتح خط لقطعة أخرى",
+       "fr": "Ouvrir une ligne pour une autre pièce"
+      },
+      {
+       "ar": "إغلاق خط",
+       "fr": "Fermer une ligne"
+      },
+      {
+       "ar": "أكل بيدق",
+       "fr": "Prendre un pion"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نفتح الطريق.",
+      "fr": "On ouvre la route."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما فائدة الكش هنا؟",
+      "fr": "À quoi sert l’échec ici ?"
+     },
+     "options": [
+      {
+       "ar": "يكسب الإيقاع",
+       "fr": "Il gagne un temps"
+      },
+      {
+       "ar": "لا فائدة",
+       "fr": "Rien"
+      },
+      {
+       "ar": "يأكل القطعة",
+       "fr": "Il prend la pièce"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الخصم يضطر للرد.",
+      "fr": "L’adversaire doit répondre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tac-xray",
+   "topic": "tactics",
+   "level": 4,
+   "order": 15,
+   "title": {
+    "ar": "أشعة إكس",
+    "fr": "Le rayon X",
+    "en": "X-ray attack"
+   },
+   "summary": {
+    "ar": "قطعة تؤثر على مربع عبر قطعة أخرى.",
+    "fr": "Une pièce agit sur une case à travers une autre pièce."
+   },
+   "steps": [
+    {
+     "fen": "3r2k1/5ppp/8/3q4/8/8/3R1PPP/3R2K1 w - - 0 1",
+     "text": {
+      "ar": "الرخ الخلفي يدعم هجوم الرخ الأمامي «من خلاله». عند تبادل الأكل يصير كل شيء لصالحنا.",
+      "fr": "La tour arrière soutient l’attaque de la tour avant « à travers » elle. Dans la série de captures, l’avantage nous revient."
+     }
+    },
+    {
+     "fen": "3r2k1/5ppp/8/3q4/8/8/3R1PPP/3R2K1 w - - 0 1",
+     "text": {
+      "ar": "لنشاهد الحل نقلة بنقلة.",
+      "fr": "Voyons la solution coup par coup."
+     },
+     "line": [
+      "Rxd5",
+      "Rxd5",
+      "Rxd5"
+     ],
+     "notes": [
+      {
+       "ar": "الرخ يأكل الوزير.",
+       "fr": "La tour prend la dame."
+      },
+      {
+       "ar": "الرخ الأسود يأكل.",
+       "fr": "La tour noire reprend."
+      },
+      {
+       "ar": "الرخ الثاني (الذي كان خلفه) يأكل: ربحنا وزيرًا مقابل رخ.",
+       "fr": "La 2e tour (qui était derrière) reprend : on gagne la dame pour une tour."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "3r2k1/5ppp/8/3q4/8/8/3R1PPP/3R2K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "اربح الوزير مستعملًا قوة الرخين على عمود d.",
+      "fr": "Gagne la dame en utilisant la puissance des deux tours."
+     },
+     "hint": {
+      "ar": "رخان على العمود نفسه.",
+      "fr": "Deux tours sur la même colonne."
+     },
+     "why": {
+      "ar": "الرخ الأول يأكل والثاني يعيد الأكل.",
+      "fr": "La première prend, la seconde reprend."
+     },
+     "line": [
+      "Rxd5",
+      "Rxd5",
+      "Rxd5"
+     ],
+     "accept": [
+      "Rxd5"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما هي أشعة إكس؟",
+      "fr": "Qu’est-ce qu’un rayon X ?"
+     },
+     "options": [
+      {
+       "ar": "تأثير على مربع عبر قطعة أخرى",
+       "fr": "Agir sur une case à travers une autre pièce"
+      },
+      {
+       "ar": "قطعة جديدة",
+       "fr": "Une nouvelle pièce"
+      },
+      {
+       "ar": "نوع قلعة",
+       "fr": "Un type de roque"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الرخ الخلفي يدعم الأمامي.",
+      "fr": "La tour arrière appuie l’avant."
+     }
+    },
+    {
+     "q": {
+      "ar": "كم قطعة نربح؟",
+      "fr": "Que gagne-t-on ?"
+     },
+     "options": [
+      {
+       "ar": "وزير مقابل رخ",
+       "fr": "Dame contre tour"
+      },
+      {
+       "ar": "لا شيء",
+       "fr": "Rien"
+      },
+      {
+       "ar": "رخ مقابل وزير",
+       "fr": "Tour contre dame"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "ربح مادي.",
+      "fr": "Gain matériel."
+     }
+    }
+   ]
+  }
+ ]
+}

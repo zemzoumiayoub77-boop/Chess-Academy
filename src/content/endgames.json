@@ -1,0 +1,611 @@
+{
+ "lessons": [
+  {
+   "id": "end-kq",
+   "topic": "endgames",
+   "level": 1,
+   "order": 1,
+   "title": {
+    "ar": "الملك والوزير ضد الملك",
+    "fr": "Roi + dame contre roi"
+   },
+   "summary": {
+    "ar": "أسهل كش مات: الوزير والملك يعملان معًا.",
+    "fr": "Le mat le plus simple : dame et roi coopèrent."
+   },
+   "steps": [
+    {
+     "fen": "k7/8/1K6/8/8/8/2Q5/8 w - - 0 1",
+     "text": {
+      "ar": "الوزير يحاصر الملك والملك الأبيض يقترب ليحمي الوزير. هنا الملك الأبيض على b6 يغطي a7 وb7.",
+      "fr": "La dame enferme le roi et le roi blanc s’approche pour la protéger. Ici le roi b6 couvre a7 et b7."
+     },
+     "marks": [
+      "a7",
+      "b7"
+     ]
+    },
+    {
+     "fen": "k7/2Q5/1K6/8/8/8/8/8 b - - 0 1",
+     "text": {
+      "ar": "انتبه! Qc7؟ تعادل بالجمود (بات): الملك الأسود بلا نقلة وليس في كش.",
+      "fr": "Attention ! Dc7 ?? donne pat : le roi noir n’a aucun coup et n’est pas en échec."
+     },
+     "expect": "stalemate"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "k7/8/1K6/8/8/8/2Q5/8 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل كش مات في نقلة واحدة (بدون بات!).",
+      "fr": "Mate en un coup (sans pat !)."
+     },
+     "hint": {
+      "ar": "الوزير يعمل كش على الصف الثامن.",
+      "fr": "La dame donne échec sur la 8e rangée."
+     },
+     "why": {
+      "ar": "Qc8#: الملك محاصر بين الوزير والملك.",
+      "fr": "Dc8# : roi pris entre dame et roi."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما الخطر عند الكش مات بالوزير؟",
+      "fr": "Quel danger en mattant à la dame ?"
+     },
+     "options": [
+      {
+       "ar": "البات (تعادل)",
+       "fr": "Le pat (nulle)"
+      },
+      {
+       "ar": "خسارة الوزير",
+       "fr": "Perdre la dame"
+      },
+      {
+       "ar": "لا خطر",
+       "fr": "Aucun"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا تترك الملك بلا نقلة وهو ليس في كش.",
+      "fr": "Ne laisse pas le roi sans coup hors échec."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يكفي الوزير وحده للكش مات؟",
+      "fr": "La dame seule suffit-elle ?"
+     },
+     "options": [
+      {
+       "ar": "لا، نحتاج الملك أيضًا",
+       "fr": "Non, il faut aussi le roi"
+      },
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "فقط في الزاوية",
+       "fr": "Seulement au coin"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الملك يحمي الوزير ويغطي المربعات.",
+      "fr": "Le roi protège la dame et couvre des cases."
+     }
+    }
+   ]
+  },
+  {
+   "id": "end-kr",
+   "topic": "endgames",
+   "level": 1,
+   "order": 2,
+   "title": {
+    "ar": "الملك والرخ ضد الملك",
+    "fr": "Roi + tour contre roi"
+   },
+   "summary": {
+    "ar": "نحصر الملك على حافة الرقعة ثم نعمل مات.",
+    "fr": "On pousse le roi au bord puis on mate."
+   },
+   "steps": [
+    {
+     "fen": "6k1/8/6K1/8/8/8/8/R7 w - - 0 1",
+     "text": {
+      "ar": "الملك الأسود على الحافة والملك الأبيض يواجهه (المعارضة). الرخ يعمل كش على الصف الأخير.",
+      "fr": "Le roi noir est au bord et le roi blanc lui fait face (opposition). La tour donne échec sur la dernière rangée."
+     },
+     "marks": [
+      "g6",
+      "g8"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "6k1/8/6K1/8/8/8/8/R7 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل كش مات.",
+      "fr": "Donne mat."
+     },
+     "hint": {
+      "ar": "الرخ إلى الصف الثامن.",
+      "fr": "Tour en 8e rangée."
+     },
+     "why": {
+      "ar": "الملك الأبيض يغطي f7 وg7 وh7.",
+      "fr": "Le roi blanc couvre f7, g7, h7."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "أين نعمل مات الرخ؟",
+      "fr": "Où mate-t-on à la tour ?"
+     },
+     "options": [
+      {
+       "ar": "على الحافة",
+       "fr": "Au bord de l’échiquier"
+      },
+      {
+       "ar": "في الوسط",
+       "fr": "Au centre"
+      },
+      {
+       "ar": "لا يهم",
+       "fr": "Peu importe"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الحافة تقلل مربعات الهروب.",
+      "fr": "Le bord réduit les fuites."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما دور ملكنا؟",
+      "fr": "Rôle de notre roi ?"
+     },
+     "options": [
+      {
+       "ar": "يغطي المربعات ويحمي الرخ",
+       "fr": "Couvrir des cases et protéger la tour"
+      },
+      {
+       "ar": "لا دور",
+       "fr": "Aucun"
+      },
+      {
+       "ar": "الابتعاد",
+       "fr": "S’éloigner"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نحتاج تعاونًا.",
+      "fr": "Il faut coopérer."
+     }
+    }
+   ]
+  },
+  {
+   "id": "end-stalemate",
+   "topic": "endgames",
+   "level": 2,
+   "order": 3,
+   "title": {
+    "ar": "تجنب البات",
+    "fr": "Éviter le pat"
+   },
+   "summary": {
+    "ar": "الأفضل ألا تحوّل الفوز إلى تعادل.",
+    "fr": "Ne transforme pas une victoire en nulle."
+   },
+   "steps": [
+    {
+     "fen": "7k/8/5K2/6Q1/8/8/8/8 w - - 0 1",
+     "text": {
+      "ar": "هنا يوجد مات في نقلة واحدة، لكن نقلات أخرى تعطي بات.",
+      "fr": "Il y a un mat en un coup, mais d’autres coups donnent pat."
+     }
+    },
+    {
+     "fen": "7k/8/5KQ1/8/8/8/8/8 b - - 0 1",
+     "text": {
+      "ar": "مثال خاطئ: بعد Qg6 يصبح الأسود في بات!",
+      "fr": "Contre-exemple : après Dg6, les Noirs sont pat !"
+     },
+     "expect": "stalemate"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "7k/8/5K2/6Q1/8/8/8/8 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل كش مات في نقلة (احذر البات).",
+      "fr": "Mate en un coup (méfie-toi du pat)."
+     },
+     "hint": {
+      "ar": "الوزير تذهب إلى g7 والملك يحميها.",
+      "fr": "La dame va en g7, protégée par le roi."
+     },
+     "why": {
+      "ar": "Qg7#: الوزير محمية بملك f6.",
+      "fr": "Dg7# : la dame est protégée par Rf6."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما البات؟",
+      "fr": "Qu’est-ce que le pat ?"
+     },
+     "options": [
+      {
+       "ar": "لا نقلة قانونية والملك ليس في كش",
+       "fr": "Aucun coup légal, roi pas en échec"
+      },
+      {
+       "ar": "كش مات",
+       "fr": "Un mat"
+      },
+      {
+       "ar": "تضحية",
+       "fr": "Un sacrifice"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "النتيجة تعادل.",
+      "fr": "Le résultat est nul."
+     }
+    },
+    {
+     "q": {
+      "ar": "كيف نتجنبه؟",
+      "fr": "Comment l’éviter ?"
+     },
+     "options": [
+      {
+       "ar": "نترك للملك نقلة قبل المات",
+       "fr": "Laisser un coup au roi avant le mat"
+      },
+      {
+       "ar": "نأكل كل القطع",
+       "fr": "Tout prendre"
+      },
+      {
+       "ar": "نتجاهل",
+       "fr": "Ignorer"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "تحقق دائمًا من نقلات الخصم.",
+      "fr": "Vérifie toujours les coups adverses."
+     }
+    }
+   ]
+  },
+  {
+   "id": "end-opposition",
+   "topic": "endgames",
+   "level": 2,
+   "order": 4,
+   "title": {
+    "ar": "المعارضة",
+    "fr": "L’opposition"
+   },
+   "summary": {
+    "ar": "الملكان وجهًا لوجه: من يتحرك يتراجع.",
+    "fr": "Rois face à face : qui doit bouger recule."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+     "text": {
+      "ar": "لدفع البيدق نحو التتويج، الملك يتقدم أمام بيدقه. بالمعارضة نجبر الملك الأسود على ترك المربعات المهمة.",
+      "fr": "Pour promouvoir, le roi passe devant son pion. Par l’opposition, on force le roi noir à céder les cases clés."
+     },
+     "arrows": [
+      "e6d6"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "تقدّم بالملك ليدعم البيدق.",
+      "fr": "Avance le roi pour soutenir le pion."
+     },
+     "hint": {
+      "ar": "الملك على الصف السادس يتحرك جانبًا.",
+      "fr": "Le roi sur la 6e rangée se décale."
+     },
+     "why": {
+      "ar": "Kd6 وKf6 يربحان (يفوزان بالمعارضة).",
+      "fr": "Rd6 et Rf6 gagnent (par l’opposition)."
+     },
+     "accept": [
+      "Kf6",
+      "Kd6"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ماذا تعني المعارضة؟",
+      "fr": "Que signifie l’opposition ?"
+     },
+     "options": [
+      {
+       "ar": "ملكان متقابلان بمربع فاصل",
+       "fr": "Rois face à face avec une case entre eux"
+      },
+      {
+       "ar": "ملكان متجاوران",
+       "fr": "Rois collés"
+      },
+      {
+       "ar": "ملك بلا بيدق",
+       "fr": "Roi sans pion"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "من عليه الدور يتراجع.",
+      "fr": "Celui qui doit jouer cède."
+     }
+    },
+    {
+     "q": {
+      "ar": "متى نستعملها؟",
+      "fr": "Quand l’utiliser ?"
+     },
+     "options": [
+      {
+       "ar": "في نهايات الملوك والبيادق",
+       "fr": "En finale roi + pions"
+      },
+      {
+       "ar": "في الافتتاحية",
+       "fr": "À l’ouverture"
+      },
+      {
+       "ar": "أبدًا",
+       "fr": "Jamais"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نهايات البيادق.",
+      "fr": "Finales de pions."
+     }
+    }
+   ]
+  },
+  {
+   "id": "end-lucena",
+   "topic": "endgames",
+   "level": 3,
+   "order": 5,
+   "title": {
+    "ar": "وضعية لوسينا",
+    "fr": "La position de Lucena"
+   },
+   "summary": {
+    "ar": "طريقة الجسر لتتويج البيدق في نهاية الرخ.",
+    "fr": "La méthode du « pont » en finale de tours."
+   },
+   "steps": [
+    {
+     "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+     "text": {
+      "ar": "البيدق على الصف السابع والملك أمامه لكن الرخ الأسود يقطع الشيكات. نبني «جسرًا» بالرخ على الصف الرابع.",
+      "fr": "Le pion est en 7e et le roi devant, mais la tour noire donne des échecs. On construit un « pont » avec la tour en 4e rangée."
+     },
+     "arrows": [
+      "c1c4"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "ابنِ الجسر بالرخ.",
+      "fr": "Construis le pont avec la tour."
+     },
+     "hint": {
+      "ar": "الرخ إلى الصف الرابع.",
+      "fr": "Tour en 4e rangée."
+     },
+     "why": {
+      "ar": "Rc4 تحمي الملك من الكشات لاحقًا.",
+      "fr": "Tc4 protège le roi des échecs ensuite."
+     },
+     "accept": [
+      "Rc4"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما هدف الجسر؟",
+      "fr": "But du pont ?"
+     },
+     "options": [
+      {
+       "ar": "حجب كشات الرخ الأسود",
+       "fr": "Bloquer les échecs de la tour noire"
+      },
+      {
+       "ar": "أكل الرخ",
+       "fr": "Prendre la tour"
+      },
+      {
+       "ar": "إغلاق الملك",
+       "fr": "Enfermer le roi"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الكش يحتاج مكانًا.",
+      "fr": "L’échec doit pouvoir passer."
+     }
+    },
+    {
+     "q": {
+      "ar": "أين البيدق في لوسينا؟",
+      "fr": "Où est le pion ?"
+     },
+     "options": [
+      {
+       "ar": "على الصف السابع",
+       "fr": "En 7e rangée"
+      },
+      {
+       "ar": "الثاني",
+       "fr": "En 2e"
+      },
+      {
+       "ar": "لا بيدق",
+       "fr": "Pas de pion"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "قبل التتويج.",
+      "fr": "Avant la promotion."
+     }
+    }
+   ]
+  },
+  {
+   "id": "end-promotion",
+   "topic": "endgames",
+   "level": 1,
+   "order": 6,
+   "title": {
+    "ar": "تتويج البيدق",
+    "fr": "La promotion du pion"
+   },
+   "summary": {
+    "ar": "البيدق الذي يصل للصف الأخير يتحول إلى قطعة.",
+    "fr": "Un pion qui atteint la dernière rangée se transforme."
+   },
+   "steps": [
+    {
+     "fen": "8/4P1k1/8/8/8/8/8/K7 w - - 0 1",
+     "text": {
+      "ar": "البيدق على الصف السابع يتحول عند وصوله إلى الصف الثامن، وغالبًا نختار الوزير.",
+      "fr": "Le pion en 7e rangée se transforme en arrivant en 8e ; on choisit presque toujours la dame."
+     },
+     "arrows": [
+      "e7e8"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "8/4P1k1/8/8/8/8/8/K7 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "توّج البيدق بوزير.",
+      "fr": "Promouvoir le pion en dame."
+     },
+     "hint": {
+      "ar": "البيدق يتقدم إلى e8.",
+      "fr": "Le pion avance en e8."
+     },
+     "why": {
+      "ar": "الوزير أقوى قطعة.",
+      "fr": "La dame est la pièce la plus forte."
+     },
+     "accept": [
+      "e8=Q"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "إلى ماذا يتحول البيدق عادةً؟",
+      "fr": "En quoi promeut-on le plus souvent ?"
+     },
+     "options": [
+      {
+       "ar": "وزير",
+       "fr": "Dame"
+      },
+      {
+       "ar": "بيدق",
+       "fr": "Pion"
+      },
+      {
+       "ar": "ملك",
+       "fr": "Roi"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الوزير.",
+      "fr": "La dame."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يمكن أن يتحول إلى ملك؟",
+      "fr": "Peut-on promouvoir en roi ?"
+     },
+     "options": [
+      {
+       "ar": "لا",
+       "fr": "Non"
+      },
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "أحيانًا",
+       "fr": "Parfois"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "ممنوع.",
+      "fr": "Interdit."
+     }
+    }
+   ]
+  }
+ ]
+}

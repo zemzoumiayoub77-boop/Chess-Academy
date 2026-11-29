@@ -1,0 +1,40 @@
+CHESS ACADEMY OFFLINE — Collège Al Khawarizmi, El Hajeb
+=========================================================
+
+CONTENU DU DOSSIER
+  app\            l'application (fichiers statiques)
+  serveur.cjs     mini-serveur local (aucun accès Internet)
+  Demarrer.bat    lance le serveur et ouvre le navigateur
+
+INSTALLATION SUR WINDOWS (une seule fois, Internet requis uniquement pour copier Node.js)
+  1. Installer Node.js (version 18 ou plus) : fichier .msi à copier avec une clé USB depuis un autre PC.
+  2. Copier ce dossier sur le PC (ex. C:\ChessAcademy).
+  3. Double-cliquer sur Demarrer.bat. Le navigateur s'ouvre sur http://localhost:4173/
+  4. Dans Chrome ou Edge : menu ⋮ > « Installer Chess Academy » (ou icône d'installation dans la barre d'adresse).
+     Après l'installation, l'application s'ouvre comme un programme et fonctionne sans le serveur
+     (les fichiers sont mis en cache par le navigateur ; voir VERIFICATION-HORS-LIGNE.md).
+
+ENSUITE, CHAQUE JOUR : Demarrer.bat (ou l'icône de l'application installée).
+
+TABLETTES / TÉLÉPHONES
+  Les données de chaque appareil restent sur l'appareil. Pour transférer : Paramètres > Sauvegarde > exporter un
+  fichier .json, le copier (clé USB, Bluetooth, WhatsApp...), puis l'importer sur l'autre appareil.
+  Il n'y a PAS de synchronisation automatique.
+  Installer sur Android exige une adresse https ou localhost ; en réseau local simple (http://192.168...)
+  l'application s'ouvre mais ne peut pas être « installée » : utiliser le mode fichier de sauvegarde.
+
+LOGICIELS TIERS
+  Stockfish (moteur d'échecs, WebAssembly) — licence GPL-3.0, texte dans app\engine\COPYING-GPL-3.0.txt.
+  chess.js (BSD-2), React (MIT), idb (ISC), polices Cairo et Inter (OFL), tous fournis localement.
+  Code source de l'application : dossier « src » du projet de développement.
+
+SAUVEGARDE ET RESTAURATION : voir SAUVEGARDE.md
+
+TESTER SUR UN TÉLÉPHONE
+  A) Rapide (même Wi-Fi que le PC) : double-clic sur Demarrer-telephone.bat, puis sur le téléphone ouvrir
+     http://ADRESSE-IPv4-DU-PC:4173/ . L'application fonctionne, mais le navigateur n'autorise PAS
+     l'installation ni le mode hors ligne en http simple (service worker réservé à https/localhost).
+  B) Complet (installation + hors ligne) : mettre le dossier « app » sur un hébergement statique https gratuit
+     (ex. glisser-déposer le dossier app sur https://app.netlify.com/drop, ou GitHub Pages), ouvrir l'adresse
+     https sur le téléphone, attendre le chargement complet, puis « Ajouter à l'écran d'accueil / Installer ».
+     Ensuite couper Internet et vérifier avec VERIFICATION-HORS-LIGNE.md. (Seule cette voie teste vraiment le hors-ligne mobile.)

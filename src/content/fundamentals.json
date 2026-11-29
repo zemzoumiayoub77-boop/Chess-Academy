@@ -1,0 +1,2811 @@
+{
+ "lessons": [
+  {
+   "id": "board",
+   "topic": "pieces",
+   "level": 1,
+   "order": 1,
+   "title": {
+    "ar": "الرقعة والإحداثيات",
+    "fr": "L’échiquier et les coordonnées",
+    "en": "The board and coordinates"
+   },
+   "summary": {
+    "ar": "تعرّف على المربعات الـ 64 وأسمائها.",
+    "fr": "Découvre les 64 cases et leurs noms."
+   },
+   "steps": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "text": {
+      "ar": "رقعة الشطرنج فيها 64 مربعًا: 8 أعمدة و8 صفوف. الأعمدة لها حروف من a إلى h، والصفوف لها أرقام من 1 إلى 8.",
+      "fr": "L’échiquier a 64 cases : 8 colonnes et 8 rangées. Les colonnes portent les lettres a à h, les rangées les chiffres 1 à 8."
+     }
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "text": {
+      "ar": "اسم المربع = حرف العمود + رقم الصف. هذا المربع الأخضر اسمه e4.",
+      "fr": "Nom de la case = lettre de la colonne + numéro de la rangée. La case verte s’appelle e4."
+     },
+     "marks": [
+      "e4"
+     ]
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "text": {
+      "ar": "عند بداية اللعبة يكون المربع الفاتح في الزاوية اليمنى للاعب الأبيض. المربع a1 داكن والمربع h1 فاتح.",
+      "fr": "Au départ, la case claire est dans le coin à droite du joueur blanc. a1 est foncée, h1 est claire."
+     },
+     "marks": [
+      "a1",
+      "h1"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "prompt": {
+      "ar": "المس المربع e4.",
+      "fr": "Touche la case e4."
+     },
+     "hint": {
+      "ar": "ابحث عن العمود e ثم الصف 4.",
+      "fr": "Cherche la colonne e puis la rangée 4."
+     },
+     "why": {
+      "ar": "e = العمود، 4 = الصف.",
+      "fr": "e = colonne, 4 = rangée."
+     },
+     "answers": [
+      "e4"
+     ]
+    },
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "prompt": {
+      "ar": "المس المربع الذي يقف عليه الملك الأبيض.",
+      "fr": "Touche la case du roi blanc."
+     },
+     "hint": {
+      "ar": "الملك الأبيض في الصف الأول.",
+      "fr": "Le roi blanc est sur la première rangée."
+     },
+     "why": {
+      "ar": "الملك الأبيض يبدأ في e1.",
+      "fr": "Le roi blanc commence en e1."
+     },
+     "answers": [
+      "e1"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "حرّك بيدق الملك من e2 إلى e4.",
+      "fr": "Joue le pion du roi de e2 en e4."
+     },
+     "hint": {
+      "ar": "البيدق يتقدم مربعين في أول حركة.",
+      "fr": "Le pion avance de deux cases au premier coup."
+     },
+     "why": {
+      "ar": "بيدق e2 تقدّم إلى e4.",
+      "fr": "Le pion e2 est avancé en e4."
+     },
+     "accept": [
+      "e4"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "كم مربعًا في رقعة الشطرنج؟",
+      "fr": "Combien de cases a un échiquier ?"
+     },
+     "options": [
+      {
+       "ar": "32",
+       "fr": "32"
+      },
+      {
+       "ar": "64",
+       "fr": "64"
+      },
+      {
+       "ar": "81",
+       "fr": "81"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "8 × 8 = 64 مربعًا.",
+      "fr": "8 × 8 = 64 cases."
+     }
+    },
+    {
+     "q": {
+      "ar": "كيف تسمى الأعمدة؟",
+      "fr": "Comment nomme-t-on les colonnes ?"
+     },
+     "options": [
+      {
+       "ar": "بالحروف a–h",
+       "fr": "Par les lettres a–h"
+      },
+      {
+       "ar": "بالأرقام 1–8",
+       "fr": "Par les chiffres 1–8"
+      },
+      {
+       "ar": "بالألوان",
+       "fr": "Par des couleurs"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الأعمدة حروف والصفوف أرقام.",
+      "fr": "Colonnes = lettres, rangées = chiffres."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما لون المربع a1؟",
+      "fr": "De quelle couleur est la case a1 ?"
+     },
+     "options": [
+      {
+       "ar": "فاتح",
+       "fr": "Claire"
+      },
+      {
+       "ar": "داكن",
+       "fr": "Foncée"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "المربع الفاتح يكون على يمين اللاعب الأبيض، لذلك a1 داكن.",
+      "fr": "La case claire est à droite des Blancs, donc a1 est foncée."
+     }
+    }
+   ]
+  },
+  {
+   "id": "placement",
+   "topic": "pieces",
+   "level": 1,
+   "order": 2,
+   "title": {
+    "ar": "وضع القطع في البداية",
+    "fr": "Placement initial des pièces",
+    "en": "Starting position"
+   },
+   "summary": {
+    "ar": "أين تقف كل قطعة قبل بدء المباراة؟",
+    "fr": "Où se place chaque pièce avant la partie ?"
+   },
+   "steps": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "text": {
+      "ar": "لكل لاعب 16 قطعة. في الصف الأول: قلعة، حصان، فيل، وزير، ملك، فيل، حصان، قلعة. وأمامها 8 بيادق.",
+      "fr": "Chaque joueur a 16 pièces. Sur la première rangée : tour, cavalier, fou, dame, roi, fou, cavalier, tour. Devant elles : 8 pions."
+     }
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "text": {
+      "ar": "الوزير يقف على مربع من لونه: الوزير الأبيض على d1 (فاتح) والوزير الأسود على d8 (داكن). الملك بجانبه على e1 و e8.",
+      "fr": "La dame se place sur sa couleur : dame blanche en d1 (case claire), dame noire en d8 (case foncée). Le roi est à côté, en e1 et e8."
+     },
+     "marks": [
+      "d1",
+      "d8"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "prompt": {
+      "ar": "المس المربع الذي يقف عليه الوزير الأسود.",
+      "fr": "Touche la case de la dame noire."
+     },
+     "hint": {
+      "ar": "الوزير الأسود على مربع داكن.",
+      "fr": "La dame noire est sur une case foncée."
+     },
+     "why": {
+      "ar": "الوزير الأسود يبدأ في d8.",
+      "fr": "La dame noire commence en d8."
+     },
+     "answers": [
+      "d8"
+     ]
+    },
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا يقف عليه حصان أبيض.",
+      "fr": "Touche une case où se trouve un cavalier blanc."
+     },
+     "hint": {
+      "ar": "الأحصنة بجانب القلعتين.",
+      "fr": "Les cavaliers sont à côté des tours."
+     },
+     "why": {
+      "ar": "الحصانان الأبيضان في b1 و g1.",
+      "fr": "Les cavaliers blancs sont en b1 et g1."
+     },
+     "answers": [
+      "b1",
+      "g1"
+     ]
+    },
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا تقف عليه قلعة سوداء.",
+      "fr": "Touche une case où se trouve une tour noire."
+     },
+     "hint": {
+      "ar": "القلاع في الزوايا.",
+      "fr": "Les tours sont dans les coins."
+     },
+     "why": {
+      "ar": "القلعتان السوداوان في a8 و h8.",
+      "fr": "Les tours noires sont en a8 et h8."
+     },
+     "answers": [
+      "a8",
+      "h8"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "كم بيدقًا لدى كل لاعب؟",
+      "fr": "Combien de pions a chaque joueur ?"
+     },
+     "options": [
+      {
+       "ar": "6",
+       "fr": "6"
+      },
+      {
+       "ar": "8",
+       "fr": "8"
+      },
+      {
+       "ar": "10",
+       "fr": "10"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "8 بيادق لكل لاعب.",
+      "fr": "8 pions par joueur."
+     }
+    },
+    {
+     "q": {
+      "ar": "أين تقف القلاع؟",
+      "fr": "Où se placent les tours ?"
+     },
+     "options": [
+      {
+       "ar": "في الزوايا",
+       "fr": "Dans les coins"
+      },
+      {
+       "ar": "بجانب الملك",
+       "fr": "À côté du roi"
+      },
+      {
+       "ar": "أمام البيادق",
+       "fr": "Devant les pions"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "القلاع في زوايا الرقعة.",
+      "fr": "Les tours sont dans les coins."
+     }
+    },
+    {
+     "q": {
+      "ar": "الوزير الأبيض يبدأ على:",
+      "fr": "La dame blanche commence sur :"
+     },
+     "options": [
+      {
+       "ar": "e1",
+       "fr": "e1"
+      },
+      {
+       "ar": "d1",
+       "fr": "d1"
+      },
+      {
+       "ar": "c1",
+       "fr": "c1"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "الوزير على d1 والملك على e1.",
+      "fr": "La dame est en d1 et le roi en e1."
+     }
+    }
+   ]
+  },
+  {
+   "id": "king",
+   "topic": "pieces",
+   "level": 1,
+   "order": 3,
+   "title": {
+    "ar": "الملك",
+    "fr": "Le roi",
+    "en": "The king"
+   },
+   "summary": {
+    "ar": "القطعة الأهم: تتحرك مربعًا واحدًا فقط.",
+    "fr": "La pièce la plus importante : une seule case à la fois."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/8/8/3K4/8/8/8 w - - 0 1",
+     "text": {
+      "ar": "الملك يتحرك مربعًا واحدًا في أي اتجاه: أمام، خلف، يمين، يسار، أو قطريًا. النقاط تبيّن حركاته.",
+      "fr": "Le roi se déplace d’une case dans toutes les directions : devant, derrière, côtés, diagonales. Les points montrent ses coups."
+     },
+     "show": "d4"
+    },
+    {
+     "fen": "8/8/8/3k4/8/3K4/8/8 w - - 0 1",
+     "text": {
+      "ar": "الملك لا يستطيع الاقتراب من الملك الآخر، لأن ذلك يضعه في كش. الملك الأبيض لا يقدر على c4 و d4 و e4.",
+      "fr": "Le roi ne peut pas s’approcher du roi adverse, car il serait en échec. Le roi blanc ne peut pas aller en c4, d4, e4."
+     },
+     "show": "d3"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/8/8/8/3K4/8/8/8 w - - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا يستطيع الملك الأبيض الذهاب إليه.",
+      "fr": "Touche une case où le roi blanc peut aller."
+     },
+     "hint": {
+      "ar": "مربع واحد حوله.",
+      "fr": "Une case voisine."
+     },
+     "why": {
+      "ar": "الملك يتحرك إلى أي مربع مجاور.",
+      "fr": "Le roi va sur n’importe quelle case voisine."
+     },
+     "from": "d4"
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/4p3/3K4/8/8/8 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل البيدق الأسود بالملك.",
+      "fr": "Capture le pion noir avec le roi."
+     },
+     "hint": {
+      "ar": "البيدق قطري من الملك.",
+      "fr": "Le pion est en diagonale."
+     },
+     "why": {
+      "ar": "الملك أكل البيدق على e5 لأن المربع غير محمي.",
+      "fr": "Le roi prend le pion en e5 car il n’est pas protégé."
+     },
+     "accept": [
+      "Kxe5"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/3K4/8/8/8 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "تقدّم بالملك مربعًا واحدًا إلى الصف الخامس.",
+      "fr": "Avance le roi d’une case vers la 5e rangée."
+     },
+     "hint": {
+      "ar": "الصف الخامس فوق الملك مباشرة.",
+      "fr": "La 5e rangée est juste au-dessus."
+     },
+     "why": {
+      "ar": "الملك يتحرك مربعًا واحدًا.",
+      "fr": "Le roi bouge d’une seule case."
+     },
+     "accept": [
+      "Kc5",
+      "Kd5",
+      "Ke5"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "كم مربعًا يتحرك الملك في الدور الواحد؟",
+      "fr": "De combien de cases le roi se déplace-t-il ?"
+     },
+     "options": [
+      {
+       "ar": "مربعًا واحدًا",
+       "fr": "Une case"
+      },
+      {
+       "ar": "مربعين",
+       "fr": "Deux cases"
+      },
+      {
+       "ar": "أي عدد",
+       "fr": "Autant qu’il veut"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الملك بطيء: مربع واحد.",
+      "fr": "Le roi est lent : une case."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يمكن للملك أن يقف بجانب الملك الآخر؟",
+      "fr": "Un roi peut-il se placer à côté de l’autre roi ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "هذا يعني أنه في كش، وهو ممنوع.",
+      "fr": "Il serait en échec : c’est interdit."
+     }
+    },
+    {
+     "q": {
+      "ar": "ماذا يحدث إذا أُسر الملك؟",
+      "fr": "Que se passe-t-il si le roi est capturé ?"
+     },
+     "options": [
+      {
+       "ar": "تنتهي اللعبة بالكش مات قبل ذلك",
+       "fr": "La partie finit par échec et mat avant"
+      },
+      {
+       "ar": "يتابع اللاعب",
+       "fr": "Le joueur continue"
+      },
+      {
+       "ar": "يعود الملك",
+       "fr": "Le roi revient"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا يُؤكل الملك أبدًا؛ تنتهي اللعبة بالكش مات.",
+      "fr": "Le roi n’est jamais capturé : la partie s’arrête à l’échec et mat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "queen",
+   "topic": "pieces",
+   "level": 1,
+   "order": 4,
+   "title": {
+    "ar": "الوزير",
+    "fr": "La dame",
+    "en": "The queen"
+   },
+   "summary": {
+    "ar": "أقوى قطعة: تتحرك كالقلعة والفيل معًا.",
+    "fr": "La pièce la plus puissante : tour + fou."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/8/8/3Q4/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "الوزير يتحرك أي عدد من المربعات في خط مستقيم: أفقيًا، عموديًا أو قطريًا، دون القفز فوق القطع.",
+      "fr": "La dame se déplace d’autant de cases qu’elle veut en ligne droite : horizontale, verticale ou diagonale, sans sauter de pièce."
+     },
+     "show": "d4"
+    },
+    {
+     "fen": "4k3/8/8/3p4/8/8/3Q4/4K3 w - - 0 1",
+     "text": {
+      "ar": "الوزير يأكل أول قطعة في طريقه، ولا يتخطاها. هنا يستطيع أكل البيدق على d5.",
+      "fr": "La dame capture la première pièce rencontrée, sans la dépasser. Ici elle peut prendre le pion d5."
+     },
+     "show": "d2",
+     "arrows": [
+      "d2d5"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/8/8/8/3Q4/8/8/4K3 w - - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا يستطيع الوزير الأبيض الذهاب إليه.",
+      "fr": "Touche une case où la dame blanche peut aller."
+     },
+     "hint": {
+      "ar": "أي خط مستقيم.",
+      "fr": "N’importe quelle ligne droite."
+     },
+     "why": {
+      "ar": "الوزير يجمع حركة القلعة والفيل.",
+      "fr": "La dame combine tour et fou."
+     },
+     "from": "d4"
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/3Q2r1/8/8/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل القلعة السوداء بالوزير.",
+      "fr": "Prends la tour noire avec la dame."
+     },
+     "hint": {
+      "ar": "القلعة على نفس الصف.",
+      "fr": "La tour est sur la même rangée."
+     },
+     "why": {
+      "ar": "الوزير يتحرك أفقيًا ويأكل على g4.",
+      "fr": "La dame glisse horizontalement et prend en g4."
+     },
+     "accept": [
+      "Qxg4"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/3Q4/8/8/4K3 w - - 0 1",
+     "goal": "check",
+     "prompt": {
+      "ar": "ضع الملك الأسود في كش بالوزير.",
+      "fr": "Mets le roi noir en échec avec la dame."
+     },
+     "hint": {
+      "ar": "ابحث عن عمود الملك الأسود.",
+      "fr": "Regarde la colonne du roi noir."
+     },
+     "why": {
+      "ar": "الوزير يهاجم الملك من بعيد.",
+      "fr": "La dame attaque le roi à distance."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "الوزير يجمع حركة:",
+      "fr": "La dame combine les mouvements de :"
+     },
+     "options": [
+      {
+       "ar": "القلعة والفيل",
+       "fr": "La tour et du fou"
+      },
+      {
+       "ar": "الحصان والبيدق",
+       "fr": "Le cavalier et du pion"
+      },
+      {
+       "ar": "الملك فقط",
+       "fr": "Du roi seulement"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "قلعة + فيل = وزير.",
+      "fr": "Tour + fou = dame."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يقفز الوزير فوق القطع؟",
+      "fr": "La dame saute-t-elle par-dessus les pièces ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "فقط الحصان يقفز.",
+      "fr": "Seul le cavalier saute."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما اسم القطعة الأقوى؟",
+      "fr": "Quelle est la pièce la plus forte ?"
+     },
+     "options": [
+      {
+       "ar": "الوزير",
+       "fr": "La dame"
+      },
+      {
+       "ar": "الحصان",
+       "fr": "Le cavalier"
+      },
+      {
+       "ar": "البيدق",
+       "fr": "Le pion"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الوزير أقوى قطعة.",
+      "fr": "La dame est la plus forte."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rook",
+   "topic": "pieces",
+   "level": 1,
+   "order": 5,
+   "title": {
+    "ar": "القلعة",
+    "fr": "La tour",
+    "en": "The rook"
+   },
+   "summary": {
+    "ar": "تتحرك في خطوط مستقيمة: أفقيًا وعموديًا.",
+    "fr": "Elle va en ligne droite : horizontale et verticale."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/8/8/3R4/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "القلعة تتحرك أفقيًا أو عموديًا، أي عدد من المربعات، لكن ليس قطريًا.",
+      "fr": "La tour se déplace horizontalement ou verticalement, d’autant de cases qu’on veut, jamais en diagonale."
+     },
+     "show": "d4"
+    },
+    {
+     "fen": "4k3/8/8/3p4/3R4/3P4/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "القلعة لا تقفز. هنا بيدق أسود أمامها تستطيع أكله، وبيدق أبيض خلفها يمنعها.",
+      "fr": "La tour ne saute pas. Un pion noir devant elle peut être pris, un pion blanc derrière la bloque."
+     },
+     "show": "d4"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/8/8/3p4/3R4/3P4/8/4K3 w - - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا تستطيع القلعة الذهاب إليه.",
+      "fr": "Touche une case où la tour peut aller."
+     },
+     "hint": {
+      "ar": "أفقيًا أو عموديًا.",
+      "fr": "Horizontalement ou verticalement."
+     },
+     "why": {
+      "ar": "القلعة لا تتخطى القطع.",
+      "fr": "La tour ne passe pas par-dessus les pièces."
+     },
+     "from": "d4"
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/3p4/3R4/3P4/8/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل البيدق الأسود بالقلعة.",
+      "fr": "Prends le pion noir avec la tour."
+     },
+     "hint": {
+      "ar": "إلى الأمام مباشرة.",
+      "fr": "Tout droit devant."
+     },
+     "why": {
+      "ar": "القلعة أكلت على d5.",
+      "fr": "La tour prend en d5."
+     },
+     "accept": [
+      "Rxd5"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/3R4/8/8/4K3 w - - 0 1",
+     "goal": "check",
+     "prompt": {
+      "ar": "اعمل كش للملك الأسود بالقلعة.",
+      "fr": "Fais échec au roi noir avec la tour."
+     },
+     "hint": {
+      "ar": "العمود e أو الصف 8.",
+      "fr": "Colonne e ou rangée 8."
+     },
+     "why": {
+      "ar": "القلعة تهاجم الملك على خط مستقيم.",
+      "fr": "La tour attaque le roi en ligne."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "القلعة تتحرك:",
+      "fr": "La tour se déplace :"
+     },
+     "options": [
+      {
+       "ar": "قطريًا",
+       "fr": "En diagonale"
+      },
+      {
+       "ar": "أفقيًا وعموديًا",
+       "fr": "En ligne et colonne"
+      },
+      {
+       "ar": "على شكل L",
+       "fr": "En L"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "القلعة: خطوط مستقيمة.",
+      "fr": "Tour : lignes droites."
+     }
+    },
+    {
+     "q": {
+      "ar": "أين تبدأ القلاع؟",
+      "fr": "Où commencent les tours ?"
+     },
+     "options": [
+      {
+       "ar": "الزوايا",
+       "fr": "Dans les coins"
+      },
+      {
+       "ar": "الوسط",
+       "fr": "Au centre"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "في زوايا الرقعة.",
+      "fr": "Dans les coins de l’échiquier."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل تقفز القلعة؟",
+      "fr": "La tour saute-t-elle ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "لا تقفز، إلا في حالة التبييت (مع الملك).",
+      "fr": "Non, sauf lors du roque (avec le roi)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "bishop",
+   "topic": "pieces",
+   "level": 1,
+   "order": 6,
+   "title": {
+    "ar": "الفيل",
+    "fr": "Le fou",
+    "en": "The bishop"
+   },
+   "summary": {
+    "ar": "يتحرك قطريًا ويبقى على لون واحد.",
+    "fr": "Il va en diagonale et reste sur sa couleur."
+   },
+   "steps": [
+    {
+     "fen": "6k1/8/8/8/4B3/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "الفيل يتحرك قطريًا أي عدد من المربعات. لا يقفز فوق القطع.",
+      "fr": "Le fou se déplace en diagonale, d’autant de cases qu’on veut. Il ne saute pas."
+     },
+     "show": "e4"
+    },
+    {
+     "fen": "6k1/8/8/8/4B3/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "كل فيل يبقى طوال المباراة على لون واحد: فيل المربعات الفاتحة وفيل المربعات الداكنة. لذلك لكل لاعب فيلان.",
+      "fr": "Chaque fou reste toute la partie sur une même couleur : fou des cases claires et fou des cases foncées. Chaque joueur en a deux."
+     },
+     "show": "e4",
+     "marks": [
+      "e4"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "6k1/8/8/8/4B3/8/8/4K3 w - - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا يستطيع الفيل الذهاب إليه.",
+      "fr": "Touche une case où le fou peut aller."
+     },
+     "hint": {
+      "ar": "قطريًا فقط.",
+      "fr": "Seulement en diagonale."
+     },
+     "why": {
+      "ar": "الفيل يتحرك على القطر.",
+      "fr": "Le fou suit les diagonales."
+     },
+     "from": "e4"
+    },
+    {
+     "type": "move",
+     "fen": "6k1/8/5p2/8/3B4/8/8/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل البيدق الأسود بالفيل.",
+      "fr": "Prends le pion noir avec le fou."
+     },
+     "hint": {
+      "ar": "البيدق على نفس القطر.",
+      "fr": "Le pion est sur la même diagonale."
+     },
+     "why": {
+      "ar": "الفيل أكل على f6.",
+      "fr": "Le fou prend en f6."
+     },
+     "accept": [
+      "Bxf6"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "6k1/8/8/8/4B3/8/8/4K3 w - - 0 1",
+     "goal": "check",
+     "prompt": {
+      "ar": "اعمل كش للملك الأسود بالفيل.",
+      "fr": "Fais échec au roi noir avec le fou."
+     },
+     "hint": {
+      "ar": "اذهب إلى قطر g8.",
+      "fr": "Va sur une diagonale de g8."
+     },
+     "why": {
+      "ar": "الفيل يهاجم الملك قطريًا.",
+      "fr": "Le fou attaque le roi en diagonale."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "الفيل يتحرك:",
+      "fr": "Le fou se déplace :"
+     },
+     "options": [
+      {
+       "ar": "قطريًا",
+       "fr": "En diagonale"
+      },
+      {
+       "ar": "عموديًا",
+       "fr": "Verticalement"
+      },
+      {
+       "ar": "كالحصان",
+       "fr": "Comme le cavalier"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الفيل قطري.",
+      "fr": "Le fou est diagonal."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يغيّر الفيل لون مربعاته؟",
+      "fr": "Un fou change-t-il de couleur de case ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "يبقى دائمًا على نفس اللون.",
+      "fr": "Il reste toujours sur la même couleur."
+     }
+    },
+    {
+     "q": {
+      "ar": "كم فيلًا لكل لاعب؟",
+      "fr": "Combien de fous par joueur ?"
+     },
+     "options": [
+      {
+       "ar": "1",
+       "fr": "1"
+      },
+      {
+       "ar": "2",
+       "fr": "2"
+      },
+      {
+       "ar": "4",
+       "fr": "4"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "فيلان: فاتح وداكن.",
+      "fr": "Deux fous : clair et foncé."
+     }
+    }
+   ]
+  },
+  {
+   "id": "knight",
+   "topic": "pieces",
+   "level": 1,
+   "order": 7,
+   "title": {
+    "ar": "الحصان",
+    "fr": "Le cavalier",
+    "en": "The knight"
+   },
+   "summary": {
+    "ar": "الوحيد الذي يقفز: حركة على شكل حرف L.",
+    "fr": "Le seul qui saute : un mouvement en L."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/8/8/3N4/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "الحصان يتحرك على شكل L: مربعان في اتجاه ثم مربع في اتجاه عمودي عليه. هذه كل حركاته الممكنة.",
+      "fr": "Le cavalier se déplace en L : deux cases dans une direction puis une case à angle droit. Voici tous ses coups."
+     },
+     "show": "d4"
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "text": {
+      "ar": "الحصان يستطيع القفز فوق القطع الأخرى. في البداية يخرج الحصان من b1 إلى a3 أو c3.",
+      "fr": "Le cavalier peut sauter par-dessus les autres pièces. Au départ, le cavalier b1 peut aller en a3 ou c3."
+     },
+     "show": "b1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا يستطيع الحصان g1 الذهاب إليه.",
+      "fr": "Touche une case où le cavalier g1 peut aller."
+     },
+     "hint": {
+      "ar": "يقفز فوق البيادق.",
+      "fr": "Il saute par-dessus les pions."
+     },
+     "why": {
+      "ar": "من g1 يستطيع الحصان الذهاب إلى f3 أو h3 فقط، لأن e2 محتل بقطعة من فريقه.",
+      "fr": "Depuis g1, le cavalier va en f3 ou h3 seulement : e2 est occupée par un de ses pions."
+     },
+     "from": "g1"
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/5p2/3N4/8/8/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل البيدق الأسود بالحصان.",
+      "fr": "Prends le pion noir avec le cavalier."
+     },
+     "hint": {
+      "ar": "مربعان إلى اليمين ومربع للأعلى.",
+      "fr": "Deux cases à droite et une en haut."
+     },
+     "why": {
+      "ar": "حركة L من d4 إلى f5.",
+      "fr": "Un L de d4 à f5."
+     },
+     "accept": [
+      "Nxf5"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/3N4/8/8/8/4K3 w - - 0 1",
+     "goal": "check",
+     "prompt": {
+      "ar": "اعمل كش للملك الأسود بالحصان.",
+      "fr": "Fais échec au roi noir avec le cavalier."
+     },
+     "hint": {
+      "ar": "اذهب إلى c7 أو f6.",
+      "fr": "Va en c7 ou f6."
+     },
+     "why": {
+      "ar": "الحصان يهاجم e8 من c7 أو f6.",
+      "fr": "Le cavalier attaque e8 depuis c7 ou f6."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "حركة الحصان تشبه حرف:",
+      "fr": "Le mouvement du cavalier ressemble à la lettre :"
+     },
+     "options": [
+      {
+       "ar": "L",
+       "fr": "L"
+      },
+      {
+       "ar": "T",
+       "fr": "T"
+      },
+      {
+       "ar": "X",
+       "fr": "X"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "مربعان ومربع.",
+      "fr": "Deux cases puis une."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يقفز الحصان فوق القطع؟",
+      "fr": "Le cavalier saute-t-il ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "هو الوحيد الذي يقفز.",
+      "fr": "C’est le seul qui saute."
+     }
+    },
+    {
+     "q": {
+      "ar": "كم حركة للحصان في وسط الرقعة؟",
+      "fr": "Combien de coups a un cavalier au centre ?"
+     },
+     "options": [
+      {
+       "ar": "4",
+       "fr": "4"
+      },
+      {
+       "ar": "8",
+       "fr": "8"
+      },
+      {
+       "ar": "12",
+       "fr": "12"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "8 حركات.",
+      "fr": "8 coups."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pawn",
+   "topic": "pieces",
+   "level": 1,
+   "order": 8,
+   "title": {
+    "ar": "البيدق",
+    "fr": "Le pion",
+    "en": "The pawn"
+   },
+   "summary": {
+    "ar": "يتقدم للأمام ويأكل قطريًا.",
+    "fr": "Il avance tout droit et prend en diagonale."
+   },
+   "steps": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "text": {
+      "ar": "البيدق يتقدم مربعًا واحدًا للأمام. في أول حركة له يمكنه التقدم مربعين. لا يرجع إلى الخلف أبدًا.",
+      "fr": "Le pion avance d’une case. À son premier coup il peut avancer de deux cases. Il ne recule jamais."
+     },
+     "show": "e2"
+    },
+    {
+     "fen": "4k3/8/8/3p4/4P3/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "البيدق يأكل قطريًا فقط، وليس إلى الأمام. هنا يستطيع البيدق e4 أكل d5.",
+      "fr": "Le pion capture seulement en diagonale, pas devant lui. Ici le pion e4 peut prendre d5."
+     },
+     "show": "e4",
+     "arrows": [
+      "e4d5"
+     ]
+    },
+    {
+     "fen": "4k3/8/8/4p3/4P3/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "البيدق لا يستطيع التقدم إذا كانت هناك قطعة أمامه مباشرة.",
+      "fr": "Un pion ne peut pas avancer si une pièce se trouve juste devant lui."
+     },
+     "show": "e4"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا يستطيع بيدق e2 الذهاب إليه.",
+      "fr": "Touche une case où le pion e2 peut aller."
+     },
+     "hint": {
+      "ar": "مربع أو مربعان للأمام.",
+      "fr": "Une ou deux cases devant."
+     },
+     "why": {
+      "ar": "e3 أو e4.",
+      "fr": "e3 ou e4."
+     },
+     "from": "e2"
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/3p4/4P3/8/8/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل البيدق الأسود.",
+      "fr": "Prends le pion noir."
+     },
+     "hint": {
+      "ar": "البيدق يأكل قطريًا.",
+      "fr": "Le pion prend en diagonale."
+     },
+     "why": {
+      "ar": "e4 يأكل d5 قطريًا.",
+      "fr": "e4 prend d5 en diagonale."
+     },
+     "accept": [
+      "exd5"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "حرّك أي بيدق مربعين إلى الأمام.",
+      "fr": "Avance un pion de deux cases."
+     },
+     "hint": {
+      "ar": "في أول حركة فقط.",
+      "fr": "Seulement au premier coup."
+     },
+     "why": {
+      "ar": "أول حركة للبيدق يمكن أن تكون مربعين.",
+      "fr": "Le premier coup du pion peut être de deux cases."
+     },
+     "accept": [
+      "a4",
+      "b4",
+      "c4",
+      "d4",
+      "e4",
+      "f4",
+      "g4",
+      "h4"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "البيدق يأكل:",
+      "fr": "Le pion capture :"
+     },
+     "options": [
+      {
+       "ar": "للأمام",
+       "fr": "Devant lui"
+      },
+      {
+       "ar": "قطريًا",
+       "fr": "En diagonale"
+      },
+      {
+       "ar": "للخلف",
+       "fr": "Derrière"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "قطريًا فقط.",
+      "fr": "Seulement en diagonale."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يرجع البيدق؟",
+      "fr": "Le pion peut-il reculer ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "لا يرجع أبدًا.",
+      "fr": "Jamais."
+     }
+    },
+    {
+     "q": {
+      "ar": "كم مربعًا في أول حركة؟",
+      "fr": "Combien de cases au premier coup ?"
+     },
+     "options": [
+      {
+       "ar": "1 فقط",
+       "fr": "1 seulement"
+      },
+      {
+       "ar": "1 أو 2",
+       "fr": "1 ou 2"
+      },
+      {
+       "ar": "3",
+       "fr": "3"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "مربع أو مربعان.",
+      "fr": "Une ou deux."
+     }
+    }
+   ]
+  },
+  {
+   "id": "capture",
+   "topic": "pieces",
+   "level": 1,
+   "order": 9,
+   "title": {
+    "ar": "الأكل",
+    "fr": "La prise",
+    "en": "Capturing"
+   },
+   "summary": {
+    "ar": "كيف نأكل قطعة الخصم؟",
+    "fr": "Comment prendre une pièce adverse ?"
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/8/3p4/4P3/8/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "نأكل قطعة الخصم بوضع قطعتنا على مربعها. تُزال القطعة المأكولة من الرقعة.",
+      "fr": "On prend une pièce adverse en posant notre pièce sur sa case. La pièce prise quitte l’échiquier."
+     },
+     "arrows": [
+      "e4d5"
+     ]
+    },
+    {
+     "fen": "4k3/8/8/8/8/8/3P4/3RK3 w - - 0 1",
+     "text": {
+      "ar": "لا نأكل قطعنا. هنا القلعة لا تستطيع أكل البيدق الأبيض أو الملك. وعمومًا الأكل اختياري ما عدا ما يفرضه الكش.",
+      "fr": "On ne prend pas ses propres pièces. Ici la tour ne peut pas prendre son pion ni son roi. La prise est facultative, sauf pour sortir d’un échec."
+     },
+     "show": "d1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/3q4/8/8/3RK3 w - - 0 1",
+     "goal": "capture",
+     "prompt": {
+      "ar": "كُل وزير الخصم.",
+      "fr": "Prends la dame adverse."
+     },
+     "hint": {
+      "ar": "القلعة على نفس العمود.",
+      "fr": "La tour est sur la même colonne."
+     },
+     "why": {
+      "ar": "القلعة أكلت الوزير على d4.",
+      "fr": "La tour prend la dame en d4."
+     }
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/2n5/8/4B3/8/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل الحصان الأسود.",
+      "fr": "Prends le cavalier noir."
+     },
+     "hint": {
+      "ar": "قطريًا.",
+      "fr": "En diagonale."
+     },
+     "why": {
+      "ar": "الفيل أكل على c5.",
+      "fr": "Le fou prend en c5."
+     },
+     "accept": [
+      "Bxc5"
+     ]
+    },
+    {
+     "type": "tap",
+     "fen": "4k3/8/8/8/8/8/3P4/3RK3 w - - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا تستطيع القلعة d1 الذهاب إليه.",
+      "fr": "Touche une case où la tour d1 peut aller."
+     },
+     "hint": {
+      "ar": "الملك والبيدق يمنعانها.",
+      "fr": "Le roi et le pion la bloquent."
+     },
+     "why": {
+      "ar": "لا تقفز، ولا تأكل قطعها.",
+      "fr": "Elle ne saute pas et ne prend pas ses pièces."
+     },
+     "from": "d1"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ماذا يحدث للقطعة المأكولة؟",
+      "fr": "Que devient la pièce prise ?"
+     },
+     "options": [
+      {
+       "ar": "تُزال من الرقعة",
+       "fr": "Elle est retirée"
+      },
+      {
+       "ar": "تعود لصاحبها",
+       "fr": "Elle revient à son propriétaire"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "تخرج من اللعبة.",
+      "fr": "Elle sort de la partie."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل نأكل قطعنا؟",
+      "fr": "Peut-on prendre ses propres pièces ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "ممنوع.",
+      "fr": "Interdit."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يمكن أكل الملك؟",
+      "fr": "Peut-on capturer le roi ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا، هناك كش مات",
+       "fr": "Non, il y a échec et mat"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "اللعبة تنتهي بالكش مات.",
+      "fr": "La partie se termine par échec et mat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "topic": "rules",
+   "level": 1,
+   "order": 10,
+   "title": {
+    "ar": "الكش",
+    "fr": "L’échec",
+    "en": "Check"
+   },
+   "summary": {
+    "ar": "الملك مهدَّد: يجب إنقاذه فورًا.",
+    "fr": "Le roi est menacé : il faut réagir."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/8/8/8/8/8/4RK2 b - - 0 1",
+     "text": {
+      "ar": "عندما تهدد قطعة الملك نقول «كش». الملك الأسود هنا في كش من القلعة.",
+      "fr": "Quand une pièce menace le roi on dit « échec ». Le roi noir est en échec de la tour."
+     },
+     "arrows": [
+      "e1e8"
+     ],
+     "expect": "check"
+    },
+    {
+     "fen": "3qk3/8/8/8/8/8/8/4RK2 b - - 0 1",
+     "text": {
+      "ar": "هناك 3 طرق للخروج من الكش: 1) تحريك الملك، 2) وضع قطعة في الطريق، 3) أكل القطعة المهاجمة.",
+      "fr": "Trois façons de parer un échec : 1) déplacer le roi, 2) s’interposer, 3) capturer la pièce attaquante."
+     },
+     "arrows": [
+      "d8e7"
+     ],
+     "expect": "check"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/8/8/8/4RK2 b - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "حرّك الملك الأسود ليخرج من الكش.",
+      "fr": "Déplace le roi noir pour sortir de l’échec."
+     },
+     "hint": {
+      "ar": "ليس على العمود e.",
+      "fr": "Pas sur la colonne e."
+     },
+     "why": {
+      "ar": "الملك ابتعد عن خط القلعة.",
+      "fr": "Le roi a quitté la ligne de la tour."
+     },
+     "accept": [
+      "Kd8",
+      "Kf8",
+      "Kd7",
+      "Kf7"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "3qk3/8/8/8/8/8/8/4RK2 b - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "ضع الوزير في طريق القلعة.",
+      "fr": "Interpose la dame."
+     },
+     "hint": {
+      "ar": "الوزير يتحرك قطريًا.",
+      "fr": "La dame va en diagonale."
+     },
+     "why": {
+      "ar": "Qe7 يحجب الكش.",
+      "fr": "Qe7 bloque l’échec."
+     },
+     "accept": [
+      "Qe7"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/8/8/4q3/4RK2 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "اخرج من الكش بأكل الوزير.",
+      "fr": "Sors de l’échec en prenant la dame."
+     },
+     "hint": {
+      "ar": "الوزير بجانب القلعة.",
+      "fr": "La dame est à côté de la tour."
+     },
+     "why": {
+      "ar": "أكل المهاجم يحل المشكلة.",
+      "fr": "Prendre l’attaquant règle le problème."
+     },
+     "accept": [
+      "Rxe2",
+      "Kxe2"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ماذا نقول عندما يُهدَّد الملك؟",
+      "fr": "Que dit-on quand le roi est menacé ?"
+     },
+     "options": [
+      {
+       "ar": "كش",
+       "fr": "Échec"
+      },
+      {
+       "ar": "مات",
+       "fr": "Mat"
+      },
+      {
+       "ar": "بات",
+       "fr": "Pat"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الكش = تهديد.",
+      "fr": "Échec = menace."
+     }
+    },
+    {
+     "q": {
+      "ar": "كم طريقة للخروج من الكش؟",
+      "fr": "Combien de façons de parer un échec ?"
+     },
+     "options": [
+      {
+       "ar": "1",
+       "fr": "1"
+      },
+      {
+       "ar": "3",
+       "fr": "3"
+      },
+      {
+       "ar": "5",
+       "fr": "5"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "تحريك الملك، الحجب، الأكل.",
+      "fr": "Déplacer, interposer, capturer."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يمكنك ترك ملكك في كش؟",
+      "fr": "Peut-on laisser son roi en échec ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "يجب الخروج من الكش فورًا.",
+      "fr": "Il faut sortir de l’échec tout de suite."
+     }
+    }
+   ]
+  },
+  {
+   "id": "checkmate",
+   "topic": "rules",
+   "level": 1,
+   "order": 11,
+   "title": {
+    "ar": "الكش مات",
+    "fr": "L’échec et mat",
+    "en": "Checkmate"
+   },
+   "summary": {
+    "ar": "لا مهرب: انتهت المباراة.",
+    "fr": "Pas d’issue : la partie est gagnée."
+   },
+   "steps": [
+    {
+     "fen": "R5k1/5ppp/8/8/8/8/8/4K3 b - - 0 1",
+     "text": {
+      "ar": "الكش مات: الملك في كش ولا يوجد أي حل (لا تحريك، لا حجب، لا أكل). من يعمل الكش مات يفوز.",
+      "fr": "Échec et mat : le roi est en échec et aucune parade n’existe. Celui qui mate gagne."
+     },
+     "arrows": [
+      "a8g8"
+     ],
+     "expect": "checkmate"
+    },
+    {
+     "fen": "r1bqkb1r/pppp1Qpp/2n2n2/4p3/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 0 4",
+     "text": {
+      "ar": "مات الراعي الشهير: الوزير على f7 مدعوم بالفيل c4، فلا يستطيع الملك أكله.",
+      "fr": "Le mat du berger : la dame en f7 est protégée par le fou c4, le roi ne peut pas la prendre."
+     },
+     "arrows": [
+      "f7e8",
+      "c4f7"
+     ],
+     "expect": "checkmate"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل كش مات في نقلة واحدة.",
+      "fr": "Mate en un coup."
+     },
+     "hint": {
+      "ar": "الصف الأخير.",
+      "fr": "La dernière rangée."
+     },
+     "why": {
+      "ar": "القلعة على a8 والبيادق تحجب الملك.",
+      "fr": "Ra8 : les pions bloquent leur propre roi."
+     }
+    },
+    {
+     "type": "move",
+     "fen": "7k/8/6K1/8/8/8/8/Q7 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل كش مات بالوزير.",
+      "fr": "Mate avec la dame."
+     },
+     "hint": {
+      "ar": "الصف 8 أو العمود h.",
+      "fr": "Rangée 8 ou colonne h."
+     },
+     "why": {
+      "ar": "الملك الأبيض يحرس g7 و h7.",
+      "fr": "Le roi blanc contrôle g7 et h7."
+     }
+    },
+    {
+     "type": "move",
+     "fen": "5k2/8/5K2/8/8/8/8/7R w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل كش مات بالقلعة.",
+      "fr": "Mate avec la tour."
+     },
+     "hint": {
+      "ar": "الصف الثامن.",
+      "fr": "La huitième rangée."
+     },
+     "why": {
+      "ar": "Rh8# والملك الأبيض يغطي الباقي.",
+      "fr": "Rh8# et le roi blanc couvre le reste."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "متى تنتهي المباراة بالكش مات؟",
+      "fr": "Quand la partie finit-elle par mat ?"
+     },
+     "options": [
+      {
+       "ar": "الملك في كش ولا حل",
+       "fr": "Roi en échec sans parade"
+      },
+      {
+       "ar": "نفقد وزيرًا",
+       "fr": "On perd la dame"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا حل = كش مات.",
+      "fr": "Pas de parade = mat."
+     }
+    },
+    {
+     "q": {
+      "ar": "من يفوز؟",
+      "fr": "Qui gagne ?"
+     },
+     "options": [
+      {
+       "ar": "من عمل الكش مات",
+       "fr": "Celui qui mate"
+      },
+      {
+       "ar": "الأقوى مادة",
+       "fr": "Celui qui a le plus de matériel"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "اللاعب الذي يعمل الكش مات.",
+      "fr": "Celui qui donne le mat."
+     }
+    },
+    {
+     "q": {
+      "ar": "كم نقلة في مات الراعي؟",
+      "fr": "Combien de coups pour le mat du berger ?"
+     },
+     "options": [
+      {
+       "ar": "4 للأبيض",
+       "fr": "4 pour les Blancs"
+      },
+      {
+       "ar": "10",
+       "fr": "10"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "رباعي: e4، Bc4، Qh5، Qxf7#.",
+      "fr": "Quatre : e4, Fc4, Dh5, Dxf7#."
+     }
+    }
+   ]
+  },
+  {
+   "id": "stalemate",
+   "topic": "rules",
+   "level": 2,
+   "order": 12,
+   "title": {
+    "ar": "البات (التعادل)",
+    "fr": "Le pat",
+    "en": "Stalemate"
+   },
+   "summary": {
+    "ar": "لا حركة قانونية والملك ليس في كش: تعادل.",
+    "fr": "Aucun coup légal sans échec : nulle."
+   },
+   "steps": [
+    {
+     "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+     "text": {
+      "ar": "البات: دور اللاعب، ملكه ليس في كش، ولكن لا توجد له أي حركة قانونية. النتيجة تعادل!",
+      "fr": "Le pat : c’est au joueur de jouer, son roi n’est pas en échec, mais il n’a aucun coup légal. Résultat : nulle !"
+     },
+     "arrows": [
+      "f7g8"
+     ],
+     "expect": "stalemate"
+    },
+    {
+     "fen": "7k/8/5KQ1/8/8/8/8/8 b - - 0 1",
+     "text": {
+      "ar": "احذر: أحيانًا يحوّل الوزير الفوز إلى تعادل. هنا Qg6؟؟ يعطي بات.",
+      "fr": "Attention : on transforme parfois une victoire en nulle. Ici Dg6 ?? donne pat."
+     },
+     "expect": "stalemate"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "k7/2Q5/2K5/8/8/8/8/8 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "اعمل كش مات دون أن تعمل بات.",
+      "fr": "Mate sans faire pat."
+     },
+     "hint": {
+      "ar": "اجعل الملك الأبيض يحمي الوزير.",
+      "fr": "Fais protéger la dame par le roi."
+     },
+     "why": {
+      "ar": "Qb7# مدعوم من الملك c6.",
+      "fr": "Db7# protégée par le roi c6."
+     },
+     "accept": [
+      "Qb7#"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "7k/8/5K2/8/8/8/8/6Q1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "اعمل كش مات، وليس بات.",
+      "fr": "Fais mat, pas pat."
+     },
+     "hint": {
+      "ar": "ضع الوزير بجانب الملك محميًا.",
+      "fr": "Place la dame protégée près du roi."
+     },
+     "why": {
+      "ar": "Qg7# صحيح، أما Qg6 فبات.",
+      "fr": "Qg7# gagne, Qg6 donne pat."
+     },
+     "accept": [
+      "Qg7#"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "k7/8/1K6/8/8/8/8/7Q w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل كش مات في نقلة.",
+      "fr": "Mate en un coup."
+     },
+     "hint": {
+      "ar": "الوزير إلى الصف الثامن.",
+      "fr": "La dame sur la huitième rangée."
+     },
+     "why": {
+      "ar": "هناك نقلة تعمل مات.",
+      "fr": "Un coup donne mat."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "البات هو:",
+      "fr": "Le pat c’est :"
+     },
+     "options": [
+      {
+       "ar": "فوز",
+       "fr": "Une victoire"
+      },
+      {
+       "ar": "تعادل",
+       "fr": "Une nulle"
+      },
+      {
+       "ar": "خسارة",
+       "fr": "Une défaite"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "تعادل.",
+      "fr": "Une nulle."
+     }
+    },
+    {
+     "q": {
+      "ar": "في البات الملك:",
+      "fr": "Au pat, le roi est :"
+     },
+     "options": [
+      {
+       "ar": "في كش",
+       "fr": "En échec"
+      },
+      {
+       "ar": "ليس في كش",
+       "fr": "Pas en échec"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "ليس في كش.",
+      "fr": "Pas en échec."
+     }
+    },
+    {
+     "q": {
+      "ar": "لتجنّب البات:",
+      "fr": "Pour éviter le pat :"
+     },
+     "options": [
+      {
+       "ar": "اترك للخصم حركة",
+       "fr": "Laisse un coup à l’adversaire"
+      },
+      {
+       "ar": "أسرع",
+       "fr": "Joue vite"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "إذا كان الفوز قريبًا انتبه.",
+      "fr": "Fais attention quand tu es proche de la victoire."
+     }
+    }
+   ]
+  },
+  {
+   "id": "castling",
+   "topic": "rules",
+   "level": 2,
+   "order": 13,
+   "title": {
+    "ar": "التبييت",
+    "fr": "Le roque",
+    "en": "Castling"
+   },
+   "summary": {
+    "ar": "نقلة خاصة: الملك والقلعة معًا.",
+    "fr": "Un coup spécial : roi et tour ensemble."
+   },
+   "steps": [
+    {
+     "fen": "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1",
+     "text": {
+      "ar": "التبييت: الملك يتحرك مربعين نحو القلعة، والقلعة تقفز إلى الجهة الأخرى منه. يحمي الملك ويفعّل القلعة.",
+      "fr": "Le roque : le roi avance de deux cases vers la tour, et la tour passe de l’autre côté. Il protège le roi et active la tour."
+     },
+     "show": "e1"
+    },
+    {
+     "fen": "r3k2r/8/8/8/8/8/8/R4RK1 b kq - 1 1",
+     "text": {
+      "ar": "هذا الوضع بعد التبييت القصير: الملك على g1 والقلعة على f1.",
+      "fr": "Position après le petit roque : roi en g1, tour en f1."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "بيّت قصيرًا (جهة الملك).",
+      "fr": "Fais le petit roque."
+     },
+     "hint": {
+      "ar": "حرّك الملك إلى g1.",
+      "fr": "Joue le roi en g1."
+     },
+     "why": {
+      "ar": "O-O: الملك g1 والقلعة f1.",
+      "fr": "O-O : roi g1, tour f1."
+     },
+     "accept": [
+      "O-O"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "بيّت طويلًا (جهة الوزير).",
+      "fr": "Fais le grand roque."
+     },
+     "hint": {
+      "ar": "الملك إلى c1.",
+      "fr": "Roi en c1."
+     },
+     "why": {
+      "ar": "O-O-O: الملك c1 والقلعة d1.",
+      "fr": "O-O-O : roi c1, tour d1."
+     },
+     "accept": [
+      "O-O-O"
+     ]
+    },
+    {
+     "type": "tap",
+     "fen": "r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا يمكن للملك الأبيض التبييت عليه.",
+      "fr": "Touche une case où le roi blanc peut roquer."
+     },
+     "hint": {
+      "ar": "مربعان على الجانبين.",
+      "fr": "Deux cases de chaque côté."
+     },
+     "why": {
+      "ar": "g1 أو c1.",
+      "fr": "g1 ou c1."
+     },
+     "answers": [
+      "g1",
+      "c1"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "متى يمنع التبييت؟",
+      "fr": "Quand le roque est-il interdit ?"
+     },
+     "options": [
+      {
+       "ar": "إذا الملك في كش",
+       "fr": "Si le roi est en échec"
+      },
+      {
+       "ar": "دائمًا",
+       "fr": "Toujours"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا تبييت وأنت في كش أو إذا مررت بمربع مهدد.",
+      "fr": "Pas de roque en échec ni en traversant une case attaquée."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يمكن التبييت إذا تحرك الملك من قبل؟",
+      "fr": "Peut-on roquer si le roi a déjà bougé ?"
+     },
+     "options": [
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      },
+      {
+       "ar": "لا",
+       "fr": "Non"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "لا.",
+      "fr": "Non."
+     }
+    },
+    {
+     "q": {
+      "ar": "كم مربعًا يتحرك الملك في التبييت؟",
+      "fr": "De combien le roi bouge-t-il au roque ?"
+     },
+     "options": [
+      {
+       "ar": "1",
+       "fr": "1"
+      },
+      {
+       "ar": "2",
+       "fr": "2"
+      },
+      {
+       "ar": "3",
+       "fr": "3"
+      }
+     ],
+     "correct": 1,
+     "why": {
+      "ar": "مربعان.",
+      "fr": "Deux cases."
+     }
+    }
+   ]
+  },
+  {
+   "id": "enpassant",
+   "topic": "rules",
+   "level": 2,
+   "order": 14,
+   "title": {
+    "ar": "الأكل بالمرور",
+    "fr": "La prise en passant",
+    "en": "En passant"
+   },
+   "summary": {
+    "ar": "قاعدة خاصة بالبيادق.",
+    "fr": "Une règle spéciale pour les pions."
+   },
+   "steps": [
+    {
+     "fen": "rnbqkbnr/1pp1pppp/p7/3pP3/8/8/PPPP1PPP/RNBQKBNR w KQkq d6 0 3",
+     "text": {
+      "ar": "الأسود قفز ببيدقه مربعين إلى d5 بجانب بيدقنا e5. نستطيع الأكل كأنه تقدم مربعًا واحدًا فقط.",
+      "fr": "Noir vient d’avancer son pion de deux cases en d5, à côté de notre pion e5. On peut le prendre comme s’il n’avait avancé que d’une case."
+     },
+     "arrows": [
+      "e5d6"
+     ]
+    },
+    {
+     "fen": "rnbqkbnr/1pp1pppp/p7/3pP3/8/8/PPPP1PPP/RNBQKBNR w KQkq d6 0 3",
+     "text": {
+      "ar": "الشرط: فورًا في النقلة التي تلي القفز، وإلا ضاعت الفرصة.",
+      "fr": "Condition : tout de suite après l’avance de deux cases, sinon le droit disparaît."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "rnbqkbnr/1pp1pppp/p7/3pP3/8/8/PPPP1PPP/RNBQKBNR w KQkq d6 0 3",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل بيدق d5 بالمرور.",
+      "fr": "Prends le pion d5 en passant."
+     },
+     "hint": {
+      "ar": "البيدق يذهب إلى d6.",
+      "fr": "Le pion va en d6."
+     },
+     "why": {
+      "ar": "exd6 e.p.",
+      "fr": "exd6 e.p."
+     },
+     "accept": [
+      "exd6"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/3pP3/8/8/4K3 b - e3 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "كُل بيدق e4 بالمرور.",
+      "fr": "Prends le pion e4 en passant."
+     },
+     "hint": {
+      "ar": "البيدق الأسود يذهب إلى e3.",
+      "fr": "Le pion noir va en e3."
+     },
+     "why": {
+      "ar": "dxe3 e.p.",
+      "fr": "dxe3 e.p."
+     },
+     "accept": [
+      "dxe3"
+     ]
+    },
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/1pp1pppp/p7/3pP3/8/8/PPPP1PPP/RNBQKBNR w KQkq d6 0 3",
+     "prompt": {
+      "ar": "المس المربع الذي يصل إليه بيدقنا بعد الأكل بالمرور.",
+      "fr": "Touche la case d’arrivée du pion."
+     },
+     "hint": {
+      "ar": "خلف بيدق الخصم.",
+      "fr": "Derrière le pion adverse."
+     },
+     "why": {
+      "ar": "d6.",
+      "fr": "d6."
+     },
+     "answers": [
+      "d6"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "الأكل بالمرور يكون ضد:",
+      "fr": "La prise en passant se fait contre :"
+     },
+     "options": [
+      {
+       "ar": "بيدق",
+       "fr": "Un pion"
+      },
+      {
+       "ar": "حصان",
+       "fr": "Un cavalier"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "ضد بيدق فقط.",
+      "fr": "Contre un pion seulement."
+     }
+    },
+    {
+     "q": {
+      "ar": "متى؟",
+      "fr": "Quand ?"
+     },
+     "options": [
+      {
+       "ar": "مباشرة بعد القفز",
+       "fr": "Tout de suite après"
+      },
+      {
+       "ar": "في أي وقت",
+       "fr": "À tout moment"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "مباشرة.",
+      "fr": "Immédiatement."
+     }
+    },
+    {
+     "q": {
+      "ar": "بيدق الخصم قفز:",
+      "fr": "Le pion adverse a avancé de :"
+     },
+     "options": [
+      {
+       "ar": "مربعين",
+       "fr": "Deux cases"
+      },
+      {
+       "ar": "مربعًا",
+       "fr": "Une case"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "مربعين.",
+      "fr": "Deux cases."
+     }
+    }
+   ]
+  },
+  {
+   "id": "promotion",
+   "topic": "rules",
+   "level": 2,
+   "order": 15,
+   "title": {
+    "ar": "ترقية البيدق",
+    "fr": "La promotion",
+    "en": "Promotion"
+   },
+   "summary": {
+    "ar": "البيدق الذي يصل للنهاية يتحول.",
+    "fr": "Le pion qui arrive au bout se transforme."
+   },
+   "steps": [
+    {
+     "fen": "8/P6k/8/8/8/8/8/K7 w - - 0 1",
+     "text": {
+      "ar": "عندما يصل البيدق إلى آخر صف يتحول إلى وزير أو قلعة أو فيل أو حصان (وليس ملكًا). في الغالب نختار الوزير.",
+      "fr": "Quand un pion atteint la dernière rangée il devient dame, tour, fou ou cavalier (pas roi). On choisit presque toujours la dame."
+     },
+     "arrows": [
+      "a7a8"
+     ]
+    },
+    {
+     "fen": "8/8/8/8/8/6k1/p7/7K b - - 0 1",
+     "text": {
+      "ar": "هذا ينطبق على الأسود أيضًا: بيدق a2 على وشك الترقية.",
+      "fr": "Cela vaut aussi pour Noir : le pion a2 va promouvoir."
+     },
+     "arrows": [
+      "a2a1"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "8/P6k/8/8/8/8/8/K7 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "رقِّ البيدق إلى وزير.",
+      "fr": "Promeus le pion en dame."
+     },
+     "hint": {
+      "ar": "حرّك البيدق إلى a8.",
+      "fr": "Joue le pion en a8."
+     },
+     "why": {
+      "ar": "a8=Q.",
+      "fr": "a8=Q."
+     },
+     "accept": [
+      "a8=Q"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "8/8/8/8/8/6k1/p7/7K b - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "رقِّ البيدق الأسود إلى وزير.",
+      "fr": "Promeus le pion noir en dame."
+     },
+     "hint": {
+      "ar": "a1.",
+      "fr": "a1."
+     },
+     "why": {
+      "ar": "a1=Q.",
+      "fr": "a1=Q."
+     },
+     "accept": [
+      "a1=Q"
+     ]
+    },
+    {
+     "type": "move",
+     "fen": "8/P6k/8/8/8/8/8/K7 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "رقِّ البيدق إلى حصان.",
+      "fr": "Promeus le pion en cavalier."
+     },
+     "hint": {
+      "ar": "اختر الحصان.",
+      "fr": "Choisis le cavalier."
+     },
+     "why": {
+      "ar": "a8=N.",
+      "fr": "a8=N."
+     },
+     "accept": [
+      "a8=N"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "إلى ماذا لا يمكن ترقية البيدق؟",
+      "fr": "En quoi un pion ne peut-il pas promouvoir ?"
+     },
+     "options": [
+      {
+       "ar": "ملك",
+       "fr": "Roi"
+      },
+      {
+       "ar": "وزير",
+       "fr": "Dame"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا يتحول إلى ملك.",
+      "fr": "Pas en roi."
+     }
+    },
+    {
+     "q": {
+      "ar": "أين تحدث الترقية؟",
+      "fr": "Où a lieu la promotion ?"
+     },
+     "options": [
+      {
+       "ar": "آخر صف",
+       "fr": "Dernière rangée"
+      },
+      {
+       "ar": "الوسط",
+       "fr": "Au centre"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "آخر صف.",
+      "fr": "Dernière rangée."
+     }
+    },
+    {
+     "q": {
+      "ar": "أفضل اختيار غالبًا:",
+      "fr": "Le meilleur choix en général :"
+     },
+     "options": [
+      {
+       "ar": "الوزير",
+       "fr": "La dame"
+      },
+      {
+       "ar": "البيدق",
+       "fr": "Le pion"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الوزير.",
+      "fr": "La dame."
+     }
+    }
+   ]
+  },
+  {
+   "id": "draws",
+   "topic": "rules",
+   "level": 2,
+   "order": 16,
+   "title": {
+    "ar": "حالات التعادل",
+    "fr": "Les règles de nulle",
+    "en": "Draw rules"
+   },
+   "summary": {
+    "ar": "خمس طرق ينتهي بها الشطرنج بالتعادل.",
+    "fr": "Cinq façons de faire nulle."
+   },
+   "steps": [
+    {
+     "fen": "8/8/8/4k3/8/3K4/8/8 w - - 0 1",
+     "text": {
+      "ar": "مادة غير كافية: ملك ضد ملك لا يمكن فيه الكش مات. تعادل.",
+      "fr": "Matériel insuffisant : roi contre roi, aucun mat possible. Nulle."
+     },
+     "expect": "draw"
+    },
+    {
+     "fen": "8/8/8/4k3/8/3K1B2/8/8 w - - 0 1",
+     "text": {
+      "ar": "ملك وفيل ضد ملك أيضًا لا يكفي. الطرق الأخرى: البات، تكرار الوضع 3 مرات، 50 نقلة دون أكل أو تحريك بيدق، واتفاق اللاعبين.",
+      "fr": "Roi + fou contre roi ne suffit pas non plus. Autres cas : pat, triple répétition, 50 coups sans prise ni coup de pion, accord mutuel."
+     },
+     "expect": "draw"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "k7/2Q5/2K5/8/8/8/8/8 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "لا تعمل تعادلًا: اعمل كش مات.",
+      "fr": "Ne fais pas nulle : fais mat."
+     },
+     "hint": {
+      "ar": "اجعل الوزير محميًا.",
+      "fr": "Protège la dame."
+     },
+     "why": {
+      "ar": "Qb7#.",
+      "fr": "Db7#."
+     },
+     "accept": [
+      "Qb7#"
+     ]
+    },
+    {
+     "type": "tap",
+     "fen": "8/8/8/4k3/8/3K1B2/8/8 w - - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا يمكن للفيل الذهاب إليه.",
+      "fr": "Touche une case où le fou peut aller."
+     },
+     "hint": {
+      "ar": "قطريًا.",
+      "fr": "En diagonale."
+     },
+     "why": {
+      "ar": "الفيل قطري.",
+      "fr": "Le fou va en diagonale."
+     },
+     "from": "f3"
+    },
+    {
+     "type": "move",
+     "fen": "k7/8/1K6/8/8/8/8/7Q w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اعمل مات بدل التعادل.",
+      "fr": "Fais mat plutôt que nulle."
+     },
+     "hint": {
+      "ar": "الوزير إلى الصف الثامن.",
+      "fr": "La dame sur la huitième rangée."
+     },
+     "why": {
+      "ar": "هناك مات في نقلة.",
+      "fr": "Un mat en un coup existe."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "كم طريقة للتعادل (المذكورة)؟",
+      "fr": "Combien de causes de nulle (listées) ?"
+     },
+     "options": [
+      {
+       "ar": "5",
+       "fr": "5"
+      },
+      {
+       "ar": "2",
+       "fr": "2"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "بات، مادة غير كافية، تكرار، 50 نقلة، اتفاق.",
+      "fr": "Pat, matériel, répétition, 50 coups, accord."
+     }
+    },
+    {
+     "q": {
+      "ar": "تكرار الوضع:",
+      "fr": "Répétition de la position :"
+     },
+     "options": [
+      {
+       "ar": "3 مرات",
+       "fr": "3 fois"
+      },
+      {
+       "ar": "10 مرات",
+       "fr": "10 fois"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "3 مرات.",
+      "fr": "3 fois."
+     }
+    },
+    {
+     "q": {
+      "ar": "ملك وفيل ضد ملك:",
+      "fr": "Roi + fou contre roi :"
+     },
+     "options": [
+      {
+       "ar": "تعادل",
+       "fr": "Nulle"
+      },
+      {
+       "ar": "فوز",
+       "fr": "Gain"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "تعادل.",
+      "fr": "Nulle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "legal",
+   "topic": "rules",
+   "level": 2,
+   "order": 17,
+   "title": {
+    "ar": "الحركات القانونية وغير القانونية",
+    "fr": "Coups légaux et illégaux",
+    "en": "Legal and illegal moves"
+   },
+   "summary": {
+    "ar": "لا تترك ملكك في كش.",
+    "fr": "Ne laisse jamais ton roi en échec."
+   },
+   "steps": [
+    {
+     "fen": "4r1k1/8/8/8/8/8/4B3/4K3 w - - 0 1",
+     "text": {
+      "ar": "الفيل e2 «مقيَّد» (pinned): إذا تحرك سيصبح ملكنا في كش من القلعة e8. لذلك لا يملك أي حركة قانونية.",
+      "fr": "Le fou e2 est « cloué » : s’il bouge, notre roi sera en échec de la tour e8. Il n’a donc aucun coup légal."
+     },
+     "show": "e2",
+     "arrows": [
+      "e8e1"
+     ]
+    },
+    {
+     "fen": "4k3/8/8/8/8/3r4/8/4K3 w - - 0 1",
+     "text": {
+      "ar": "الملك لا يذهب إلى مربع مهدد. القلعة d3 تحرس d1 و d2.",
+      "fr": "Le roi ne va pas sur une case attaquée. La tour d3 contrôle d1 et d2."
+     },
+     "show": "e1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/8/8/8/8/3r4/8/4K3 w - - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا قانونيًا للملك.",
+      "fr": "Touche une case légale pour le roi."
+     },
+     "hint": {
+      "ar": "ليس d1 ولا d2.",
+      "fr": "Pas d1 ni d2."
+     },
+     "why": {
+      "ar": "الملك لا يدخل مربعًا مهددًا.",
+      "fr": "Le roi n’entre pas sur une case attaquée."
+     },
+     "from": "e1"
+    },
+    {
+     "type": "move",
+     "fen": "4k3/8/8/8/8/8/4r3/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "أنت في كش: اخرج منه.",
+      "fr": "Tu es en échec : sors-en."
+     },
+     "hint": {
+      "ar": "أكل القلعة ممكن.",
+      "fr": "Tu peux prendre la tour."
+     },
+     "why": {
+      "ar": "أي حركة تنهي الكش.",
+      "fr": "Tout coup qui pare l’échec."
+     },
+     "accept": [
+      "Kxe2",
+      "Kd1",
+      "Kf1"
+     ]
+    },
+    {
+     "type": "tap",
+     "fen": "4r1k1/8/8/8/8/8/4B3/4K3 w - - 0 1",
+     "prompt": {
+      "ar": "المس مربعًا قانونيًا للملك الأبيض.",
+      "fr": "Touche une case légale pour le roi blanc."
+     },
+     "hint": {
+      "ar": "بعيدًا عن العمود e.",
+      "fr": "Loin de la colonne e."
+     },
+     "why": {
+      "ar": "d1 و f1 و d2 و f2.",
+      "fr": "d1, f1, d2, f2."
+     },
+     "from": "e1"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "هل يجوز ترك الملك في كش؟",
+      "fr": "Peut-on laisser son roi en échec ?"
+     },
+     "options": [
+      {
+       "ar": "لا",
+       "fr": "Non"
+      },
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "ممنوع.",
+      "fr": "Interdit."
+     }
+    },
+    {
+     "q": {
+      "ar": "القطعة المقيَّدة:",
+      "fr": "Une pièce clouée :"
+     },
+     "options": [
+      {
+       "ar": "لا تتحرك لأنها تحمي الملك",
+       "fr": "Ne peut pas bouger, elle protège le roi"
+      },
+      {
+       "ar": "تتحرك بحرية",
+       "fr": "Bouge librement"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "تحمي الملك.",
+      "fr": "Elle protège le roi."
+     }
+    },
+    {
+     "q": {
+      "ar": "هل يذهب الملك إلى مربع مهدد؟",
+      "fr": "Le roi va-t-il sur une case attaquée ?"
+     },
+     "options": [
+      {
+       "ar": "لا",
+       "fr": "Non"
+      },
+      {
+       "ar": "نعم",
+       "fr": "Oui"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "ممنوع.",
+      "fr": "Interdit."
+     }
+    }
+   ]
+  }
+ ]
+}

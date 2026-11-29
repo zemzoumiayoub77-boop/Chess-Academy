@@ -1,0 +1,6328 @@
+{
+ "puzzles": [
+  {
+   "id": "pz001",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r3kb1r/1p1b1ppp/p2np3/2n5/1PB5/P3P3/3N1PPP/R1BN1RK1 w kq - 1 13",
+   "turn": "w",
+   "solution": [
+    "bxc5"
+   ],
+   "line": [
+    "bxc5",
+    "Nxc4",
+    "Nxc4",
+    "Bxc5",
+    "a4",
+    "f6",
+    "Ndb2",
+    "Rd8",
+    "Bd2",
+    "Kf7",
+    "Ba5",
+    "Rc8",
+    "Bb6",
+    "e5",
+    "Bxc5",
+    "Rxc5",
+    "Nb6",
+    "Rd8",
+    "a5"
+   ],
+   "pieceFrom": "b4",
+   "piece": "p",
+   "gain": 2,
+   "eval": 439,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "bxc5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : bxc5 Nxc4 Nxc4 Bxc5. Gain de matériel sur la ligne : +2.",
+    "ar": "bxc5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: bxc5 Nxc4 Nxc4 Bxc5."
+   }
+  },
+  {
+   "id": "pz002",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rb1r4/p4pk1/8/2qp3p/4NP2/8/PPP3PP/R2Q1R1K w - - 1 22",
+   "turn": "w",
+   "solution": [
+    "Nxc5"
+   ],
+   "line": [
+    "Nxc5",
+    "Rd6",
+    "Qxh5",
+    "Bc7",
+    "Rf3",
+    "Rh8",
+    "Qe5+",
+    "Kg8",
+    "Rg3+",
+    "Rg6",
+    "Rxg6+",
+    "fxg6",
+    "Qxd5+",
+    "Kg7"
+   ],
+   "pieceFrom": "e4",
+   "piece": "n",
+   "gain": 11,
+   "eval": 1253,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxc5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxc5 Rd6 Qxh5 Bc7. Gain de matériel sur la ligne : +11.",
+    "ar": "Nxc5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxc5 Rd6 Qxh5 Bc7."
+   }
+  },
+  {
+   "id": "pz003",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "Rn1qkb1r/5ppp/4pn2/1p6/8/1N1BPP2/1P3P1P/2BQ1RK1 w k - 1 15",
+   "turn": "w",
+   "solution": [
+    "Bxb5+"
+   ],
+   "line": [
+    "Bxb5+",
+    "Ke7",
+    "f4",
+    "Qb6",
+    "Nd4",
+    "Nfd7",
+    "Qf3",
+    "Ke8",
+    "Rd1",
+    "Bd6",
+    "Bd2",
+    "Ke7",
+    "Ba5",
+    "Qc5",
+    "Bc3",
+    "Rc8",
+    "Ra4",
+    "Nb6",
+    "Ra7+",
+    "Kf8"
+   ],
+   "pieceFrom": "d3",
+   "piece": "b",
+   "gain": 1,
+   "eval": 952,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxb5+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxb5+ Ke7 f4 Qb6. Gain de matériel sur la ligne : +1.",
+    "ar": "Bxb5+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxb5+ Ke7 f4 Qb6."
+   }
+  },
+  {
+   "id": "pz004",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqkb1r/1p1npppp/p2p4/2p5/3PPB2/2N2N1P/PPPQ1nP1/R3KB1R b KQkq - 1 8",
+   "turn": "b",
+   "solution": [
+    "Nxh1"
+   ],
+   "line": [
+    "Nxh1",
+    "dxc5",
+    "Nxc5",
+    "O-O-O",
+    "e6",
+    "g4",
+    "Bd7",
+    "Qh2",
+    "Rc8",
+    "Be2",
+    "Be7"
+   ],
+   "pieceFrom": "f2",
+   "piece": "n",
+   "gain": 5,
+   "eval": 400,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxh1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxh1 dxc5 Nxc5 O-O-O. Gain de matériel sur la ligne : +5.",
+    "ar": "Nxh1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxh1 dxc5 Nxc5 O-O-O."
+   }
+  },
+  {
+   "id": "pz005",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqkr2/ppp1n2p/3p1ppb/1B2p3/3nP2P/2NPQ3/PPP2PP1/2KR2NR b q - 1 11",
+   "turn": "b",
+   "solution": [
+    "Nxb5"
+   ],
+   "line": [
+    "Nxb5",
+    "Qxh6",
+    "Nxc3",
+    "bxc3",
+    "Rf7",
+    "d4",
+    "Ng8",
+    "Qd2",
+    "Qd7",
+    "dxe5",
+    "dxe5",
+    "f4",
+    "Qe7",
+    "h5",
+    "Be6",
+    "hxg6"
+   ],
+   "pieceFrom": "d4",
+   "piece": "n",
+   "gain": -1,
+   "eval": 664,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxb5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxb5 Qxh6 Nxc3 bxc3. Gain de matériel sur la ligne : -1.",
+    "ar": "Nxb5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxb5 Qxh6 Nxc3 bxc3."
+   }
+  },
+  {
+   "id": "pz006",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rnb1kb1r/pp3ppp/2p1P3/q7/8/2nB1N2/PPP2PPP/R1BQK2R b KQkq - 0 9",
+   "turn": "b",
+   "solution": [
+    "Nxd1+"
+   ],
+   "line": [
+    "Nxd1+",
+    "Bd2",
+    "Qxd2+",
+    "Kxd2",
+    "Nxb2",
+    "exf7+",
+    "Kd8",
+    "Rhe1",
+    "Bb4+",
+    "c3",
+    "Nxd3",
+    "cxb4",
+    "Nxe1",
+    "Rxe1",
+    "Nd7",
+    "Ng5",
+    "Nf6",
+    "Ne6+",
+    "Bxe6",
+    "Rxe6",
+    "Nd7",
+    "Re1",
+    "c5"
+   ],
+   "pieceFrom": "c3",
+   "piece": "n",
+   "gain": 5,
+   "eval": 661,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxd1+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxd1+ Bd2 Qxd2+ Kxd2. Gain de matériel sur la ligne : +5.",
+    "ar": "Nxd1+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxd1+ Bd2 Qxd2+ Kxd2."
+   }
+  },
+  {
+   "id": "pz007",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "3qk2r/Q3b1pp/8/2p2bN1/2n5/p1B1PP2/PP3P1P/2KR3R w - - 2 20",
+   "turn": "w",
+   "solution": [
+    "Rxd8+"
+   ],
+   "line": [
+    "Rxd8+",
+    "Kxd8",
+    "Qb8+",
+    "Kd7",
+    "Qb5+",
+    "Kc7",
+    "Qxc4",
+    "axb2+",
+    "Bxb2",
+    "Bf6",
+    "Qxc5+",
+    "Kb7",
+    "Qb5+",
+    "Ka8",
+    "Qd5+",
+    "Kb8"
+   ],
+   "pieceFrom": "d1",
+   "piece": "r",
+   "gain": 8,
+   "eval": 1154,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxd8+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxd8+ Kxd8 Qb8+ Kd7. Gain de matériel sur la ligne : +8.",
+    "ar": "Rxd8+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxd8+ Kxd8 Qb8+ Kd7."
+   }
+  },
+  {
+   "id": "pz008",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2r2k1/2q1bp2/4pn2/p1p1B2p/2N3p1/PP2PN2/2n2PPP/2R1RBK1 w - - 0 23",
+   "turn": "w",
+   "solution": [
+    "Bxc7"
+   ],
+   "line": [
+    "Bxc7",
+    "Nxe1",
+    "Nxe1",
+    "Rd7",
+    "Bxa5",
+    "Rb7",
+    "Rb1",
+    "Rab8",
+    "Nd2",
+    "Ra7",
+    "b4",
+    "Nd5",
+    "Nc2",
+    "cxb4",
+    "axb4",
+    "h4",
+    "e4"
+   ],
+   "pieceFrom": "e5",
+   "piece": "b",
+   "gain": 8,
+   "eval": 383,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxc7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxc7 Nxe1 Nxe1 Rd7. Gain de matériel sur la ligne : +8.",
+    "ar": "Bxc7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxc7 Nxe1 Nxe1 Rd7."
+   }
+  },
+  {
+   "id": "pz009",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r5k1/ppp1rpp1/4b2p/q1Pp1B2/1n2R3/5N1P/PPN2QP1/5RK1 b - - 0 25",
+   "turn": "b",
+   "solution": [
+    "dxe4"
+   ],
+   "line": [
+    "dxe4",
+    "Bxe4",
+    "Nxc2",
+    "Bxc2",
+    "Rd8",
+    "a3",
+    "c6",
+    "b4",
+    "Qxa3",
+    "Nd4",
+    "Qxb4",
+    "Nxe6",
+    "fxe6",
+    "Qe3",
+    "h5"
+   ],
+   "pieceFrom": "d5",
+   "piece": "p",
+   "gain": 6,
+   "eval": 484,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "dxe4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : dxe4 Bxe4 Nxc2 Bxc2. Gain de matériel sur la ligne : +6.",
+    "ar": "dxe4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: dxe4 Bxe4 Nxc2 Bxc2."
+   }
+  },
+  {
+   "id": "pz010",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2rr2k1/pp3pp1/4p3/4P1N1/4b3/2Rq2P1/PP1B1P1P/3QK2R w K - 1 21",
+   "turn": "w",
+   "solution": [
+    "Rxd3"
+   ],
+   "line": [
+    "Rxd3",
+    "Bxd3",
+    "f3",
+    "Rd5",
+    "Kf2",
+    "Rxe5",
+    "g4",
+    "Rc2",
+    "Nh3",
+    "Rxb2",
+    "Kg3",
+    "Rxd2",
+    "Qxd2",
+    "Re2",
+    "Qxd3"
+   ],
+   "pieceFrom": "c3",
+   "piece": "r",
+   "gain": 7,
+   "eval": 594,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxd3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxd3 Bxd3 f3 Rd5. Gain de matériel sur la ligne : +7.",
+    "ar": "Rxd3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxd3 Bxd3 f3 Rd5."
+   }
+  },
+  {
+   "id": "pz011",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r3k2r/pp3ppp/2p1bq2/4N3/2Bn4/8/PPP2PPP/R2Q1RK1 w kq - 0 12",
+   "turn": "w",
+   "solution": [
+    "Qxd4"
+   ],
+   "line": [
+    "Qxd4",
+    "O-O",
+    "Bxe6",
+    "Qxe6",
+    "Qc3",
+    "Rae8",
+    "Nf3",
+    "h6",
+    "Rfd1",
+    "Qg4",
+    "h3",
+    "Qg6"
+   ],
+   "pieceFrom": "d1",
+   "piece": "q",
+   "gain": 3,
+   "eval": 625,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxd4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxd4 O-O Bxe6 Qxe6. Gain de matériel sur la ligne : +3.",
+    "ar": "Qxd4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxd4 O-O Bxe6 Qxe6."
+   }
+  },
+  {
+   "id": "pz012",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r4rk1/1pp2ppp/2n1p1b1/p7/1n1QP3/6P1/PP1N1PBP/2R2RK1 b - - 0 16",
+   "turn": "b",
+   "solution": [
+    "Nxd4"
+   ],
+   "line": [
+    "Nxd4",
+    "Rxc7",
+    "e5",
+    "Rxb7",
+    "f6",
+    "f4",
+    "Bf7",
+    "a3",
+    "Nbc6",
+    "Rc7",
+    "Rac8",
+    "Rxf7",
+    "Rxf7",
+    "Bh3",
+    "Rd8"
+   ],
+   "pieceFrom": "c6",
+   "piece": "n",
+   "gain": 9,
+   "eval": 559,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxd4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxd4 Rxc7 e5 Rxb7. Gain de matériel sur la ligne : +9.",
+    "ar": "Nxd4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxd4 Rxc7 e5 Rxb7."
+   }
+  },
+  {
+   "id": "pz013",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r4rk1/pp2bpp1/7p/3q4/2P3b1/4BNP1/PP2PPBP/R4RK1 w - - 0 15",
+   "turn": "w",
+   "solution": [
+    "cxd5"
+   ],
+   "line": [
+    "cxd5",
+    "Rac8",
+    "Rfd1",
+    "Bd6",
+    "Nd4",
+    "Bd7",
+    "Bf3",
+    "Rfe8",
+    "Rdc1",
+    "Rxc1+",
+    "Rxc1"
+   ],
+   "pieceFrom": "c4",
+   "piece": "p",
+   "gain": 9,
+   "eval": 658,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "cxd5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : cxd5 Rac8 Rfd1 Bd6. Gain de matériel sur la ligne : +9.",
+    "ar": "cxd5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: cxd5 Rac8 Rfd1 Bd6."
+   }
+  },
+  {
+   "id": "pz014",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b2rk1/1pq2pp1/4p2p/p7/Pn1P4/1Bn2N2/1P2QPPP/R1B2RK1 w - - 0 17",
+   "turn": "w",
+   "solution": [
+    "bxc3"
+   ],
+   "line": [
+    "bxc3",
+    "Qxc3",
+    "Rb1",
+    "b6",
+    "Bd2",
+    "Ba6",
+    "Qxa6",
+    "Qxf3",
+    "Qb5",
+    "Qe4",
+    "Rfd1",
+    "Rfd8",
+    "Qf1",
+    "Qxd4",
+    "Be3",
+    "Qe4",
+    "Rxd8+",
+    "Rxd8",
+    "Rd1"
+   ],
+   "pieceFrom": "b2",
+   "piece": "p",
+   "gain": 1,
+   "eval": 537,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "bxc3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : bxc3 Qxc3 Rb1 b6. Gain de matériel sur la ligne : +1.",
+    "ar": "bxc3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: bxc3 Qxc3 Rb1 b6."
+   }
+  },
+  {
+   "id": "pz015",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2bqkb1r/3n1ppp/2N1pn2/rp6/8/1Q6/1P2PPPP/R1B1KB1R b KQk - 1 12",
+   "turn": "b",
+   "solution": [
+    "Rxa1"
+   ],
+   "line": [
+    "Rxa1",
+    "Nxd8",
+    "Rxc1+",
+    "Kd2",
+    "Rc5",
+    "Nxe6",
+    "fxe6",
+    "Qxe6+",
+    "Kd8",
+    "e3",
+    "Rd5+",
+    "Kc2",
+    "Bb4",
+    "Bd3",
+    "Re8",
+    "Qc6",
+    "Rc5+",
+    "Qxc5",
+    "Nxc5"
+   ],
+   "pieceFrom": "a5",
+   "piece": "r",
+   "gain": 4,
+   "eval": 633,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxa1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxa1 Nxd8 Rxc1+ Kd2. Gain de matériel sur la ligne : +4.",
+    "ar": "Rxa1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxa1 Nxd8 Rxc1+ Kd2."
+   }
+  },
+  {
+   "id": "pz016",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rn1q1rk1/pp1bbppp/5B2/1Bp5/3p4/2N2Q1N/PPP3PP/2KR3R b - - 0 12",
+   "turn": "b",
+   "solution": [
+    "Bxf6"
+   ],
+   "line": [
+    "Bxf6",
+    "Bxd7",
+    "Nxd7",
+    "Nd5",
+    "Be5",
+    "Rhe1",
+    "Re8",
+    "Kb1",
+    "h6",
+    "Nf2",
+    "Nf6",
+    "Nxf6+",
+    "Qxf6",
+    "Qxb7",
+    "Rab8",
+    "Qd5",
+    "Bxh2",
+    "Rxe8+",
+    "Rxe8",
+    "Nd3",
+    "Bg3"
+   ],
+   "pieceFrom": "e7",
+   "piece": "b",
+   "gain": 3,
+   "eval": 416,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxf6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxf6 Bxd7 Nxd7 Nd5. Gain de matériel sur la ligne : +3.",
+    "ar": "Bxf6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxf6 Bxd7 Nxd7 Nd5."
+   }
+  },
+  {
+   "id": "pz017",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b2b1r/1pppkBpp/p4n2/4p3/3nP2q/2NP1Q1P/PPP1NPP1/R1B1K2R w KQ - 1 9",
+   "turn": "w",
+   "solution": [
+    "Nxd4"
+   ],
+   "line": [
+    "Nxd4",
+    "exd4",
+    "g3",
+    "Kxf7",
+    "gxh4",
+    "dxc3",
+    "Kd1",
+    "Bd6",
+    "Rg1"
+   ],
+   "pieceFrom": "e2",
+   "piece": "n",
+   "gain": 3,
+   "eval": 700,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxd4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxd4 exd4 g3 Kxf7. Gain de matériel sur la ligne : +3.",
+    "ar": "Nxd4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxd4 exd4 g3 Kxf7."
+   }
+  },
+  {
+   "id": "pz018",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqkb1r/5ppp/p1P1p3/1p2p3/4P1n1/2N5/PPPBQPPP/R3KB1R w KQkq - 0 11",
+   "turn": "w",
+   "solution": [
+    "Qxg4"
+   ],
+   "line": [
+    "Qxg4",
+    "b4",
+    "Na4",
+    "Qc7",
+    "Bd3",
+    "Qxc6",
+    "b3",
+    "a5",
+    "Qe2",
+    "Be7",
+    "Rc1",
+    "O-O",
+    "Be3",
+    "Ba6",
+    "O-O"
+   ],
+   "pieceFrom": "e2",
+   "piece": "q",
+   "gain": 2,
+   "eval": 646,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxg4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxg4 b4 Na4 Qc7. Gain de matériel sur la ligne : +2.",
+    "ar": "Qxg4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxg4 b4 Na4 Qc7."
+   }
+  },
+  {
+   "id": "pz019",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2k4/pp4p1/1q1p1r2/4pb1p/4P2P/Q2B4/P1PR1PP1/3R2K1 w - - 0 23",
+   "turn": "w",
+   "solution": [
+    "exf5"
+   ],
+   "line": [
+    "exf5",
+    "Rc8",
+    "Be4",
+    "Ke7",
+    "Qg3",
+    "Kf8",
+    "Qb3",
+    "Qa6",
+    "f3",
+    "Rc7",
+    "Kh1",
+    "Qc4",
+    "Rd5",
+    "Qxb3",
+    "cxb3"
+   ],
+   "pieceFrom": "e4",
+   "piece": "p",
+   "gain": 3,
+   "eval": 639,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exf5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exf5 Rc8 Be4 Ke7. Gain de matériel sur la ligne : +3.",
+    "ar": "exf5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exf5 Rc8 Be4 Ke7."
+   }
+  },
+  {
+   "id": "pz020",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "1q3rk1/5pbp/5np1/2pP4/1Pn5/3P3P/1B3PP1/1RQB1K2 b - - 1 24",
+   "turn": "b",
+   "solution": [
+    "Nxb2"
+   ],
+   "line": [
+    "Nxb2",
+    "Kg1",
+    "Nxd1",
+    "bxc5",
+    "Qa7",
+    "Qxd1",
+    "Qxc5",
+    "Rc1",
+    "Qd6",
+    "Qc2",
+    "Nxd5",
+    "Qc4",
+    "Nc3",
+    "Kf1"
+   ],
+   "pieceFrom": "c4",
+   "piece": "n",
+   "gain": 4,
+   "eval": 660,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxb2 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxb2 Kg1 Nxd1 bxc5. Gain de matériel sur la ligne : +4.",
+    "ar": "Nxb2 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxb2 Kg1 Nxd1 bxc5."
+   }
+  },
+  {
+   "id": "pz021",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b1r1k1/p1qnppbp/1p1p2p1/2pP4/P1N1PnP1/3B1N1P/1PP2P2/R1BQR1K1 w - - 1 13",
+   "turn": "w",
+   "solution": [
+    "Bxf4"
+   ],
+   "line": [
+    "Bxf4",
+    "Ba6",
+    "Bc1",
+    "Bxc4",
+    "Bxc4",
+    "a6",
+    "h4",
+    "Reb8",
+    "Be2",
+    "b5",
+    "h5",
+    "bxa4",
+    "c3",
+    "Rxb2",
+    "Bxb2",
+    "Rb8",
+    "h6",
+    "Rxb2",
+    "hxg7"
+   ],
+   "pieceFrom": "c1",
+   "piece": "b",
+   "gain": 6,
+   "eval": 638,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxf4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxf4 Ba6 Bc1 Bxc4. Gain de matériel sur la ligne : +6.",
+    "ar": "Bxf4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxf4 Ba6 Bc1 Bxc4."
+   }
+  },
+  {
+   "id": "pz022",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2q1rk1/pp2bpp1/2npbn1p/1N2P3/P1pQ4/2N1B3/BPP2PPP/3R1RK1 b - - 0 15",
+   "turn": "b",
+   "solution": [
+    "Nxd4"
+   ],
+   "line": [
+    "Nxd4",
+    "Nxd4",
+    "Ng4",
+    "Nxe6",
+    "fxe6",
+    "exd6",
+    "Bxd6",
+    "h3",
+    "Nxe3",
+    "fxe3",
+    "Rxf1+",
+    "Rxf1",
+    "Qg5",
+    "Bxc4",
+    "Qxe3+",
+    "Kh1",
+    "Qg3",
+    "Bxe6+",
+    "Kh8",
+    "Ne4"
+   ],
+   "pieceFrom": "c6",
+   "piece": "n",
+   "gain": 5,
+   "eval": 546,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxd4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxd4 Nxd4 Ng4 Nxe6. Gain de matériel sur la ligne : +5.",
+    "ar": "Nxd4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxd4 Nxd4 Ng4 Nxe6."
+   }
+  },
+  {
+   "id": "pz023",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rn1qk2r/pb3pp1/1p1ppB1p/2p5/2PP4/P1b1P3/1P1N1PPP/R2QKB1R w KQkq - 0 11",
+   "turn": "w",
+   "solution": [
+    "Bxd8"
+   ],
+   "line": [
+    "Bxd8",
+    "Bxb2",
+    "Bh4",
+    "cxd4",
+    "e4",
+    "Nd7",
+    "Ra2",
+    "Bc3",
+    "Qb1"
+   ],
+   "pieceFrom": "f6",
+   "piece": "b",
+   "gain": 7,
+   "eval": 699,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd8 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd8 Bxb2 Bh4 cxd4. Gain de matériel sur la ligne : +7.",
+    "ar": "Bxd8 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd8 Bxb2 Bh4 cxd4."
+   }
+  },
+  {
+   "id": "pz024",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b1k2r/1p2b1pp/3qP3/p1Q2p2/8/5pP1/PP2PPBP/R1R3K1 b kq - 0 16",
+   "turn": "b",
+   "solution": [
+    "Qxc5"
+   ],
+   "line": [
+    "Qxc5",
+    "Rxc5",
+    "Bxc5",
+    "Bxf3",
+    "Ke7",
+    "Rc1",
+    "Bb6",
+    "e3",
+    "Bxe6",
+    "Bxb7",
+    "Rad8",
+    "b3",
+    "h6",
+    "Bf3",
+    "Rc8",
+    "Rxc8",
+    "Rxc8"
+   ],
+   "pieceFrom": "d6",
+   "piece": "q",
+   "gain": 4,
+   "eval": 778,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxc5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxc5 Rxc5 Bxc5 Bxf3. Gain de matériel sur la ligne : +4.",
+    "ar": "Qxc5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxc5 Rxc5 Bxc5 Bxf3."
+   }
+  },
+  {
+   "id": "pz025",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rnb2rk1/1p2P1pp/p1p2n2/4qBp1/8/2P5/P1PNQPPP/R3K2R b KQ - 2 14",
+   "turn": "b",
+   "solution": [
+    "Qxe2+"
+   ],
+   "line": [
+    "Qxe2+",
+    "Kxe2",
+    "Bxf5",
+    "exf8=Q+",
+    "Kxf8",
+    "Nf3",
+    "Nbd7",
+    "Nd4",
+    "Re8+",
+    "Kd2",
+    "Ne4+",
+    "Kc1",
+    "Bg6",
+    "Re1",
+    "g4",
+    "f3",
+    "gxf3",
+    "gxf3",
+    "Nxc3",
+    "Rxe8+",
+    "Kxe8"
+   ],
+   "pieceFrom": "e5",
+   "piece": "q",
+   "gain": 0,
+   "eval": 438,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxe2+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxe2+ Kxe2 Bxf5 exf8=Q+. Gain de matériel sur la ligne : +0.",
+    "ar": "Qxe2+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxe2+ Kxe2 Bxf5 exf8=Q+."
+   }
+  },
+  {
+   "id": "pz026",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r4k1r/1ppb1ppp/p7/3n4/B3p3/P1P5/1PP2PPP/R1B1KR2 w Q - 0 14",
+   "turn": "w",
+   "solution": [
+    "Bxd7"
+   ],
+   "line": [
+    "Bxd7",
+    "Nf6",
+    "Bh3",
+    "Rd8",
+    "Be3",
+    "h5",
+    "Rd1",
+    "Rxd1+",
+    "Kxd1",
+    "Ng4",
+    "Bd4",
+    "Rh6"
+   ],
+   "pieceFrom": "a4",
+   "piece": "b",
+   "gain": 3,
+   "eval": 588,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd7 Nf6 Bh3 Rd8. Gain de matériel sur la ligne : +3.",
+    "ar": "Bxd7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd7 Nf6 Bh3 Rd8."
+   }
+  },
+  {
+   "id": "pz027",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rq3rk1/pb1n1pp1/1pp1p2p/8/2PP3Q/1PN1p3/PB2BPPb/R2R2K1 w - - 0 17",
+   "turn": "w",
+   "solution": [
+    "Qxh2"
+   ],
+   "line": [
+    "Qxh2",
+    "exf2+",
+    "Kh1",
+    "f5",
+    "Qxb8",
+    "Raxb8",
+    "Rf1",
+    "c5",
+    "d5",
+    "Nf6",
+    "Rxf2",
+    "Rbd8",
+    "Rd1",
+    "exd5",
+    "cxd5",
+    "Ng4",
+    "Rf3",
+    "Rfe8",
+    "Bc4",
+    "Ne3",
+    "Rd2",
+    "Nxc4",
+    "bxc4"
+   ],
+   "pieceFrom": "h4",
+   "piece": "q",
+   "gain": 3,
+   "eval": 378,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxh2 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxh2 exf2+ Kh1 f5. Gain de matériel sur la ligne : +3.",
+    "ar": "Qxh2 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxh2 exf2+ Kh1 f5."
+   }
+  },
+  {
+   "id": "pz028",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2rr2k1/3q1p2/3bpPpp/1Bp5/Pp1P2Q1/8/5PPP/1R2K2R w K - 0 24",
+   "turn": "w",
+   "solution": [
+    "Bxd7"
+   ],
+   "line": [
+    "Bxd7",
+    "Rxd7",
+    "d5",
+    "h5",
+    "Qh3",
+    "Re8",
+    "O-O",
+    "Bf8",
+    "dxe6",
+    "Rxe6",
+    "Rbe1",
+    "Rdd6",
+    "Rxe6",
+    "Rxe6",
+    "Qb3",
+    "c4",
+    "Qxc4",
+    "Rxf6",
+    "Rd1",
+    "Rf5",
+    "Qc8",
+    "Kg7",
+    "Kf1"
+   ],
+   "pieceFrom": "b5",
+   "piece": "b",
+   "gain": 6,
+   "eval": 547,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd7 Rxd7 d5 h5. Gain de matériel sur la ligne : +6.",
+    "ar": "Bxd7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd7 Rxd7 d5 h5."
+   }
+  },
+  {
+   "id": "pz029",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2r2k1/1bq2ppp/pp1Ppn2/3p4/3P4/1PNn1B2/PB2QPPP/R1R3K1 b - - 0 17",
+   "turn": "b",
+   "solution": [
+    "Nxc1"
+   ],
+   "line": [
+    "Nxc1",
+    "dxc7",
+    "Nxe2+",
+    "Bxe2",
+    "Rdc8",
+    "Na4",
+    "Nd7",
+    "Rc1",
+    "b5",
+    "Nc5",
+    "Rxc7",
+    "Nxd7",
+    "Rxd7",
+    "Ba3",
+    "Rc8",
+    "Bd3"
+   ],
+   "pieceFrom": "d3",
+   "piece": "n",
+   "gain": 3,
+   "eval": 404,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxc1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxc1 dxc7 Nxe2+ Bxe2. Gain de matériel sur la ligne : +3.",
+    "ar": "Nxc1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxc1 dxc7 Nxe2+ Bxe2."
+   }
+  },
+  {
+   "id": "pz030",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bq3r/ppp2k2/6p1/1B1pb2p/3P2nP/2N5/PPP2PP1/R2QK1NR w KQ - 0 14",
+   "turn": "w",
+   "solution": [
+    "dxe5"
+   ],
+   "line": [
+    "dxe5",
+    "c6",
+    "Be2",
+    "Qb6",
+    "Bxg4",
+    "Bxg4",
+    "Nge2",
+    "Rhd8",
+    "O-O"
+   ],
+   "pieceFrom": "d4",
+   "piece": "p",
+   "gain": 3,
+   "eval": 594,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "dxe5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : dxe5 c6 Be2 Qb6. Gain de matériel sur la ligne : +3.",
+    "ar": "dxe5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: dxe5 c6 Be2 Qb6."
+   }
+  },
+  {
+   "id": "pz031",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b1k2r/ppp1nppp/2n2q2/3Pp3/NPB5/2P2N2/P2P1bPP/R1BQK2R w KQkq - 0 9",
+   "turn": "w",
+   "solution": [
+    "Kxf2"
+   ],
+   "line": [
+    "Kxf2",
+    "e4",
+    "dxc6",
+    "exf3",
+    "Qxf3",
+    "Qh4+",
+    "g3",
+    "Qxc4",
+    "cxb7",
+    "Bxb7",
+    "Qxb7",
+    "O-O",
+    "Nb2",
+    "Qe6",
+    "Qf3",
+    "Qd6"
+   ],
+   "pieceFrom": "e1",
+   "piece": "k",
+   "gain": 4,
+   "eval": 468,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec le roi.",
+    "ar": "النقلة تُلعب بقطعة: الملك."
+   },
+   "why": {
+    "fr": "Kxf2 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Kxf2 e4 dxc6 exf3. Gain de matériel sur la ligne : +4.",
+    "ar": "Kxf2 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Kxf2 e4 dxc6 exf3."
+   }
+  },
+  {
+   "id": "pz032",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rn2kb1r/p1pb1ppp/4pq2/8/1ppPP3/2N2N2/PP3PPP/R2QKB1R b KQkq - 3 9",
+   "turn": "b",
+   "solution": [
+    "bxc3"
+   ],
+   "line": [
+    "bxc3",
+    "bxc3",
+    "Qg6",
+    "Be2",
+    "Bd6",
+    "O-O",
+    "Qxe4",
+    "Re1",
+    "Qg6",
+    "d5",
+    "O-O",
+    "dxe6",
+    "fxe6",
+    "Bxc4",
+    "Kh8",
+    "Ne5",
+    "Bxe5",
+    "Rxe5"
+   ],
+   "pieceFrom": "b4",
+   "piece": "p",
+   "gain": 2,
+   "eval": 480,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "bxc3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : bxc3 bxc3 Qg6 Be2. Gain de matériel sur la ligne : +2.",
+    "ar": "bxc3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: bxc3 bxc3 Qg6 Be2."
+   }
+  },
+  {
+   "id": "pz033",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqr1k1/5ppp/2Qb4/p2pBB2/4p3/PP2P3/5PPP/R3K2R b KQ - 0 18",
+   "turn": "b",
+   "solution": [
+    "Bxe5"
+   ],
+   "line": [
+    "Bxe5",
+    "Qxa8",
+    "Bxa1",
+    "Ke2",
+    "Bxf5",
+    "Qxd8",
+    "Rxd8",
+    "Rxa1",
+    "Rc8",
+    "Kd2",
+    "Bd7",
+    "Rd1"
+   ],
+   "pieceFrom": "d6",
+   "piece": "b",
+   "gain": 3,
+   "eval": 554,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxe5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxe5 Qxa8 Bxa1 Ke2. Gain de matériel sur la ligne : +3.",
+    "ar": "Bxe5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxe5 Qxa8 Bxa1 Ke2."
+   }
+  },
+  {
+   "id": "pz034",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "1rb1kbnr/3p1ppp/p2qp3/1pp1Pn2/5B2/5NP1/PPP2PBP/R2QK2R w KQk - 0 11",
+   "turn": "w",
+   "solution": [
+    "exd6"
+   ],
+   "line": [
+    "exd6",
+    "Bb7",
+    "O-O",
+    "Bxd6",
+    "Bxd6",
+    "Rd8",
+    "Re1",
+    "h5",
+    "Bxc5",
+    "h4",
+    "b4"
+   ],
+   "pieceFrom": "e5",
+   "piece": "p",
+   "gain": 12,
+   "eval": 712,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exd6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exd6 Bb7 O-O Bxd6. Gain de matériel sur la ligne : +12.",
+    "ar": "exd6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exd6 Bb7 O-O Bxd6."
+   }
+  },
+  {
+   "id": "pz035",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2k1b1r/pp3p1p/2Q1pp2/2p5/3P4/4P3/PP3PPP/2KR3R b - - 0 17",
+   "turn": "b",
+   "solution": [
+    "bxc6"
+   ],
+   "line": [
+    "bxc6",
+    "Rd3",
+    "Kc7",
+    "Rhd1",
+    "c4",
+    "Rc3",
+    "Bd6",
+    "a3",
+    "Rab8",
+    "Kb1",
+    "Rhg8"
+   ],
+   "pieceFrom": "b7",
+   "piece": "p",
+   "gain": 9,
+   "eval": 467,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "bxc6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : bxc6 Rd3 Kc7 Rhd1. Gain de matériel sur la ligne : +9.",
+    "ar": "bxc6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: bxc6 Rd3 Kc7 Rhd1."
+   }
+  },
+  {
+   "id": "pz036",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "3q1rk1/p4pbp/4p1p1/1p2Pn2/3PBP2/7P/PP3P2/RNrQ1RK1 w - - 0 20",
+   "turn": "w",
+   "solution": [
+    "Qxc1"
+   ],
+   "line": [
+    "Qxc1",
+    "Nxd4",
+    "Qd1",
+    "Bh6",
+    "Nd2",
+    "Bxf4",
+    "Nf3",
+    "Nxf3+",
+    "Qxf3",
+    "Bxe5",
+    "Rfd1"
+   ],
+   "pieceFrom": "d1",
+   "piece": "q",
+   "gain": 2,
+   "eval": 525,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxc1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxc1 Nxd4 Qd1 Bh6. Gain de matériel sur la ligne : +2.",
+    "ar": "Qxc1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxc1 Nxd4 Qd1 Bh6."
+   }
+  },
+  {
+   "id": "pz037",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b1k2r/ppq1bppp/5n2/2p5/2BnPB2/8/PPP2PPP/R2QK2R w KQkq - 0 10",
+   "turn": "w",
+   "solution": [
+    "Bxc7"
+   ],
+   "line": [
+    "Bxc7",
+    "O-O",
+    "O-O",
+    "Nxe4",
+    "Bd3",
+    "Be6",
+    "Bxe4",
+    "f5",
+    "Bd5"
+   ],
+   "pieceFrom": "f4",
+   "piece": "b",
+   "gain": 11,
+   "eval": 545,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxc7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxc7 O-O O-O Nxe4. Gain de matériel sur la ligne : +11.",
+    "ar": "Bxc7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxc7 O-O O-O Nxe4."
+   }
+  },
+  {
+   "id": "pz038",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r5k1/pp1r1pp1/1q1N2b1/3n4/1P1R1B2/6P1/P3PP1P/3Q1RK1 w - - 0 21",
+   "turn": "w",
+   "solution": [
+    "Rxd5"
+   ],
+   "line": [
+    "Rxd5",
+    "Rad8",
+    "Qd2",
+    "Be4",
+    "Rd4",
+    "Bc6",
+    "Rd1",
+    "Ba4",
+    "Rc1",
+    "Qa6",
+    "h3",
+    "Bc6"
+   ],
+   "pieceFrom": "d4",
+   "piece": "r",
+   "gain": 3,
+   "eval": 661,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxd5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxd5 Rad8 Qd2 Be4. Gain de matériel sur la ligne : +3.",
+    "ar": "Rxd5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxd5 Rad8 Qd2 Be4."
+   }
+  },
+  {
+   "id": "pz039",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r3k1nr/pp1n1ppp/2p1p1b1/4N3/1R2P3/P5P1/3q1PBP/3Q1RK1 b kq - 0 15",
+   "turn": "b",
+   "solution": [
+    "Qxd1"
+   ],
+   "line": [
+    "Qxd1",
+    "Rxd1",
+    "Nxe5",
+    "Rxb7",
+    "Nf6",
+    "f4",
+    "Ned7",
+    "Rc7",
+    "Kd8",
+    "Rb7",
+    "Kc8",
+    "Rb4",
+    "Rb8",
+    "Rc4",
+    "Kc7"
+   ],
+   "pieceFrom": "d2",
+   "piece": "q",
+   "gain": 2,
+   "eval": 666,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxd1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxd1 Rxd1 Nxe5 Rxb7. Gain de matériel sur la ligne : +2.",
+    "ar": "Qxd1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxd1 Rxd1 Nxe5 Rxb7."
+   }
+  },
+  {
+   "id": "pz040",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bQ1rk1/pp3pbp/4p1p1/8/2P5/1PN1P3/P3nPPP/3RK2R b K - 0 15",
+   "turn": "b",
+   "solution": [
+    "Nxc3"
+   ],
+   "line": [
+    "Nxc3",
+    "Qe7",
+    "Nxd1",
+    "Kxd1",
+    "e5",
+    "Ke2",
+    "b6",
+    "Rd1",
+    "h5",
+    "f3",
+    "Be6",
+    "Rd6",
+    "Rfe8",
+    "Qb7",
+    "h4"
+   ],
+   "pieceFrom": "e2",
+   "piece": "n",
+   "gain": 5,
+   "eval": 339,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxc3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxc3 Qe7 Nxd1 Kxd1. Gain de matériel sur la ligne : +5.",
+    "ar": "Nxc3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxc3 Qe7 Nxd1 Kxd1."
+   }
+  },
+  {
+   "id": "pz041",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b1kbnr/pp1n1ppp/2N5/1B4q1/4p3/8/PPPPQPPP/RNB1K2R w KQkq - 1 7",
+   "turn": "w",
+   "solution": [
+    "Qxe4+"
+   ],
+   "line": [
+    "Qxe4+",
+    "Ne7",
+    "Ne5",
+    "Qf5",
+    "Nc3",
+    "a6",
+    "Bxd7+",
+    "Bxd7",
+    "Nxd7",
+    "Qxd7",
+    "d3",
+    "O-O-O",
+    "Qc4+",
+    "Nc6",
+    "Be3",
+    "b5",
+    "Qf4",
+    "g6",
+    "O-O-O",
+    "Bg7",
+    "Kb1",
+    "Be5"
+   ],
+   "pieceFrom": "e2",
+   "piece": "q",
+   "gain": 1,
+   "eval": 422,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxe4+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxe4+ Ne7 Ne5 Qf5. Gain de matériel sur la ligne : +1.",
+    "ar": "Qxe4+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxe4+ Ne7 Ne5 Qf5."
+   }
+  },
+  {
+   "id": "pz042",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r4rk1/pp2bppp/2n1p3/5b2/3qn3/1PN1PB2/PB3PPP/R2Q1RK1 w - - 0 13",
+   "turn": "w",
+   "solution": [
+    "exd4"
+   ],
+   "line": [
+    "exd4",
+    "Nxc3",
+    "Bxc3",
+    "Bf6",
+    "Bxc6",
+    "bxc6",
+    "Re1",
+    "Rfd8",
+    "f3",
+    "e5",
+    "d5",
+    "Be7",
+    "Qe2",
+    "e4",
+    "dxc6",
+    "Bc5+",
+    "Kh1"
+   ],
+   "pieceFrom": "e3",
+   "piece": "p",
+   "gain": 10,
+   "eval": 634,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exd4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exd4 Nxc3 Bxc3 Bf6. Gain de matériel sur la ligne : +10.",
+    "ar": "exd4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exd4 Nxc3 Bxc3 Bf6."
+   }
+  },
+  {
+   "id": "pz043",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rnbqk2r/ppp1bppp/4p3/8/3PP3/1Qn2N2/PP3PPP/R1B1KB1R b KQkq - 1 7",
+   "turn": "b",
+   "solution": [
+    "Nxe4"
+   ],
+   "line": [
+    "Nxe4",
+    "h4",
+    "Nd6",
+    "Bd2",
+    "Bd7",
+    "Ne5",
+    "a5",
+    "Rc1",
+    "Bc6",
+    "h5",
+    "Bd5",
+    "Qg3"
+   ],
+   "pieceFrom": "c3",
+   "piece": "n",
+   "gain": 1,
+   "eval": 652,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxe4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxe4 h4 Nd6 Bd2. Gain de matériel sur la ligne : +1.",
+    "ar": "Nxe4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxe4 h4 Nd6 Bd2."
+   }
+  },
+  {
+   "id": "pz044",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "5rk1/5p1p/p3pqpb/8/1P1QP3/2N1n3/1PP3P1/R3R1K1 w - - 0 27",
+   "turn": "w",
+   "solution": [
+    "Qxf6"
+   ],
+   "line": [
+    "Qxf6",
+    "Nxc2",
+    "Qh4",
+    "Bg7",
+    "Rad1",
+    "Nxe1",
+    "Qxe1",
+    "Ra8",
+    "Rd7",
+    "h5",
+    "Qe3",
+    "Rb8"
+   ],
+   "pieceFrom": "d4",
+   "piece": "q",
+   "gain": 6,
+   "eval": 593,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxf6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxf6 Nxc2 Qh4 Bg7. Gain de matériel sur la ligne : +6.",
+    "ar": "Qxf6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxf6 Nxc2 Qh4 Bg7."
+   }
+  },
+  {
+   "id": "pz045",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "1r2k2r/1q2bpp1/2p1pn1p/5b2/p1pP4/P1N1P1BP/1P1QBPP1/R3K2R w Kk - 0 19",
+   "turn": "w",
+   "solution": [
+    "Bxb8"
+   ],
+   "line": [
+    "Bxb8",
+    "Qxb8",
+    "Bxc4",
+    "O-O",
+    "Bd3",
+    "c5",
+    "Bxf5",
+    "Rd8",
+    "O-O",
+    "cxd4",
+    "exd4",
+    "exf5",
+    "Qe2"
+   ],
+   "pieceFrom": "g3",
+   "piece": "b",
+   "gain": 3,
+   "eval": 402,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxb8 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxb8 Qxb8 Bxc4 O-O. Gain de matériel sur la ligne : +3.",
+    "ar": "Bxb8 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxb8 Qxb8 Bxc4 O-O."
+   }
+  },
+  {
+   "id": "pz046",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r3kr2/ppp3p1/2nNbq1p/8/2BPp3/8/PPPbQPPP/R4RK1 b q - 3 12",
+   "turn": "b",
+   "solution": [
+    "cxd6"
+   ],
+   "line": [
+    "cxd6",
+    "d5",
+    "Ba5",
+    "dxc6",
+    "d5",
+    "Bxd5",
+    "Bxd5",
+    "cxb7",
+    "Rb8",
+    "Qb5+",
+    "Qc6",
+    "Qxa5",
+    "Rxb7",
+    "Rae1"
+   ],
+   "pieceFrom": "c7",
+   "piece": "p",
+   "gain": -1,
+   "eval": 432,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "cxd6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : cxd6 d5 Ba5 dxc6. Gain de matériel sur la ligne : -1.",
+    "ar": "cxd6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: cxd6 d5 Ba5 dxc6."
+   }
+  },
+  {
+   "id": "pz047",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "1r1q1r1k/1p2bpp1/p1n1bn1p/1Bp1p3/P2pP3/1P1P3P/2PB1PPN/RN1QR2K b - - 1 15",
+   "turn": "b",
+   "solution": [
+    "axb5"
+   ],
+   "line": [
+    "axb5",
+    "axb5",
+    "Nb4",
+    "Na3",
+    "Ra8",
+    "Qe2",
+    "Qe8",
+    "Rec1",
+    "Nd7",
+    "Nf3",
+    "f5",
+    "Nc4",
+    "Rxa1",
+    "Rxa1",
+    "Nxc2",
+    "exf5",
+    "Bxf5"
+   ],
+   "pieceFrom": "a6",
+   "piece": "p",
+   "gain": 3,
+   "eval": 541,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "axb5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : axb5 axb5 Nb4 Na3. Gain de matériel sur la ligne : +3.",
+    "ar": "axb5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: axb5 axb5 Nb4 Na3."
+   }
+  },
+  {
+   "id": "pz048",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bk1r2/pp4p1/2n1p3/3p3p/1PP2B1P/7R/P4PP1/2KR1B2 b - - 0 23",
+   "turn": "b",
+   "solution": [
+    "Rxf4"
+   ],
+   "line": [
+    "Rxf4",
+    "cxd5",
+    "Nxb4",
+    "dxe6+",
+    "Ke7",
+    "Re1",
+    "Rxf2",
+    "Kb1",
+    "Rf6",
+    "Bc4",
+    "g6",
+    "Rg3",
+    "Nc6",
+    "Rg5",
+    "Bxe6"
+   ],
+   "pieceFrom": "f8",
+   "piece": "r",
+   "gain": 4,
+   "eval": 436,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxf4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxf4 cxd5 Nxb4 dxe6+. Gain de matériel sur la ligne : +4.",
+    "ar": "Rxf4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxf4 cxd5 Nxb4 dxe6+."
+   }
+  },
+  {
+   "id": "pz049",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rnb1kb1r/1pp2ppp/p2p4/3Pp3/4P3/2q1B3/PPP2PPP/R2QKBNR w KQkq - 0 11",
+   "turn": "w",
+   "solution": [
+    "bxc3"
+   ],
+   "line": [
+    "bxc3",
+    "Nd7",
+    "g4",
+    "f5",
+    "exf5",
+    "Nf6",
+    "h3",
+    "Be7",
+    "c4",
+    "Ne4",
+    "Bd3"
+   ],
+   "pieceFrom": "b2",
+   "piece": "p",
+   "gain": 10,
+   "eval": 726,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "bxc3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : bxc3 Nd7 g4 f5. Gain de matériel sur la ligne : +10.",
+    "ar": "bxc3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: bxc3 Nd7 g4 f5."
+   }
+  },
+  {
+   "id": "pz050",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "4rr2/1bq2pbk/pp1pp1pp/2pPn3/P3nP2/2N1N2P/1PPQB1PB/R3R1K1 w - - 0 20",
+   "turn": "w",
+   "solution": [
+    "Nxe4"
+   ],
+   "line": [
+    "Nxe4",
+    "Nd7",
+    "Nc3",
+    "Bd4",
+    "Nd1",
+    "exd5",
+    "c3",
+    "Bxe3+",
+    "Nxe3",
+    "d4",
+    "cxd4",
+    "Nf6",
+    "Rac1",
+    "Rxe3",
+    "Qxe3",
+    "Re8",
+    "Qf2"
+   ],
+   "pieceFrom": "c3",
+   "piece": "n",
+   "gain": 5,
+   "eval": 464,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxe4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxe4 Nd7 Nc3 Bd4. Gain de matériel sur la ligne : +5.",
+    "ar": "Nxe4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxe4 Nd7 Nc3 Bd4."
+   }
+  },
+  {
+   "id": "pz051",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2q1rk1/pp1b1pp1/3ppn1p/5B2/3P4/P4NP1/1PPQ3P/R4RK1 b - - 0 16",
+   "turn": "b",
+   "solution": [
+    "exf5"
+   ],
+   "line": [
+    "exf5",
+    "Nh4",
+    "Ne4",
+    "Qe3",
+    "d5",
+    "Rae1",
+    "Qb6",
+    "Qd3",
+    "Rac8",
+    "Nxf5",
+    "Bxf5",
+    "Rxf5",
+    "Rfd8",
+    "Re5",
+    "Re8",
+    "c3",
+    "Rxe5"
+   ],
+   "pieceFrom": "e6",
+   "piece": "p",
+   "gain": 7,
+   "eval": 641,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exf5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exf5 Nh4 Ne4 Qe3. Gain de matériel sur la ligne : +7.",
+    "ar": "exf5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exf5 Nh4 Ne4 Qe3."
+   }
+  },
+  {
+   "id": "pz052",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2qkb1r/3nnpp1/p2B3p/3bN3/2BQp3/8/PPP2PPP/1K2R2R w kq - 3 17",
+   "turn": "w",
+   "solution": [
+    "Bxd5"
+   ],
+   "line": [
+    "Bxd5",
+    "Nxd5",
+    "Qxd5",
+    "Nxe5",
+    "Qxe5+",
+    "Be7",
+    "Rxe4",
+    "O-O",
+    "Bxe7",
+    "Qb6",
+    "Bxf8",
+    "Rxf8",
+    "Re2",
+    "Qc6",
+    "f3",
+    "Qg6"
+   ],
+   "pieceFrom": "c4",
+   "piece": "b",
+   "gain": 9,
+   "eval": 844,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd5 Nxd5 Qxd5 Nxe5. Gain de matériel sur la ligne : +9.",
+    "ar": "Bxd5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd5 Nxd5 Qxd5 Nxe5."
+   }
+  },
+  {
+   "id": "pz053",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "3qk2r/pr1p1ppp/b2Q1n2/2p5/4PB2/2p2P2/P3B1PP/R4RK1 b k - 0 15",
+   "turn": "b",
+   "solution": [
+    "Bxe2"
+   ],
+   "line": [
+    "Bxe2",
+    "Rf2",
+    "Rb6",
+    "Qxc5",
+    "Rc6",
+    "Qe5+",
+    "Re6",
+    "Qxc3",
+    "Ba6",
+    "Qb4",
+    "Qb6",
+    "Qa3",
+    "Rc6",
+    "Be3",
+    "Qc7",
+    "Rc1",
+    "Rxc1+",
+    "Bxc1",
+    "Qb6"
+   ],
+   "pieceFrom": "a6",
+   "piece": "b",
+   "gain": 1,
+   "eval": 352,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxe2 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxe2 Rf2 Rb6 Qxc5. Gain de matériel sur la ligne : +1.",
+    "ar": "Bxe2 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxe2 Rf2 Rb6 Qxc5."
+   }
+  },
+  {
+   "id": "pz054",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rnb2k1r/pp2pPbp/1qp4n/3p4/3PP3/8/PPPB1PP1/RN1QKBNR w KQ - 1 8",
+   "turn": "w",
+   "solution": [
+    "Bxh6"
+   ],
+   "line": [
+    "Bxh6",
+    "Bxh6",
+    "Rxh6",
+    "Qxb2",
+    "Nd2",
+    "Qxd4",
+    "Rb1",
+    "Nd7",
+    "Qf3",
+    "Nf6",
+    "Ne2",
+    "Qe5",
+    "Qg3",
+    "Qxg3",
+    "Nxg3",
+    "d4"
+   ],
+   "pieceFrom": "d2",
+   "piece": "b",
+   "gain": 1,
+   "eval": 638,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxh6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxh6 Bxh6 Rxh6 Qxb2. Gain de matériel sur la ligne : +1.",
+    "ar": "Bxh6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxh6 Bxh6 Rxh6 Qxb2."
+   }
+  },
+  {
+   "id": "pz055",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2qbrk1/pp3pbN/2np2p1/2p1p2n/2P1P3/1PN2PPB/PB1P3P/R2QK2R b KQ - 0 15",
+   "turn": "b",
+   "solution": [
+    "Kxh7"
+   ],
+   "line": [
+    "Kxh7",
+    "Nd5",
+    "Nd4",
+    "Bg4",
+    "Nf6",
+    "Nxf6+",
+    "Bxf6",
+    "h4",
+    "Rh8",
+    "h5",
+    "Kg8",
+    "Bxd4",
+    "exd4",
+    "d3",
+    "Be7"
+   ],
+   "pieceFrom": "g8",
+   "piece": "k",
+   "gain": 3,
+   "eval": 542,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec le roi.",
+    "ar": "النقلة تُلعب بقطعة: الملك."
+   },
+   "why": {
+    "fr": "Kxh7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Kxh7 Nd5 Nd4 Bg4. Gain de matériel sur la ligne : +3.",
+    "ar": "Kxh7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Kxh7 Nd5 Nd4 Bg4."
+   }
+  },
+  {
+   "id": "pz056",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "1r2k2r/1b2qppp/p3pB2/2p5/1P1n4/P3PN2/4BPPP/R2Q1RK1 w k - 1 17",
+   "turn": "w",
+   "solution": [
+    "Bxe7"
+   ],
+   "line": [
+    "Bxe7",
+    "Nxe2+",
+    "Qxe2",
+    "Kxe7",
+    "bxc5",
+    "Bxf3",
+    "Qxf3",
+    "Rhd8",
+    "Rfb1"
+   ],
+   "pieceFrom": "f6",
+   "piece": "b",
+   "gain": 7,
+   "eval": 891,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxe7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxe7 Nxe2+ Qxe2 Kxe7. Gain de matériel sur la ligne : +7.",
+    "ar": "Bxe7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxe7 Nxe2+ Qxe2 Kxe7."
+   }
+  },
+  {
+   "id": "pz057",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2r2rk1/p4ppp/1p2p3/1Bb2q2/6n1/1PNRPbP1/PB3P1P/2R1Q1K1 b - - 8 20",
+   "turn": "b",
+   "solution": [
+    "Nxh2"
+   ],
+   "line": [
+    "Nxh2",
+    "Ne2",
+    "Be4",
+    "Qc3",
+    "Nf3+",
+    "Kg2",
+    "Nd4+",
+    "Kf1",
+    "Qh3+",
+    "Ke1",
+    "Nf3+",
+    "Kd1",
+    "Qf1+",
+    "Kc2",
+    "Qxe2+",
+    "Kb1",
+    "f6",
+    "Ka1",
+    "Qxf2"
+   ],
+   "pieceFrom": "g4",
+   "piece": "n",
+   "gain": 5,
+   "eval": 689,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxh2 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxh2 Ne2 Be4 Qc3. Gain de matériel sur la ligne : +5.",
+    "ar": "Nxh2 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxh2 Ne2 Be4 Qc3."
+   }
+  },
+  {
+   "id": "pz058",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2qkb1r/pp1b1ppp/2n1p3/1B1N4/3p4/4PN2/PP3PPP/R1BQK2R w KQkq - 0 9",
+   "turn": "w",
+   "solution": [
+    "Bxc6"
+   ],
+   "line": [
+    "Bxc6",
+    "Bxc6",
+    "Nf4",
+    "dxe3",
+    "Qxd8+",
+    "Rxd8",
+    "Bxe3",
+    "Bb4+",
+    "Bd2",
+    "Bxd2+",
+    "Nxd2",
+    "Rd4",
+    "Ne2",
+    "Rb4",
+    "Nb3",
+    "Bxg2",
+    "Rg1",
+    "Bd5"
+   ],
+   "pieceFrom": "b5",
+   "piece": "b",
+   "gain": -1,
+   "eval": 366,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxc6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxc6 Bxc6 Nf4 dxe3. Gain de matériel sur la ligne : -1.",
+    "ar": "Bxc6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxc6 Bxc6 Nf4 dxe3."
+   }
+  },
+  {
+   "id": "pz059",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r4rk1/p1q3pp/1p2bbN1/3p4/1n1Qp3/PP2P3/1B2BPPP/R4RK1 w - - 3 18",
+   "turn": "w",
+   "solution": [
+    "Nxf8"
+   ],
+   "line": [
+    "Nxf8",
+    "Rxf8",
+    "Qd2",
+    "Bxb2",
+    "Qxb2",
+    "Nd3",
+    "Bxd3",
+    "exd3",
+    "Rac1",
+    "Qd6",
+    "Qd4",
+    "Bf5",
+    "f3",
+    "Rd8",
+    "Rfd1",
+    "h6",
+    "g3"
+   ],
+   "pieceFrom": "g6",
+   "piece": "n",
+   "gain": 2,
+   "eval": 417,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxf8 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxf8 Rxf8 Qd2 Bxb2. Gain de matériel sur la ligne : +2.",
+    "ar": "Nxf8 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxf8 Rxf8 Qd2 Bxb2."
+   }
+  },
+  {
+   "id": "pz060",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqr1k1/pp1p1ppp/2n2n2/3P4/1bP1p3/5NPB/PP1N1P1P/R1BQK2R b KQ - 1 11",
+   "turn": "b",
+   "solution": [
+    "exf3+"
+   ],
+   "line": [
+    "exf3+",
+    "Kf1",
+    "Bxd2",
+    "Bxd2",
+    "Ne5",
+    "d6",
+    "b5",
+    "Bg5",
+    "Bb7",
+    "Kg1"
+   ],
+   "pieceFrom": "e4",
+   "piece": "p",
+   "gain": 3,
+   "eval": 834,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exf3+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exf3+ Kf1 Bxd2 Bxd2. Gain de matériel sur la ligne : +3.",
+    "ar": "exf3+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exf3+ Kf1 Bxd2 Bxd2."
+   }
+  },
+  {
+   "id": "pz061",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2b3k1/5Bp1/2p2n1p/2Q5/7P/r3PP2/1q1r1P2/2R1K2R b K - 0 26",
+   "turn": "b",
+   "solution": [
+    "Kxf7"
+   ],
+   "line": [
+    "Kxf7",
+    "O-O",
+    "Ra2",
+    "Qxc6",
+    "Bd7",
+    "Qc5",
+    "Qb3",
+    "Rb1",
+    "Qd3",
+    "Rbc1",
+    "Kg8",
+    "Qc4+",
+    "Qxc4",
+    "Rxc4"
+   ],
+   "pieceFrom": "g8",
+   "piece": "k",
+   "gain": 2,
+   "eval": 666,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec le roi.",
+    "ar": "النقلة تُلعب بقطعة: الملك."
+   },
+   "why": {
+    "fr": "Kxf7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Kxf7 O-O Ra2 Qxc6. Gain de matériel sur la ligne : +2.",
+    "ar": "Kxf7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Kxf7 O-O Ra2 Qxc6."
+   }
+  },
+  {
+   "id": "pz062",
+   "level": 1,
+   "theme": [
+    "mate-in-1"
+   ],
+   "fen": "r2q1knr/1p1Q1ppp/p7/3nN3/1b1P4/8/PP2BPPP/RNB2RK1 w - - 1 12",
+   "turn": "w",
+   "solution": [
+    "Qxf7#"
+   ],
+   "line": [
+    "Qxf7#"
+   ],
+   "pieceFrom": "d7",
+   "piece": "q",
+   "gain": 1,
+   "eval": null,
+   "hint1": {
+    "fr": "Cherche d’abord les échecs : combien de cases de fuite reste-t-il au roi ?",
+    "ar": "ابحث أولًا عن الكشات: كم مربعًا بقي للملك؟"
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Mat en 1 coup : Qxf7#. Vérifié exhaustivement par le moteur de règles et par Stockfish.",
+    "ar": "كش مات في 1 نقلات: Qxf7#. تم التحقق بالبحث الكامل وبمحرك ستوكفيش."
+   }
+  },
+  {
+   "id": "pz063",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqk2r/2pp1ppp/p1N2n2/1p6/B3P3/8/PPPP1bPP/RNBQ1RK1 w kq - 0 8",
+   "turn": "w",
+   "solution": [
+    "Rxf2"
+   ],
+   "line": [
+    "Rxf2",
+    "dxc6",
+    "Bb3",
+    "Ng4",
+    "Qf3",
+    "O-O",
+    "Rf1",
+    "c5",
+    "d3",
+    "c4",
+    "dxc4",
+    "bxc4",
+    "Ba4",
+    "f5",
+    "Kh1"
+   ],
+   "pieceFrom": "f1",
+   "piece": "r",
+   "gain": 0,
+   "eval": 413,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxf2 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxf2 dxc6 Bb3 Ng4. Gain de matériel sur la ligne : +0.",
+    "ar": "Rxf2 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxf2 dxc6 Bb3 Ng4."
+   }
+  },
+  {
+   "id": "pz064",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bq1rk1/ppp2ppB/4pn2/8/1b1P4/2n1PNB1/PPQ2PPP/R3K2R b KQ - 0 11",
+   "turn": "b",
+   "solution": [
+    "Nxh7"
+   ],
+   "line": [
+    "Nxh7",
+    "bxc3",
+    "Bd6",
+    "c4",
+    "Bb4+",
+    "Kf1",
+    "b6",
+    "Rd1",
+    "Qe8",
+    "c5",
+    "e5",
+    "a3",
+    "Bxa3"
+   ],
+   "pieceFrom": "f6",
+   "piece": "n",
+   "gain": 1,
+   "eval": 386,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxh7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxh7 bxc3 Bd6 c4. Gain de matériel sur la ligne : +1.",
+    "ar": "Nxh7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxh7 bxc3 Bd6 c4."
+   }
+  },
+  {
+   "id": "pz065",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "1Bb2rk1/5p1p/1p1qpb2/p2n4/4B2P/PQ6/1P3P1P/R3R1K1 b - - 0 25",
+   "turn": "b",
+   "solution": [
+    "Qxb8"
+   ],
+   "line": [
+    "Qxb8",
+    "Kh1",
+    "Bb7",
+    "Rg1+",
+    "Kh8",
+    "f3",
+    "Ba8",
+    "Rad1",
+    "Qf4",
+    "Rg2",
+    "Ne7",
+    "Qd3",
+    "Bd5",
+    "Bxd5",
+    "exd5"
+   ],
+   "pieceFrom": "d6",
+   "piece": "q",
+   "gain": 3,
+   "eval": 478,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxb8 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxb8 Kh1 Bb7 Rg1+. Gain de matériel sur la ligne : +3.",
+    "ar": "Qxb8 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxb8 Kh1 Bb7 Rg1+."
+   }
+  },
+  {
+   "id": "pz066",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "1r1bk1nr/3q1ppp/bp1Pp3/2p1P3/4P3/PP6/1B1NQPPP/2R1K2R w Kk - 0 18",
+   "turn": "w",
+   "solution": [
+    "Qxa6"
+   ],
+   "line": [
+    "Qxa6",
+    "b5",
+    "Rxc5",
+    "Ne7",
+    "dxe7",
+    "Bxe7",
+    "Rc2",
+    "O-O",
+    "Qc6",
+    "Qxc6",
+    "Rxc6",
+    "Bg5",
+    "Ke2",
+    "Rbd8",
+    "Rd1",
+    "Rxd2+",
+    "Rxd2"
+   ],
+   "pieceFrom": "e2",
+   "piece": "q",
+   "gain": 8,
+   "eval": 518,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxa6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxa6 b5 Rxc5 Ne7. Gain de matériel sur la ligne : +8.",
+    "ar": "Qxa6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxa6 b5 Rxc5 Ne7."
+   }
+  },
+  {
+   "id": "pz067",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b1r1k1/1p2qpbp/2pp2p1/p5P1/2nNB3/2NQB2P/PP3PK1/R6R w - - 0 17",
+   "turn": "w",
+   "solution": [
+    "Qxc4"
+   ],
+   "line": [
+    "Qxc4",
+    "d5",
+    "Bxd5",
+    "cxd5",
+    "Qd3",
+    "Bd7",
+    "Rad1",
+    "a4",
+    "a3",
+    "Rac8",
+    "Nce2",
+    "Rc4",
+    "Qd2",
+    "Rxd4",
+    "Nxd4",
+    "Bxd4",
+    "Qxd4"
+   ],
+   "pieceFrom": "d3",
+   "piece": "q",
+   "gain": 3,
+   "eval": 448,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxc4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxc4 d5 Bxd5 cxd5. Gain de matériel sur la ligne : +3.",
+    "ar": "Qxc4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxc4 d5 Bxd5 cxd5."
+   }
+  },
+  {
+   "id": "pz068",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r4k1r/pp1bq1pp/2n1pb2/5p1Q/4N3/PP2P1P1/5PBP/1RB2RK1 w - - 1 18",
+   "turn": "w",
+   "solution": [
+    "Nxf6"
+   ],
+   "line": [
+    "Nxf6",
+    "gxf6",
+    "Rd1",
+    "e5",
+    "b4",
+    "Be8",
+    "Qh6+",
+    "Qg7",
+    "Qh4",
+    "e4",
+    "Bb2",
+    "Ne5",
+    "Bxe5",
+    "fxe5",
+    "Rd6"
+   ],
+   "pieceFrom": "e4",
+   "piece": "n",
+   "gain": 0,
+   "eval": 335,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxf6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxf6 gxf6 Rd1 e5. Gain de matériel sur la ligne : +0.",
+    "ar": "Nxf6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxf6 gxf6 Rd1 e5."
+   }
+  },
+  {
+   "id": "pz069",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2qkb1r/p4pp1/4pn2/1ppPN2p/Q2n2b1/2N3P1/PP2PPBP/R1B1K2R w KQkq - 0 10",
+   "turn": "w",
+   "solution": [
+    "Nxb5"
+   ],
+   "line": [
+    "Nxb5",
+    "Nd7",
+    "Nxd4",
+    "cxd4",
+    "Nxg4",
+    "hxg4",
+    "dxe6",
+    "fxe6",
+    "Qxd4",
+    "Nf6",
+    "Qa4+",
+    "Kf7",
+    "Be3",
+    "Rc8",
+    "Qxa7+",
+    "Rc7",
+    "Qa4"
+   ],
+   "pieceFrom": "c3",
+   "piece": "n",
+   "gain": 3,
+   "eval": 542,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxb5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxb5 Nd7 Nxd4 cxd4. Gain de matériel sur la ligne : +3.",
+    "ar": "Nxb5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxb5 Nd7 Nxd4 cxd4."
+   }
+  },
+  {
+   "id": "pz070",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqkb1r/pp1npp1p/4P1p1/2p5/2p5/6P1/PP2PPBP/RNBQK2R w KQkq - 0 9",
+   "turn": "w",
+   "solution": [
+    "exd7+"
+   ],
+   "line": [
+    "exd7+",
+    "Qxd7",
+    "Qxd7+",
+    "Bxd7",
+    "Bd2",
+    "Bg7",
+    "Bc3",
+    "Bxc3+",
+    "Nxc3",
+    "O-O-O",
+    "a4",
+    "h5",
+    "O-O-O",
+    "Bc6"
+   ],
+   "pieceFrom": "e6",
+   "piece": "p",
+   "gain": 2,
+   "eval": 506,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exd7+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exd7+ Qxd7 Qxd7+ Bxd7. Gain de matériel sur la ligne : +2.",
+    "ar": "exd7+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exd7+ Qxd7 Qxd7+ Bxd7."
+   }
+  },
+  {
+   "id": "pz071",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqkb1r/5ppp/p4n2/1Bppn3/P7/5N2/1Pp2PPP/R1BQR1K1 b kq - 1 14",
+   "turn": "b",
+   "solution": [
+    "axb5"
+   ],
+   "line": [
+    "axb5",
+    "Qxc2",
+    "Bd6",
+    "Nxe5",
+    "O-O",
+    "Bg5",
+    "Bxe5",
+    "Rxe5",
+    "c4",
+    "Qd2",
+    "b4",
+    "Qf4",
+    "b3",
+    "Qh4"
+   ],
+   "pieceFrom": "a6",
+   "piece": "p",
+   "gain": -1,
+   "eval": 569,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "axb5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : axb5 Qxc2 Bd6 Nxe5. Gain de matériel sur la ligne : -1.",
+    "ar": "axb5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: axb5 Qxc2 Bd6 Nxe5."
+   }
+  },
+  {
+   "id": "pz072",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rqb2rk1/pp2bppp/2nPp2n/2p5/4NP2/P1PP1N2/1P2B1PP/R1BQK2R w KQ - 1 12",
+   "turn": "w",
+   "solution": [
+    "dxe7"
+   ],
+   "line": [
+    "dxe7",
+    "Nxe7",
+    "O-O",
+    "Qc7",
+    "Ne5",
+    "b6",
+    "h4",
+    "Nef5",
+    "Qe1"
+   ],
+   "pieceFrom": "d6",
+   "piece": "p",
+   "gain": 2,
+   "eval": 720,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "dxe7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : dxe7 Nxe7 O-O Qc7. Gain de matériel sur la ligne : +2.",
+    "ar": "dxe7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: dxe7 Nxe7 O-O Qc7."
+   }
+  },
+  {
+   "id": "pz073",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "3R2k1/pp2bp1p/1nb1p1p1/q7/7P/1P2P3/PB2NPP1/5QK1 b - - 0 23",
+   "turn": "b",
+   "solution": [
+    "Bxd8"
+   ],
+   "line": [
+    "Bxd8",
+    "Nd4",
+    "e5",
+    "Nxc6",
+    "bxc6",
+    "h5",
+    "Qb5",
+    "Qa1",
+    "Bc7",
+    "hxg6",
+    "hxg6"
+   ],
+   "pieceFrom": "e7",
+   "piece": "b",
+   "gain": 5,
+   "eval": 521,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd8 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd8 Nd4 e5 Nxc6. Gain de matériel sur la ligne : +5.",
+    "ar": "Bxd8 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd8 Nd4 e5 Nxc6."
+   }
+  },
+  {
+   "id": "pz074",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rn3rk1/pb3ppp/1p3p2/8/1b1pq3/4PN2/PP1N1PPP/R2Q1RK1 w - - 0 12",
+   "turn": "w",
+   "solution": [
+    "Nxe4"
+   ],
+   "line": [
+    "Nxe4",
+    "dxe3",
+    "Nc3",
+    "exf2+",
+    "Kh1",
+    "Na6",
+    "Rxf2",
+    "Bxc3",
+    "bxc3",
+    "Rad8",
+    "Qf1"
+   ],
+   "pieceFrom": "d2",
+   "piece": "n",
+   "gain": 8,
+   "eval": 531,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxe4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxe4 dxe3 Nc3 exf2+. Gain de matériel sur la ligne : +8.",
+    "ar": "Nxe4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxe4 dxe3 Nc3 exf2+."
+   }
+  },
+  {
+   "id": "pz075",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqk1nr/ppp1ppbp/3p2p1/3P4/4PPn1/2N5/PPP1B1PP/R1BQK1NR w KQkq - 1 7",
+   "turn": "w",
+   "solution": [
+    "Bxg4"
+   ],
+   "line": [
+    "Bxg4",
+    "Bxg4",
+    "Qxg4",
+    "c6",
+    "Qf3",
+    "Bxc3+",
+    "bxc3",
+    "cxd5",
+    "exd5",
+    "Nf6",
+    "Ne2",
+    "Qa5",
+    "Qd3",
+    "Rc8",
+    "a4",
+    "O-O",
+    "f5"
+   ],
+   "pieceFrom": "e2",
+   "piece": "b",
+   "gain": 3,
+   "eval": 548,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxg4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxg4 Bxg4 Qxg4 c6. Gain de matériel sur la ligne : +3.",
+    "ar": "Bxg4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxg4 Bxg4 Qxg4 c6."
+   }
+  },
+  {
+   "id": "pz076",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r4rk1/3Rqpb1/2p1n1p1/p3p3/P3PP1p/2N1B2P/1PB1b1P1/R1Q3K1 b - - 0 23",
+   "turn": "b",
+   "solution": [
+    "Qxd7"
+   ],
+   "line": [
+    "Qxd7",
+    "Nxe2",
+    "exf4",
+    "Nxf4",
+    "Rab8",
+    "Rb1",
+    "Nd4",
+    "Kh1",
+    "Rfe8",
+    "Nd3",
+    "Rbd8"
+   ],
+   "pieceFrom": "e7",
+   "piece": "q",
+   "gain": 2,
+   "eval": 471,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxd7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxd7 Nxe2 exf4 Nxf4. Gain de matériel sur la ligne : +2.",
+    "ar": "Qxd7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxd7 Nxe2 exf4 Nxf4."
+   }
+  },
+  {
+   "id": "pz077",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "bq2kb1r/3p2pp/pp2p1p1/1Np1P3/2P2B2/6P1/PP5P/R2QK3 b k - 1 18",
+   "turn": "b",
+   "solution": [
+    "axb5"
+   ],
+   "line": [
+    "axb5",
+    "Qe2",
+    "Be7",
+    "Rd1",
+    "bxc4",
+    "h4",
+    "Rf8",
+    "b3",
+    "c3",
+    "Bg5",
+    "Rf5"
+   ],
+   "pieceFrom": "a6",
+   "piece": "p",
+   "gain": 4,
+   "eval": 655,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "axb5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : axb5 Qe2 Be7 Rd1. Gain de matériel sur la ligne : +4.",
+    "ar": "axb5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: axb5 Qe2 Be7 Rd1."
+   }
+  },
+  {
+   "id": "pz078",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r3kb1r/1ppR1p1p/p3p3/2P1q3/6p1/4B3/PP2Q1PP/2K2B1R b kq - 0 16",
+   "turn": "b",
+   "solution": [
+    "Kxd7"
+   ],
+   "line": [
+    "Kxd7",
+    "Qd2+",
+    "Qd5",
+    "Qc3",
+    "Qe4",
+    "Bc4",
+    "Rg8",
+    "Rf1",
+    "Ke8",
+    "Rf4",
+    "Qc6",
+    "Qf6",
+    "Qd7",
+    "c6",
+    "bxc6",
+    "a4"
+   ],
+   "pieceFrom": "e8",
+   "piece": "k",
+   "gain": 6,
+   "eval": 344,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec le roi.",
+    "ar": "النقلة تُلعب بقطعة: الملك."
+   },
+   "why": {
+    "fr": "Kxd7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Kxd7 Qd2+ Qd5 Qc3. Gain de matériel sur la ligne : +6.",
+    "ar": "Kxd7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Kxd7 Qd2+ Qd5 Qc3."
+   }
+  },
+  {
+   "id": "pz079",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rn1qkb1r/p2p1ppp/bp2Pn2/8/2p1P3/2PB4/PP2NPPP/RNBQK2R b KQkq - 0 7",
+   "turn": "b",
+   "solution": [
+    "cxd3"
+   ],
+   "line": [
+    "cxd3",
+    "exf7+",
+    "Kxf7",
+    "Ng3",
+    "Nc6",
+    "O-O",
+    "Kg8",
+    "f4",
+    "h5",
+    "e5",
+    "Bc5+",
+    "Kh1",
+    "Ng4",
+    "Ne4",
+    "Rh6",
+    "h3",
+    "Qh4"
+   ],
+   "pieceFrom": "c4",
+   "piece": "p",
+   "gain": 3,
+   "eval": 423,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "cxd3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : cxd3 exf7+ Kxf7 Ng3. Gain de matériel sur la ligne : +3.",
+    "ar": "cxd3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: cxd3 exf7+ Kxf7 Ng3."
+   }
+  },
+  {
+   "id": "pz080",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2qk1r1/1p3p1p/2n1p2p/1QbpP3/7P/2P2N2/PP3PP1/RN3K1R w q - 1 13",
+   "turn": "w",
+   "solution": [
+    "Qxc5"
+   ],
+   "line": [
+    "Qxc5",
+    "d4",
+    "cxd4",
+    "Ra5",
+    "Qc3",
+    "Nxd4",
+    "Qxd4",
+    "Rd5",
+    "Qa4+",
+    "b5",
+    "Qe4",
+    "Rd1+",
+    "Ne1",
+    "Kf8",
+    "Nc3",
+    "Rxa1",
+    "Rh3",
+    "f5",
+    "Qb4+",
+    "Kf7",
+    "Qxb5"
+   ],
+   "pieceFrom": "b5",
+   "piece": "q",
+   "gain": 2,
+   "eval": 564,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxc5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxc5 d4 cxd4 Ra5. Gain de matériel sur la ligne : +2.",
+    "ar": "Qxc5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxc5 d4 cxd4 Ra5."
+   }
+  },
+  {
+   "id": "pz081",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2rr2k1/pb3ppB/1p1pp2p/2b5/2PN1Pnq/PP2P3/1B2Q1PP/3R1RK1 b - - 2 23",
+   "turn": "b",
+   "solution": [
+    "Kxh7"
+   ],
+   "line": [
+    "Kxh7",
+    "h3",
+    "Nf6",
+    "Nf3",
+    "Bxf3",
+    "Qxf3",
+    "d5",
+    "Kh2",
+    "Kg8",
+    "cxd5",
+    "Nxd5",
+    "Bxg7",
+    "Kxg7",
+    "Rxd5",
+    "exd5",
+    "g3",
+    "Qf6"
+   ],
+   "pieceFrom": "g8",
+   "piece": "k",
+   "gain": 7,
+   "eval": 496,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec le roi.",
+    "ar": "النقلة تُلعب بقطعة: الملك."
+   },
+   "why": {
+    "fr": "Kxh7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Kxh7 h3 Nf6 Nf3. Gain de matériel sur la ligne : +7.",
+    "ar": "Kxh7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Kxh7 h3 Nf6 Nf3."
+   }
+  },
+  {
+   "id": "pz082",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2kr1b1r/1p5p/p7/2pqB1p1/1P2n3/2N2N2/P1P3PP/R3R1K1 w - - 0 20",
+   "turn": "w",
+   "solution": [
+    "Nxd5"
+   ],
+   "line": [
+    "Nxd5",
+    "Rxd5",
+    "Bxh8",
+    "g4",
+    "Ne5",
+    "Nd2",
+    "Rad1",
+    "c4",
+    "Kh1",
+    "Bxb4"
+   ],
+   "pieceFrom": "c3",
+   "piece": "n",
+   "gain": 10,
+   "eval": 646,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxd5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxd5 Rxd5 Bxh8 g4. Gain de matériel sur la ligne : +10.",
+    "ar": "Nxd5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxd5 Rxd5 Bxh8 g4."
+   }
+  },
+  {
+   "id": "pz083",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2kr1b1r/ppp2pp1/2n1p1q1/1P1p4/3P2b1/P1B1PN1p/2P1BPPP/R2QK2R w KQ - 0 14",
+   "turn": "w",
+   "solution": [
+    "bxc6"
+   ],
+   "line": [
+    "bxc6",
+    "hxg2",
+    "Rg1",
+    "Bxf3",
+    "cxb7+",
+    "Kb8",
+    "Bxf3",
+    "Rxh2",
+    "Qd3",
+    "Qg5",
+    "Rb1",
+    "Bd6",
+    "Ke2",
+    "f5",
+    "Rbd1"
+   ],
+   "pieceFrom": "b5",
+   "piece": "p",
+   "gain": 2,
+   "eval": 387,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "bxc6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : bxc6 hxg2 Rg1 Bxf3. Gain de matériel sur la ligne : +2.",
+    "ar": "bxc6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: bxc6 hxg2 Rg1 Bxf3."
+   }
+  },
+  {
+   "id": "pz084",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rn1q1rk1/1p2ppbp/2p3p1/p2p1b2/2PP2P1/1Pn2N1P/P3PPB1/RNBQ1RK1 b - - 2 11",
+   "turn": "b",
+   "solution": [
+    "Nxd1"
+   ],
+   "line": [
+    "Nxd1",
+    "gxf5",
+    "Nxf2",
+    "Rxf2",
+    "dxc4",
+    "fxg6",
+    "fxg6",
+    "Nc3",
+    "Bxd4",
+    "Nxd4",
+    "Qxd4",
+    "e3",
+    "Qxc3",
+    "Rxf8+",
+    "Kxf8"
+   ],
+   "pieceFrom": "c3",
+   "piece": "n",
+   "gain": 9,
+   "eval": 687,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxd1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxd1 gxf5 Nxf2 Rxf2. Gain de matériel sur la ligne : +9.",
+    "ar": "Nxd1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxd1 gxf5 Nxf2 Rxf2."
+   }
+  },
+  {
+   "id": "pz085",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r2qkb1r/pppb1ppp/2B2n2/4p3/3pP3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 1 7",
+   "turn": "w",
+   "solution": [
+    "Bxd7+"
+   ],
+   "line": [
+    "Bxd7+",
+    "Nxd7",
+    "Ne2",
+    "d3",
+    "cxd3",
+    "Nc5",
+    "O-O",
+    "Nxd3",
+    "Nc3",
+    "Bc5",
+    "Qe2",
+    "O-O",
+    "Ne1",
+    "Nf4",
+    "Qg4"
+   ],
+   "pieceFrom": "c6",
+   "piece": "b",
+   "gain": 0,
+   "eval": 594,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd7+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd7+ Nxd7 Ne2 d3. Gain de matériel sur la ligne : +0.",
+    "ar": "Bxd7+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd7+ Nxd7 Ne2 d3."
+   }
+  },
+  {
+   "id": "pz086",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "2r2rk1/1bqp1N2/ppn1pbpp/2p5/N1P5/1P2P2P/P2PBPP1/1Q1RK2R w K - 0 16",
+   "turn": "w",
+   "solution": [
+    "Qxg6+"
+   ],
+   "line": [
+    "Qxg6+",
+    "Bg7",
+    "Nxh6+",
+    "Kh8",
+    "Bd3",
+    "Rf5",
+    "Bxf5",
+    "exf5",
+    "Nxf5",
+    "d6",
+    "Nxb6",
+    "Rf8",
+    "Nd5",
+    "Qd7",
+    "Qxg7+",
+    "Qxg7",
+    "Nxg7",
+    "Ne5",
+    "O-O",
+    "Nf3+",
+    "gxf3"
+   ],
+   "pieceFrom": "b1",
+   "piece": "q",
+   "gain": 12,
+   "eval": 823,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxg6+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxg6+ Bg7 Nxh6+ Kh8. Gain de matériel sur la ligne : +12.",
+    "ar": "Qxg6+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxg6+ Bg7 Nxh6+ Kh8."
+   }
+  },
+  {
+   "id": "pz087",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "Rnb1kbnr/3p1ppp/3qp3/1p2P3/3p4/3B4/1PP2PPP/2BQK1NR w Kk - 0 11",
+   "turn": "w",
+   "solution": [
+    "exd6"
+   ],
+   "line": [
+    "exd6",
+    "Bxd6",
+    "Bxb5",
+    "Bb7",
+    "Qxd4",
+    "Bd5",
+    "Ra4",
+    "Nc6",
+    "Bxc6",
+    "dxc6",
+    "Ra8+",
+    "Kd7",
+    "Qa7+",
+    "Bc7"
+   ],
+   "pieceFrom": "e5",
+   "piece": "p",
+   "gain": 10,
+   "eval": 908,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exd6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exd6 Bxd6 Bxb5 Bb7. Gain de matériel sur la ligne : +10.",
+    "ar": "exd6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exd6 Bxd6 Bxb5 Bb7."
+   }
+  },
+  {
+   "id": "pz088",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "3r1rk1/2q2pp1/4p2p/2B5/Pp2NP2/2nn4/1PPN2PP/R3QRK1 w - - 0 22",
+   "turn": "w",
+   "solution": [
+    "cxd3"
+   ],
+   "line": [
+    "cxd3",
+    "f5",
+    "bxc3",
+    "bxc3",
+    "d4",
+    "fxe4",
+    "Nxe4",
+    "Rf5",
+    "Qxc3",
+    "Rb8",
+    "a5",
+    "Qc6",
+    "Ng3",
+    "Rf7",
+    "Rfc1",
+    "Ra8",
+    "Qd2"
+   ],
+   "pieceFrom": "c2",
+   "piece": "p",
+   "gain": 4,
+   "eval": 821,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "cxd3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : cxd3 f5 bxc3 bxc3. Gain de matériel sur la ligne : +4.",
+    "ar": "cxd3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: cxd3 f5 bxc3 bxc3."
+   }
+  },
+  {
+   "id": "pz089",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1br2k1/1pq1bppp/2n1p3/pBP5/P3p3/BPP1PN2/4QPPP/R3K2R b KQ - 1 13",
+   "turn": "b",
+   "solution": [
+    "exf3"
+   ],
+   "line": [
+    "exf3",
+    "Qxf3",
+    "Ne5",
+    "Qg3",
+    "Bd7",
+    "O-O",
+    "f6",
+    "f4",
+    "Nf7",
+    "b4",
+    "f5",
+    "Bc4"
+   ],
+   "pieceFrom": "e4",
+   "piece": "p",
+   "gain": 2,
+   "eval": 512,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exf3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exf3 Qxf3 Ne5 Qg3. Gain de matériel sur la ligne : +2.",
+    "ar": "exf3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exf3 Qxf3 Ne5 Qg3."
+   }
+  },
+  {
+   "id": "pz090",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r5k1/pppb1p2/4p1p1/4PnQr/2PP2p1/P2B4/1P6/2KR3R b - - 0 22",
+   "turn": "b",
+   "solution": [
+    "Rxg5"
+   ],
+   "line": [
+    "Rxg5",
+    "Kd2",
+    "Kg7",
+    "b4",
+    "Rh5",
+    "Bxf5",
+    "exf5",
+    "Ke3",
+    "Rh3+",
+    "Rxh3",
+    "f4+",
+    "Kxf4"
+   ],
+   "pieceFrom": "h5",
+   "piece": "r",
+   "gain": 3,
+   "eval": 605,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxg5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxg5 Kd2 Kg7 b4. Gain de matériel sur la ligne : +3.",
+    "ar": "Rxg5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxg5 Kd2 Kg7 b4."
+   }
+  },
+  {
+   "id": "pz091",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1bqk2r/1pp1bppp/1n2pn2/2Pp4/p2P4/2N1PN2/PP3PPP/R1BQKB1R w KQkq - 2 9",
+   "turn": "w",
+   "solution": [
+    "cxb6"
+   ],
+   "line": [
+    "cxb6",
+    "a3",
+    "bxa3",
+    "O-O",
+    "Bd3",
+    "c5",
+    "Rb1",
+    "c4",
+    "Bc2",
+    "Bxa3",
+    "Bxa3",
+    "Rxa3",
+    "Qd2",
+    "Ne4",
+    "Nxe4",
+    "dxe4"
+   ],
+   "pieceFrom": "c5",
+   "piece": "p",
+   "gain": 3,
+   "eval": 588,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "cxb6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : cxb6 a3 bxa3 O-O. Gain de matériel sur la ligne : +3.",
+    "ar": "cxb6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: cxb6 a3 bxa3 O-O."
+   }
+  },
+  {
+   "id": "pz092",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rnbqkb1r/pp1n1ppB/4p3/3pP3/2p5/2P2N2/PP1PQPPP/RNB1K2R b KQkq - 0 7",
+   "turn": "b",
+   "solution": [
+    "Rxh7"
+   ],
+   "line": [
+    "Rxh7",
+    "b3",
+    "b5",
+    "d4",
+    "cxd3",
+    "Qxd3",
+    "Rh8",
+    "O-O",
+    "b4",
+    "cxb4",
+    "Nc6",
+    "Bg5",
+    "Nxb4",
+    "Qe2"
+   ],
+   "pieceFrom": "h8",
+   "piece": "r",
+   "gain": 3,
+   "eval": 547,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxh7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxh7 b3 b5 d4. Gain de matériel sur la ligne : +3.",
+    "ar": "Rxh7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxh7 b3 b5 d4."
+   }
+  },
+  {
+   "id": "pz093",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "rn1q1rk1/p2bb1pp/1pp1pn2/3pPp2/3P3P/1NP5/PP2BPP1/R1BQK1NR w KQ - 2 13",
+   "turn": "w",
+   "solution": [
+    "exf6"
+   ],
+   "line": [
+    "exf6",
+    "Bxf6",
+    "Nf3",
+    "c5",
+    "Bf4",
+    "c4",
+    "Nbd2",
+    "b5",
+    "O-O",
+    "b4",
+    "Re1",
+    "Bxh4",
+    "Nxh4"
+   ],
+   "pieceFrom": "e5",
+   "piece": "p",
+   "gain": 4,
+   "eval": 574,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "exf6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : exf6 Bxf6 Nf3 c5. Gain de matériel sur la ligne : +4.",
+    "ar": "exf6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: exf6 Bxf6 Nf3 c5."
+   }
+  },
+  {
+   "id": "pz094",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1qb1rk1/1p5p/4B1pn/3p4/2pB4/PpP5/3R2PP/1N1Q1RK1 b - - 0 24",
+   "turn": "b",
+   "solution": [
+    "Qxe6"
+   ],
+   "line": [
+    "Qxe6",
+    "Rxf8+",
+    "Kxf8",
+    "Re2",
+    "Qc6",
+    "Qf1+",
+    "Kg8",
+    "Qe1",
+    "Bf6",
+    "Re6",
+    "Bxd4+",
+    "Kh1",
+    "Qb5",
+    "Re7",
+    "Rf8",
+    "Qe6+",
+    "Nf7",
+    "Rxf7",
+    "Rxf7"
+   ],
+   "pieceFrom": "c8",
+   "piece": "q",
+   "gain": 8,
+   "eval": 388,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxe6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxe6 Rxf8+ Kxf8 Re2. Gain de matériel sur la ligne : +8.",
+    "ar": "Qxe6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxe6 Rxf8+ Kxf8 Re2."
+   }
+  },
+  {
+   "id": "pz095",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b3k1/ppppqppp/8/4r3/1b1Pn3/4N1P1/PP2BP1P/R1BQ1K1R w - - 3 16",
+   "turn": "w",
+   "solution": [
+    "dxe5"
+   ],
+   "line": [
+    "dxe5",
+    "d5",
+    "h4",
+    "c6",
+    "Bf3",
+    "Qxe5",
+    "Qc2",
+    "Bd7",
+    "Bxe4",
+    "dxe4",
+    "Kg2",
+    "Bc5",
+    "Rd1",
+    "Qh5",
+    "Rxd7"
+   ],
+   "pieceFrom": "d4",
+   "piece": "p",
+   "gain": 7,
+   "eval": 506,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "dxe5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : dxe5 d5 h4 c6. Gain de matériel sur la ligne : +7.",
+    "ar": "dxe5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: dxe5 d5 h4 c6."
+   }
+  },
+  {
+   "id": "pz096",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r1b1k2r/ppppqppp/2n5/8/NB1pn3/3B1N2/PPP2PPP/R2QK2R b KQkq - 0 8",
+   "turn": "b",
+   "solution": [
+    "Qxb4+"
+   ],
+   "line": [
+    "Qxb4+",
+    "c3",
+    "dxc3",
+    "O-O",
+    "cxb2",
+    "Rb1",
+    "d5",
+    "Rxb2",
+    "Qa3",
+    "Rb5",
+    "Qd6",
+    "Nd2",
+    "Nxd2",
+    "Re1+",
+    "Be6",
+    "Nc5",
+    "Nc4",
+    "Bxc4",
+    "dxc4"
+   ],
+   "pieceFrom": "e7",
+   "piece": "q",
+   "gain": 7,
+   "eval": 335,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxb4+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxb4+ c3 dxc3 O-O. Gain de matériel sur la ligne : +7.",
+    "ar": "Qxb4+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxb4+ c3 dxc3 O-O."
+   }
+  },
+  {
+   "id": "pz097",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r3kbnr/pp1qpppp/2B5/2Pp4/8/4Pb2/PPP2PPP/RNBQK2R w KQkq - 1 7",
+   "turn": "w",
+   "solution": [
+    "Bxd7+"
+   ],
+   "line": [
+    "Bxd7+",
+    "Kxd7",
+    "gxf3",
+    "e6",
+    "c4",
+    "Nf6",
+    "Qa4+",
+    "Kc7",
+    "cxd5",
+    "Nxd5",
+    "Qa5+",
+    "b6"
+   ],
+   "pieceFrom": "c6",
+   "piece": "b",
+   "gain": 9,
+   "eval": 902,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd7+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd7+ Kxd7 gxf3 e6. Gain de matériel sur la ligne : +9.",
+    "ar": "Bxd7+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd7+ Kxd7 gxf3 e6."
+   }
+  },
+  {
+   "id": "pz098",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "1rr3k1/3n1p1p/2bq1npb/p3p3/1RP1P3/3P4/2NBB1PP/1N1Q1R1K b - - 1 27",
+   "turn": "b",
+   "solution": [
+    "axb4"
+   ],
+   "line": [
+    "axb4",
+    "Bxh6",
+    "Ba4",
+    "h3",
+    "Nc5",
+    "Be3",
+    "Nfd7",
+    "Bg4",
+    "f6",
+    "Qe2",
+    "Bxc2",
+    "Qxc2",
+    "Rc7",
+    "Qa2",
+    "Kg7"
+   ],
+   "pieceFrom": "a5",
+   "piece": "p",
+   "gain": 2,
+   "eval": 443,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "axb4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : axb4 Bxh6 Ba4 h3. Gain de matériel sur la ligne : +2.",
+    "ar": "axb4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: axb4 Bxh6 Ba4 h3."
+   }
+  },
+  {
+   "id": "pz099",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "r3k2r/pp3pbp/4p1p1/2np3P/3P4/6P1/PP1N1PB1/R3K2R w KQkq - 0 16",
+   "turn": "w",
+   "solution": [
+    "dxc5"
+   ],
+   "line": [
+    "dxc5",
+    "b6",
+    "c6",
+    "Ke7",
+    "Bf1",
+    "a6",
+    "hxg6",
+    "hxg6",
+    "Rxh8",
+    "Rxh8",
+    "Rb1",
+    "Kd6",
+    "Bxa6",
+    "Kxc6"
+   ],
+   "pieceFrom": "d4",
+   "piece": "p",
+   "gain": 3,
+   "eval": 317,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "dxc5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : dxc5 b6 c6 Ke7. Gain de matériel sur la ligne : +3.",
+    "ar": "dxc5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: dxc5 b6 c6 Ke7."
+   }
+  },
+  {
+   "id": "pz100",
+   "level": 1,
+   "theme": [
+    "win-material"
+   ],
+   "fen": "Q4rk1/p3npp1/1p2b2p/1N2p3/8/1P2P2P/1Pq2PP1/3RKB1R w K - 1 19",
+   "turn": "w",
+   "solution": [
+    "Qxf8+"
+   ],
+   "line": [
+    "Qxf8+",
+    "Kh7",
+    "Bd3+",
+    "Qxd3",
+    "Rxd3",
+    "Bf5",
+    "Qxe7",
+    "Bxd3",
+    "Qxe5",
+    "Bxb5",
+    "Qxb5",
+    "f5",
+    "Qxf5+",
+    "g6"
+   ],
+   "pieceFrom": "a8",
+   "piece": "q",
+   "gain": 11,
+   "eval": 1474,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qxf8+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qxf8+ Kh7 Bd3+ Qxd3. Gain de matériel sur la ligne : +11.",
+    "ar": "Qxf8+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qxf8+ Kh7 Bd3+ Qxd3."
+   }
+  },
+  {
+   "id": "pz101",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "r2r2k1/1p1bBppp/4p3/2n1P3/8/2N2N1P/P3B1P1/2n2RK1 b - - 0 21",
+   "turn": "b",
+   "solution": [
+    "Nxe2+"
+   ],
+   "line": [
+    "Nxe2+",
+    "Nxe2",
+    "Rdc8",
+    "Ng3",
+    "Bb5",
+    "Rd1",
+    "Nd7",
+    "Nh5",
+    "Bc6",
+    "Rd3",
+    "Rxa2",
+    "Nd2",
+    "Rxd2",
+    "Rxd2",
+    "Nxe5",
+    "Bg5",
+    "Ng6",
+    "Rf2",
+    "f5",
+    "Bh6",
+    "gxh6"
+   ],
+   "pieceFrom": "c1",
+   "piece": "n",
+   "gain": 3,
+   "eval": 533,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxe2+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxe2+ Nxe2 Rdc8 Ng3. Gain de matériel sur la ligne : +3.",
+    "ar": "Nxe2+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxe2+ Nxe2 Rdc8 Ng3."
+   }
+  },
+  {
+   "id": "pz102",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "r1br2k1/pp3ppp/4pn2/3n4/3N4/1PN5/P1P1BPPP/3R1RK1 b - - 0 14",
+   "turn": "b",
+   "solution": [
+    "Nxc3"
+   ],
+   "line": [
+    "Nxc3",
+    "Rd3",
+    "Nxe2+",
+    "Nxe2",
+    "Rxd3",
+    "cxd3",
+    "Kf8",
+    "f4",
+    "b6",
+    "Rc1",
+    "Ba6",
+    "Nd4",
+    "Rd8",
+    "Nf3",
+    "Bb5",
+    "Kf2",
+    "Nd5",
+    "a3"
+   ],
+   "pieceFrom": "d5",
+   "piece": "n",
+   "gain": 3,
+   "eval": 584,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxc3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxc3 Rd3 Nxe2+ Nxe2. Gain de matériel sur la ligne : +3.",
+    "ar": "Nxc3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxc3 Rd3 Nxe2+ Nxe2."
+   }
+  },
+  {
+   "id": "pz103",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "rnbqk2r/1p1pppbp/2p3p1/p7/2P5/1Pn2NP1/P1QPPPBP/R1B2RK1 b kq - 1 8",
+   "turn": "b",
+   "solution": [
+    "Nxe2+"
+   ],
+   "line": [
+    "Nxe2+",
+    "Kh1",
+    "Nxc1",
+    "Raxc1",
+    "d6",
+    "d4",
+    "Bf6",
+    "d5",
+    "O-O",
+    "h4",
+    "Kg7",
+    "Ng5",
+    "h6",
+    "f4",
+    "Bf5"
+   ],
+   "pieceFrom": "c3",
+   "piece": "n",
+   "gain": 1,
+   "eval": 808,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxe2+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxe2+ Kh1 Nxc1 Raxc1. Gain de matériel sur la ligne : +1.",
+    "ar": "Nxe2+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxe2+ Kh1 Nxc1 Raxc1."
+   }
+  },
+  {
+   "id": "pz104",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "r3k2r/pp1n1ppp/1q2pb2/3n4/Q3N3/6PP/PP3PB1/R1B2RK1 w kq - 0 18",
+   "turn": "w",
+   "solution": [
+    "Nxf6+"
+   ],
+   "line": [
+    "Nxf6+",
+    "gxf6",
+    "Bxd5",
+    "exd5",
+    "Re1+",
+    "Kd8",
+    "Bd2",
+    "a5",
+    "Bc3",
+    "Ra6",
+    "Rad1",
+    "Re8",
+    "Rxe8+",
+    "Kxe8",
+    "Rxd5",
+    "Qc6",
+    "Qxc6",
+    "Rxc6"
+   ],
+   "pieceFrom": "e4",
+   "piece": "n",
+   "gain": 1,
+   "eval": 415,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxf6+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxf6+ gxf6 Bxd5 exd5. Gain de matériel sur la ligne : +1.",
+    "ar": "Nxf6+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxf6+ gxf6 Bxd5 exd5."
+   }
+  },
+  {
+   "id": "pz105",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "r2q1r1k/3n1pp1/1pb4p/pBp5/3P4/P4N2/1PQ2PPP/R1B1K2R w KQ - 0 16",
+   "turn": "w",
+   "solution": [
+    "Bxc6"
+   ],
+   "line": [
+    "Bxc6",
+    "Rc8",
+    "Bxd7",
+    "Qxd7",
+    "O-O",
+    "Kg8",
+    "d5",
+    "Rfd8",
+    "Bf4"
+   ],
+   "pieceFrom": "b5",
+   "piece": "b",
+   "gain": 3,
+   "eval": 715,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxc6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxc6 Rc8 Bxd7 Qxd7. Gain de matériel sur la ligne : +3.",
+    "ar": "Bxc6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxc6 Rc8 Bxd7 Qxd7."
+   }
+  },
+  {
+   "id": "pz106",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "rn1qk2r/ppp1nppp/4p3/3p1bB1/2PP3N/2b5/PP1QPPPP/R3KB1R b KQkq - 1 7",
+   "turn": "b",
+   "solution": [
+    "Bxd2+"
+   ],
+   "line": [
+    "Bxd2+",
+    "Bxd2",
+    "Be4",
+    "f3",
+    "Bc2",
+    "cxd5",
+    "Nxd5",
+    "g3",
+    "Ba4",
+    "Bg2",
+    "Nb6",
+    "b3"
+   ],
+   "pieceFrom": "c3",
+   "piece": "b",
+   "gain": 6,
+   "eval": 828,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd2+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd2+ Bxd2 Be4 f3. Gain de matériel sur la ligne : +6.",
+    "ar": "Bxd2+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd2+ Bxd2 Be4 f3."
+   }
+  },
+  {
+   "id": "pz107",
+   "level": 2,
+   "theme": [
+    "check",
+    "fork"
+   ],
+   "fen": "r1q1k2r/1p3ppp/2b1pb2/pN6/1PB2P2/P3P1P1/4Q2P/2R2RK1 w kq - 0 20",
+   "turn": "w",
+   "solution": [
+    "Nd6+"
+   ],
+   "line": [
+    "Nd6+",
+    "Ke7",
+    "Nxc8+",
+    "Rhxc8",
+    "b5",
+    "Be4",
+    "Bd3",
+    "Bxd3",
+    "Qxd3",
+    "Rxc1",
+    "Rxc1",
+    "Rd8",
+    "Qxh7",
+    "Bb2",
+    "Rf1",
+    "Bxa3",
+    "Qc2",
+    "b6",
+    "Qc7+",
+    "Ke8",
+    "Qxb6",
+    "Bc5",
+    "Qxc5"
+   ],
+   "pieceFrom": "b5",
+   "piece": "n",
+   "gain": 10,
+   "eval": 646,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nd6+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nd6+ Ke7 Nxc8+ Rhxc8. Gain de matériel sur la ligne : +10.",
+    "ar": "Nd6+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nd6+ Ke7 Nxc8+ Rhxc8."
+   }
+  },
+  {
+   "id": "pz108",
+   "level": 2,
+   "theme": [
+    "check"
+   ],
+   "fen": "r4rk1/pb6/3pp2p/n1p5/2P2p2/Pq3PB1/2Q3PP/2R1KB1R w K - 0 23",
+   "turn": "w",
+   "solution": [
+    "Qg6+"
+   ],
+   "line": [
+    "Qg6+",
+    "Kh8",
+    "Qxh6+",
+    "Kg8",
+    "Qg6+",
+    "Kh8",
+    "Bd3",
+    "Rf5",
+    "Qh6+",
+    "Kg8",
+    "Qxe6+",
+    "Rf7",
+    "Bg6",
+    "Qe3+",
+    "Qxe3",
+    "fxe3",
+    "Bxf7+",
+    "Kxf7",
+    "Bxd6"
+   ],
+   "pieceFrom": "c2",
+   "piece": "q",
+   "gain": 5,
+   "eval": 464,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qg6+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qg6+ Kh8 Qxh6+ Kg8. Gain de matériel sur la ligne : +5.",
+    "ar": "Qg6+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qg6+ Kh8 Qxh6+ Kg8."
+   }
+  },
+  {
+   "id": "pz109",
+   "level": 2,
+   "theme": [
+    "mate-in-2"
+   ],
+   "fen": "r2q1b1r/ppp1kppp/4b3/1B1P4/1n1P4/8/PPP1QPPP/RNB1K2R w KQ - 5 9",
+   "turn": "w",
+   "solution": [
+    "Bg5+",
+    "Kd6",
+    "Qe5#"
+   ],
+   "line": [
+    "Bg5+",
+    "Kd6",
+    "Qe5#"
+   ],
+   "pieceFrom": "c1",
+   "piece": "b",
+   "gain": 0,
+   "eval": null,
+   "hint1": {
+    "fr": "Cherche d’abord les échecs : combien de cases de fuite reste-t-il au roi ?",
+    "ar": "ابحث أولًا عن الكشات: كم مربعًا بقي للملك؟"
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Mat en 2 coups : Bg5+ Kd6 Qe5#. Vérifié exhaustivement par le moteur de règles et par Stockfish.",
+    "ar": "كش مات في 2 نقلات: Bg5+ Kd6 Qe5#. تم التحقق بالبحث الكامل وبمحرك ستوكفيش."
+   }
+  },
+  {
+   "id": "pz110",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "4rrk1/1Pp3pp/2Q5/p2pp3/P2Pq3/5R2/1P3PpP/R1B3K1 w - - 2 21",
+   "turn": "w",
+   "solution": [
+    "Rxf8+"
+   ],
+   "line": [
+    "Rxf8+",
+    "Rxf8",
+    "Qe6+",
+    "Kh8",
+    "Qxe5",
+    "h5",
+    "Qxe4",
+    "dxe4",
+    "b4",
+    "h4",
+    "h3",
+    "Rb8",
+    "bxa5",
+    "Rxb7",
+    "Bf4"
+   ],
+   "pieceFrom": "f3",
+   "piece": "r",
+   "gain": 1,
+   "eval": 628,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rxf8+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rxf8+ Rxf8 Qe6+ Kh8. Gain de matériel sur la ligne : +1.",
+    "ar": "Rxf8+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rxf8+ Rxf8 Qe6+ Kh8."
+   }
+  },
+  {
+   "id": "pz111",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "rn3rk1/1pp2pp1/p3b2p/3np3/PqB1P3/1PP2N2/4QPPP/R2R2K1 b - - 0 18",
+   "turn": "b",
+   "solution": [
+    "Nxc3"
+   ],
+   "line": [
+    "Nxc3",
+    "Qe1",
+    "Bxc4",
+    "bxc4",
+    "Nc6",
+    "Rd3",
+    "Nxa4",
+    "Qxb4",
+    "Nxb4",
+    "Rb3",
+    "Nc5",
+    "Rxb4",
+    "Rfe8",
+    "Nd2",
+    "b6",
+    "f3",
+    "Red8",
+    "Nf1",
+    "h5",
+    "Ne3"
+   ],
+   "pieceFrom": "d5",
+   "piece": "n",
+   "gain": -1,
+   "eval": 552,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxc3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxc3 Qe1 Bxc4 bxc4. Gain de matériel sur la ligne : -1.",
+    "ar": "Nxc3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxc3 Qe1 Bxc4 bxc4."
+   }
+  },
+  {
+   "id": "pz112",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "2kr2nr/ppp2pp1/3bb3/5qNp/3n4/5N2/PPP1BPPP/R1BQR1K1 w - - 0 12",
+   "turn": "w",
+   "solution": [
+    "Nxd4"
+   ],
+   "line": [
+    "Nxd4",
+    "Bxh2+",
+    "Kf1",
+    "Qf6",
+    "Ngf3",
+    "Be5",
+    "Bg5",
+    "Bxd4",
+    "Bxf6",
+    "Bxf6",
+    "Bd3",
+    "Bg4",
+    "Qc1",
+    "Ne7",
+    "Be4",
+    "h4",
+    "Qe3",
+    "h3",
+    "Bxb7+"
+   ],
+   "pieceFrom": "f3",
+   "piece": "n",
+   "gain": 6,
+   "eval": 536,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nxd4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nxd4 Bxh2+ Kf1 Qf6. Gain de matériel sur la ligne : +6.",
+    "ar": "Nxd4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nxd4 Bxh2+ Kf1 Qf6."
+   }
+  },
+  {
+   "id": "pz113",
+   "level": 2,
+   "theme": [
+    "win-material",
+    "fork"
+   ],
+   "fen": "2r2rk1/1p2qpp1/p1np1n1p/4P3/1P2P3/P1PQB3/2b1B1PP/1R3RK1 b - - 0 18",
+   "turn": "b",
+   "solution": [
+    "Bxd3"
+   ],
+   "line": [
+    "Bxd3",
+    "Bxd3",
+    "Nxe5",
+    "Rxf6",
+    "Rxc3",
+    "Be2",
+    "Rxe3",
+    "Rf2",
+    "Rxe4"
+   ],
+   "pieceFrom": "c2",
+   "piece": "b",
+   "gain": 9,
+   "eval": 982,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bxd3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bxd3 Bxd3 Nxe5 Rxf6. Gain de matériel sur la ligne : +9.",
+    "ar": "Bxd3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bxd3 Bxd3 Nxe5 Rxf6."
+   }
+  },
+  {
+   "id": "pz114",
+   "level": 2,
+   "theme": [
+    "mate-in-2"
+   ],
+   "fen": "r2k1b1r/ppp2pp1/n2p3p/PQ2P3/4Pnq1/B4NP1/2P2P1P/R3RK2 b - - 4 20",
+   "turn": "b",
+   "solution": [
+    "Qh3+",
+    "Kg1",
+    "Qg2#"
+   ],
+   "line": [
+    "Qh3+",
+    "Kg1",
+    "Qg2#"
+   ],
+   "pieceFrom": "g4",
+   "piece": "q",
+   "gain": 0,
+   "eval": null,
+   "hint1": {
+    "fr": "Cherche d’abord les échecs : combien de cases de fuite reste-t-il au roi ?",
+    "ar": "ابحث أولًا عن الكشات: كم مربعًا بقي للملك؟"
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Mat en 2 coups : Qh3+ Kg1 Qg2#. Vérifié exhaustivement par le moteur de règles et par Stockfish.",
+    "ar": "كش مات في 2 نقلات: Qh3+ Kg1 Qg2#. تم التحقق بالبحث الكامل وبمحرك ستوكفيش."
+   }
+  },
+  {
+   "id": "pz115",
+   "level": 2,
+   "theme": [
+    "check"
+   ],
+   "fen": "r4kn1/pp1n1p2/3q2pr/2pb3p/2P4P/2Q2N2/PP2BPP1/2KR3R b - - 1 17",
+   "turn": "b",
+   "solution": [
+    "Qf4+"
+   ],
+   "line": [
+    "Qf4+",
+    "Rd2",
+    "Bxf3",
+    "Bxf3",
+    "Nb6",
+    "Re1",
+    "Qxh4",
+    "b4",
+    "Na4",
+    "Qb3",
+    "Qf6",
+    "Qxa4",
+    "Qa1+",
+    "Kc2",
+    "Qxe1"
+   ],
+   "pieceFrom": "d6",
+   "piece": "q",
+   "gain": 3,
+   "eval": 397,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qf4+ est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qf4+ Rd2 Bxf3 Bxf3. Gain de matériel sur la ligne : +3.",
+    "ar": "Qf4+ هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qf4+ Rd2 Bxf3 Bxf3."
+   }
+  },
+  {
+   "id": "pz116",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "rn3rk1/1b2bppp/pp1qpn2/2p5/4P3/2N2N2/PPQ1BPPP/R1B2RK1 w - - 0 13",
+   "turn": "w",
+   "solution": [
+    "e5"
+   ],
+   "line": [
+    "e5",
+    "Qc7",
+    "exf6",
+    "Bxf6",
+    "Bg5",
+    "Nd7",
+    "Bxf6",
+    "Nxf6",
+    "a4",
+    "Bc6",
+    "Rfe1",
+    "Rfb8",
+    "Bf1",
+    "Bxf3",
+    "gxf3",
+    "Qf4",
+    "Qe2"
+   ],
+   "pieceFrom": "e4",
+   "piece": "p",
+   "gain": 2,
+   "eval": 350,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "e5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : e5 Qc7 exf6 Bxf6. Gain de matériel sur la ligne : +2.",
+    "ar": "e5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: e5 Qc7 exf6 Bxf6."
+   }
+  },
+  {
+   "id": "pz117",
+   "level": 3,
+   "theme": [
+    "mate-in-3"
+   ],
+   "fen": "2kr4/p4pp1/4pn1p/8/1Pb2b1B/2P4P/PR1r1PP1/1K5R b - - 8 22",
+   "turn": "b",
+   "solution": [
+    "Rd1+",
+    "Rxd1",
+    "Rxd1+",
+    "Kc2",
+    "Rc1#"
+   ],
+   "line": [
+    "Rd1+",
+    "Rxd1",
+    "Rxd1+",
+    "Kc2",
+    "Rc1#"
+   ],
+   "pieceFrom": "d2",
+   "piece": "r",
+   "gain": 0,
+   "eval": null,
+   "hint1": {
+    "fr": "Cherche d’abord les échecs : combien de cases de fuite reste-t-il au roi ?",
+    "ar": "ابحث أولًا عن الكشات: كم مربعًا بقي للملك؟"
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Mat en 3 coups : Rd1+ Rxd1 Rxd1+ Kc2 Rc1#. Vérifié exhaustivement par le moteur de règles et par Stockfish.",
+    "ar": "كش مات في 3 نقلات: Rd1+ Rxd1 Rxd1+ Kc2 Rc1#. تم التحقق بالبحث الكامل وبمحرك ستوكفيش."
+   }
+  },
+  {
+   "id": "pz118",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1b1kb1r/1p3ppp/pqN1p3/1Bpp3n/3P1B2/1QP1P3/PP1N1PPP/R3K2R w KQkq - 0 11",
+   "turn": "w",
+   "solution": [
+    "Ba4"
+   ],
+   "line": [
+    "Ba4",
+    "Qxb3",
+    "axb3",
+    "Bd7",
+    "Ne5",
+    "Bxa4",
+    "bxa4",
+    "cxd4",
+    "cxd4",
+    "Rc8",
+    "Nd3",
+    "Be7"
+   ],
+   "pieceFrom": "b5",
+   "piece": "b",
+   "gain": 0,
+   "eval": 533,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Ba4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Ba4 Qxb3 axb3 Bd7. Gain de matériel sur la ligne : +0.",
+    "ar": "Ba4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Ba4 Qxb3 axb3 Bd7."
+   }
+  },
+  {
+   "id": "pz119",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "rn1q1rk1/1bpp1ppp/1p2p3/p7/2PPnB2/1QbBPN1P/PP3PP1/R4K1R b - - 1 10",
+   "turn": "b",
+   "solution": [
+    "Bb4"
+   ],
+   "line": [
+    "Bb4",
+    "c5",
+    "f5",
+    "h4",
+    "bxc5",
+    "a3",
+    "a4",
+    "Qd1",
+    "Ba5",
+    "Ng5",
+    "Nf6",
+    "Rh3",
+    "h6",
+    "Rg3",
+    "Nc6",
+    "b4",
+    "axb3",
+    "Bxf5",
+    "exf5",
+    "Qxb3+",
+    "d5"
+   ],
+   "pieceFrom": "c3",
+   "piece": "b",
+   "gain": 3,
+   "eval": 564,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bb4 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bb4 c5 f5 h4. Gain de matériel sur la ligne : +3.",
+    "ar": "Bb4 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bb4 c5 f5 h4."
+   }
+  },
+  {
+   "id": "pz120",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1bqkb1r/2p2p2/1p1p1npp/p2Pp3/2P1P3/P1NnBN1P/1P2QPP1/R2K3R b kq - 1 13",
+   "turn": "b",
+   "solution": [
+    "Nc5"
+   ],
+   "line": [
+    "Nc5",
+    "Nd2",
+    "a4",
+    "f4",
+    "exf4",
+    "Bxc5",
+    "dxc5",
+    "Nf3",
+    "Be7",
+    "Kc2"
+   ],
+   "pieceFrom": "d3",
+   "piece": "n",
+   "gain": 1,
+   "eval": 571,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nc5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nc5 Nd2 a4 f4. Gain de matériel sur la ligne : +1.",
+    "ar": "Nc5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nc5 Nd2 a4 f4."
+   }
+  },
+  {
+   "id": "pz121",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r3r3/p2k2pp/1p3p2/8/3q4/Q7/P1P2PPP/RR4K1 w - - 0 19",
+   "turn": "w",
+   "solution": [
+    "Rd1"
+   ],
+   "line": [
+    "Rd1",
+    "Qxd1+",
+    "Rxd1+",
+    "Ke6",
+    "Qb3+",
+    "Ke7",
+    "Ra1",
+    "Kf8",
+    "a4",
+    "Re7"
+   ],
+   "pieceFrom": "b1",
+   "piece": "r",
+   "gain": 4,
+   "eval": 622,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Rd1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Rd1 Qxd1+ Rxd1+ Ke6. Gain de matériel sur la ligne : +4.",
+    "ar": "Rd1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Rd1 Qxd1+ Rxd1+ Ke6."
+   }
+  },
+  {
+   "id": "pz122",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r2qrbk1/pppb1ppp/2n5/4P3/8/2P1BN2/PPQ1BPPP/3RK2R w K - 5 14",
+   "turn": "w",
+   "solution": [
+    "Ng5"
+   ],
+   "line": [
+    "Ng5",
+    "g6",
+    "e6",
+    "fxe6",
+    "h4",
+    "Bh6",
+    "Qd2",
+    "Bc8",
+    "Qc1",
+    "Qe7",
+    "h5",
+    "Qg7",
+    "hxg6",
+    "hxg6",
+    "Ne4",
+    "Bxe3",
+    "Qxe3",
+    "Ne5",
+    "Ng5",
+    "Bd7"
+   ],
+   "pieceFrom": "f3",
+   "piece": "n",
+   "gain": -1,
+   "eval": 485,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Ng5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Ng5 g6 e6 fxe6. Gain de matériel sur la ligne : -1.",
+    "ar": "Ng5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Ng5 g6 e6 fxe6."
+   }
+  },
+  {
+   "id": "pz123",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "1r1qk3/2b2pr1/p4n2/1p1P1B1p/1P1Q1P2/4R2P/2PP2P1/5RK1 b - - 6 23",
+   "turn": "b",
+   "solution": [
+    "Kf8"
+   ],
+   "line": [
+    "Kf8",
+    "d6",
+    "Qxd6",
+    "Qxd6+",
+    "Bxd6",
+    "Ra3",
+    "Bxb4",
+    "Rxa6",
+    "Be7",
+    "Rfa1",
+    "Rg8",
+    "Bd3",
+    "b4",
+    "Kf1",
+    "h4",
+    "Ke2"
+   ],
+   "pieceFrom": "e8",
+   "piece": "k",
+   "gain": 1,
+   "eval": 350,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec le roi.",
+    "ar": "النقلة تُلعب بقطعة: الملك."
+   },
+   "why": {
+    "fr": "Kf8 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Kf8 d6 Qxd6 Qxd6+. Gain de matériel sur la ligne : +1.",
+    "ar": "Kf8 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Kf8 d6 Qxd6 Qxd6+."
+   }
+  },
+  {
+   "id": "pz124",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "1nrq1b1r/1b2kp1p/pp3np1/1B2p1B1/4P3/5NNP/PP3PP1/R2Q1RK1 w - - 2 16",
+   "turn": "w",
+   "solution": [
+    "Qb3"
+   ],
+   "line": [
+    "Qb3",
+    "Qc7",
+    "Rfc1",
+    "Nc6",
+    "Bxc6",
+    "Bxc6",
+    "Rc2",
+    "h6",
+    "Bh4",
+    "g5",
+    "Nf5+",
+    "Ke8",
+    "Bg3",
+    "Nd7",
+    "Rd1"
+   ],
+   "pieceFrom": "d1",
+   "piece": "q",
+   "gain": 0,
+   "eval": 521,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qb3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qb3 Qc7 Rfc1 Nc6. Gain de matériel sur la ligne : +0.",
+    "ar": "Qb3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qb3 Qc7 Rfc1 Nc6."
+   }
+  },
+  {
+   "id": "pz125",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "2r1k2r/pp2ppbp/1q1pb1p1/P3n3/4PPP1/4n2P/1PP1N1B1/R1BQ1R1K b k - 0 15",
+   "turn": "b",
+   "solution": [
+    "Qc5"
+   ],
+   "line": [
+    "Qc5",
+    "Bxe3",
+    "Qxe3",
+    "fxe5",
+    "Bxe5",
+    "Rf3",
+    "Qc5",
+    "c3",
+    "h5",
+    "g5",
+    "Bg4",
+    "Rd3",
+    "Bxe2",
+    "Qxe2",
+    "O-O",
+    "Qd2",
+    "e6",
+    "h4"
+   ],
+   "pieceFrom": "b6",
+   "piece": "q",
+   "gain": -2,
+   "eval": 405,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qc5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qc5 Bxe3 Qxe3 fxe5. Gain de matériel sur la ligne : -2.",
+    "ar": "Qc5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qc5 Bxe3 Qxe3 fxe5."
+   }
+  },
+  {
+   "id": "pz126",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "rnbq1k1r/pp3ppp/3b1n2/3pN3/3NPQ2/8/PPP2PPP/R1B1KB1R b KQ - 0 10",
+   "turn": "b",
+   "solution": [
+    "Qe7"
+   ],
+   "line": [
+    "Qe7",
+    "Nf5",
+    "Bxf5",
+    "Qxf5",
+    "Qxe5",
+    "Qxe5",
+    "Bxe5",
+    "exd5",
+    "Nxd5",
+    "Bd2",
+    "Nc6",
+    "O-O-O",
+    "f6",
+    "Bb5",
+    "h5",
+    "Rhe1",
+    "h4",
+    "Bxc6",
+    "bxc6",
+    "c4"
+   ],
+   "pieceFrom": "d8",
+   "piece": "q",
+   "gain": 3,
+   "eval": 392,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qe7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qe7 Nf5 Bxf5 Qxf5. Gain de matériel sur la ligne : +3.",
+    "ar": "Qe7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qe7 Nf5 Bxf5 Qxf5."
+   }
+  },
+  {
+   "id": "pz127",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "1r2k2r/p2qbpp1/1p2p2p/nP2P3/Qn6/N1R3P1/1P1B1PBP/R5K1 w k - 1 20",
+   "turn": "w",
+   "solution": [
+    "Bc6"
+   ],
+   "line": [
+    "Bc6",
+    "Nbxc6",
+    "bxc6",
+    "Nxc6",
+    "Qxc6",
+    "Qxc6",
+    "Rxc6",
+    "O-O",
+    "Nc4",
+    "Bc5",
+    "b4",
+    "Bd4",
+    "Rc1",
+    "b5",
+    "Na5",
+    "Bxe5",
+    "Be3"
+   ],
+   "pieceFrom": "g2",
+   "piece": "b",
+   "gain": 1,
+   "eval": 518,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bc6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bc6 Nbxc6 bxc6 Nxc6. Gain de matériel sur la ligne : +1.",
+    "ar": "Bc6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bc6 Nbxc6 bxc6 Nxc6."
+   }
+  },
+  {
+   "id": "pz128",
+   "level": 3,
+   "theme": [
+    "quiet-move",
+    "fork"
+   ],
+   "fen": "r2r2k1/1p3p1p/1n1Pq1p1/pN2bp2/P4B2/5PP1/2R1P2P/3Q1RK1 w - - 3 26",
+   "turn": "w",
+   "solution": [
+    "Nc7"
+   ],
+   "line": [
+    "Nc7",
+    "Qxd6",
+    "Qxd6",
+    "Bxd6",
+    "Nxa8",
+    "Bxf4",
+    "Nxb6",
+    "Be3+",
+    "Kg2",
+    "Bxb6",
+    "Rb1",
+    "Rd6",
+    "Rc3",
+    "Re6",
+    "Kf1",
+    "h5",
+    "Rb5",
+    "Rd6"
+   ],
+   "pieceFrom": "b5",
+   "piece": "n",
+   "gain": 1,
+   "eval": 443,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nc7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nc7 Qxd6 Qxd6 Bxd6. Gain de matériel sur la ligne : +1.",
+    "ar": "Nc7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nc7 Qxd6 Qxd6 Bxd6."
+   }
+  },
+  {
+   "id": "pz129",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1bqkb1r/ppp2ppp/1nnp4/P7/4P3/3Q1N2/1PP1BPPP/R1B1K2R b KQkq - 0 9",
+   "turn": "b",
+   "solution": [
+    "Nd7"
+   ],
+   "line": [
+    "Nd7",
+    "Qc3",
+    "Qf6",
+    "Qa3",
+    "Be7",
+    "a6",
+    "O-O",
+    "h4",
+    "Rb8",
+    "Bg5",
+    "Qe6",
+    "Qc3",
+    "Bf6",
+    "Bxf6",
+    "Qxf6",
+    "Qxf6",
+    "gxf6",
+    "e5",
+    "Ndxe5",
+    "axb7"
+   ],
+   "pieceFrom": "b6",
+   "piece": "n",
+   "gain": 0,
+   "eval": 533,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nd7 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nd7 Qc3 Qf6 Qa3. Gain de matériel sur la ligne : +0.",
+    "ar": "Nd7 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nd7 Qc3 Qf6 Qa3."
+   }
+  },
+  {
+   "id": "pz130",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1bqk2r/ppp2ppp/2nb1n2/3p2Q1/2P5/P1N1P3/1P3PPP/R1B1KBNR b KQkq - 2 8",
+   "turn": "b",
+   "solution": [
+    "h6"
+   ],
+   "line": [
+    "h6",
+    "Qxg7",
+    "Rh7",
+    "Qxh7",
+    "Nxh7",
+    "cxd5",
+    "Ne5",
+    "e4",
+    "Qf6",
+    "f4",
+    "Bc5",
+    "d6",
+    "Ng4",
+    "e5",
+    "Qg6",
+    "h3",
+    "Ne3",
+    "Nb5",
+    "Qg3+",
+    "Ke2",
+    "Nxf1",
+    "Nxc7+",
+    "Kf8",
+    "Kxf1"
+   ],
+   "pieceFrom": "h7",
+   "piece": "p",
+   "gain": 1,
+   "eval": 518,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "h6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : h6 Qxg7 Rh7 Qxh7. Gain de matériel sur la ligne : +1.",
+    "ar": "h6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: h6 Qxg7 Rh7 Qxh7."
+   }
+  },
+  {
+   "id": "pz131",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1b4r/1pq1kppp/p3p3/2pP4/B5n1/2NP1N2/PPP1QPPb/R1B2RK1 w - - 0 12",
+   "turn": "w",
+   "solution": [
+    "Kh1"
+   ],
+   "line": [
+    "Kh1",
+    "Kf8",
+    "g3",
+    "h5",
+    "Bf4",
+    "Qxf4",
+    "gxf4",
+    "Bxf4",
+    "Bb3",
+    "Rh6",
+    "Rfe1",
+    "exd5",
+    "Bxd5"
+   ],
+   "pieceFrom": "g1",
+   "piece": "k",
+   "gain": 5,
+   "eval": 561,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec le roi.",
+    "ar": "النقلة تُلعب بقطعة: الملك."
+   },
+   "why": {
+    "fr": "Kh1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Kh1 Kf8 g3 h5. Gain de matériel sur la ligne : +5.",
+    "ar": "Kh1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Kh1 Kf8 g3 h5."
+   }
+  },
+  {
+   "id": "pz132",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r3k2r/1p1bnpp1/pqnbp2p/7B/P3pP2/2Pp2N1/1P3NPP/R1BQ1RK1 b kq - 1 14",
+   "turn": "b",
+   "solution": [
+    "e3"
+   ],
+   "line": [
+    "e3",
+    "Qxd3",
+    "exf2+",
+    "Kh1",
+    "Qc7",
+    "Ne4",
+    "Nf5",
+    "g4",
+    "Nce7",
+    "gxf5",
+    "Nxf5",
+    "Nxd6+",
+    "Nxd6",
+    "Rxf2",
+    "Bc6+",
+    "Kg1",
+    "Nf5",
+    "Bd2"
+   ],
+   "pieceFrom": "e4",
+   "piece": "p",
+   "gain": -1,
+   "eval": 464,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "e3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : e3 Qxd3 exf2+ Kh1. Gain de matériel sur la ligne : -1.",
+    "ar": "e3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: e3 Qxd3 exf2+ Kh1."
+   }
+  },
+  {
+   "id": "pz133",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "rqb2k1r/1p2bp2/p3pn1p/4p1p1/Q6B/N1PB1N2/PP3PPP/R3K2R w KQ - 0 15",
+   "turn": "w",
+   "solution": [
+    "Bg3"
+   ],
+   "line": [
+    "Bg3",
+    "Nd7",
+    "Qc2",
+    "g4",
+    "Nd2",
+    "h5",
+    "f3",
+    "h4",
+    "Bf2",
+    "b5",
+    "O-O-O",
+    "Bb7",
+    "Kb1",
+    "h3",
+    "gxh3",
+    "Rxh3"
+   ],
+   "pieceFrom": "h4",
+   "piece": "b",
+   "gain": 0,
+   "eval": 412,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un fou.",
+    "ar": "النقلة تُلعب بقطعة: الفيل."
+   },
+   "why": {
+    "fr": "Bg3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Bg3 Nd7 Qc2 g4. Gain de matériel sur la ligne : +0.",
+    "ar": "Bg3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Bg3 Nd7 Qc2 g4."
+   }
+  },
+  {
+   "id": "pz134",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1bnr1k1/1pp1qppp/3p4/p3P3/2B1P1n1/P1N1PN2/1PP3PP/R3QRK1 w - - 1 13",
+   "turn": "w",
+   "solution": [
+    "Nd5"
+   ],
+   "line": [
+    "Nd5",
+    "Qd7",
+    "Qg3",
+    "b5",
+    "Bd3",
+    "Rb8",
+    "h3",
+    "c6",
+    "Nf6+",
+    "gxf6",
+    "exf6",
+    "Kh8",
+    "hxg4",
+    "Rg8",
+    "g5",
+    "Qg4",
+    "Qxd6",
+    "Ne6",
+    "Qxb8",
+    "Nxg5",
+    "Nxg5",
+    "Qxg5"
+   ],
+   "pieceFrom": "c3",
+   "piece": "n",
+   "gain": 6,
+   "eval": 485,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un cavalier.",
+    "ar": "النقلة تُلعب بقطعة: الحصان."
+   },
+   "why": {
+    "fr": "Nd5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Nd5 Qd7 Qg3 b5. Gain de matériel sur la ligne : +6.",
+    "ar": "Nd5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Nd5 Qd7 Qg3 b5."
+   }
+  },
+  {
+   "id": "pz135",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r2q1rk1/2pbbppp/1p2pn2/pB6/2QP4/P1P5/1P1N1PPP/R1B1K2R b KQ - 2 12",
+   "turn": "b",
+   "solution": [
+    "c6"
+   ],
+   "line": [
+    "c6",
+    "Bxc6",
+    "Rc8",
+    "Ne4",
+    "Bxc6",
+    "Nxf6+",
+    "Bxf6",
+    "Qe2",
+    "Bb7",
+    "Bf4",
+    "Bd5",
+    "h4"
+   ],
+   "pieceFrom": "c7",
+   "piece": "p",
+   "gain": 2,
+   "eval": 591,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "c6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : c6 Bxc6 Rc8 Ne4. Gain de matériel sur la ligne : +2.",
+    "ar": "c6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: c6 Bxc6 Rc8 Ne4."
+   }
+  },
+  {
+   "id": "pz136",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1b1kb1r/pp1pqppp/n3pn2/1NpP4/4P3/8/PPP2PPP/R1BQKBNR w KQkq - 3 6",
+   "turn": "w",
+   "solution": [
+    "d6"
+   ],
+   "line": [
+    "d6",
+    "Qd8",
+    "e5",
+    "Nd5",
+    "c4",
+    "Ndb4",
+    "h4",
+    "Nc6",
+    "f4",
+    "b6",
+    "h5",
+    "Bb7",
+    "Nf3",
+    "Nd4",
+    "Qd2"
+   ],
+   "pieceFrom": "d5",
+   "piece": "p",
+   "gain": 0,
+   "eval": 499,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "d6 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : d6 Qd8 e5 Nd5. Gain de matériel sur la ligne : +0.",
+    "ar": "d6 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: d6 Qd8 e5 Nd5."
+   }
+  },
+  {
+   "id": "pz137",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r2qr1k1/2p2ppp/p2bpn2/1p6/3PQB2/P2B3P/1PPN1PP1/3RR1K1 w - - 1 18",
+   "turn": "w",
+   "solution": [
+    "Qf3"
+   ],
+   "line": [
+    "Qf3",
+    "Bxf4",
+    "Qxf4",
+    "Qd6",
+    "Qe3",
+    "Rad8",
+    "Nb3",
+    "Nd5",
+    "Qc1",
+    "Nf6",
+    "f4",
+    "c5",
+    "dxc5",
+    "Qc7"
+   ],
+   "pieceFrom": "e4",
+   "piece": "q",
+   "gain": 1,
+   "eval": 636,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qf3 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qf3 Bxf4 Qxf4 Qd6. Gain de matériel sur la ligne : +1.",
+    "ar": "Qf3 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qf3 Bxf4 Qxf4 Qd6."
+   }
+  },
+  {
+   "id": "pz138",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r3kb1r/pp1b1ppp/2nqpn2/1Bp5/2PP4/2N2N2/PP3PPP/R1BQ1RK1 w kq - 3 9",
+   "turn": "w",
+   "solution": [
+    "d5"
+   ],
+   "line": [
+    "d5",
+    "Nd4",
+    "Nxd4",
+    "cxd4",
+    "Qxd4",
+    "Qb6",
+    "Qxb6",
+    "axb6",
+    "Bxd7+",
+    "Nxd7",
+    "Nb5",
+    "Rc8",
+    "dxe6",
+    "fxe6",
+    "b3",
+    "Bc5",
+    "Rd1"
+   ],
+   "pieceFrom": "d4",
+   "piece": "p",
+   "gain": 1,
+   "eval": 328,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec un pion.",
+    "ar": "النقلة تُلعب بقطعة: البيدق."
+   },
+   "why": {
+    "fr": "d5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : d5 Nd4 Nxd4 cxd4. Gain de matériel sur la ligne : +1.",
+    "ar": "d5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: d5 Nd4 Nxd4 cxd4."
+   }
+  },
+  {
+   "id": "pz139",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1b1nrk1/pp1p1pbp/6p1/4P3/qn1N4/1P3P1P/P2Q2P1/R1B1KB1R b KQ - 0 15",
+   "turn": "b",
+   "solution": [
+    "Qa5"
+   ],
+   "line": [
+    "Qa5",
+    "Bb2",
+    "Qb6",
+    "h4",
+    "d6",
+    "Ba3",
+    "a5",
+    "h5",
+    "dxe5",
+    "hxg6",
+    "exd4",
+    "Bxb4"
+   ],
+   "pieceFrom": "a4",
+   "piece": "q",
+   "gain": 0,
+   "eval": 577,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec la dame.",
+    "ar": "النقلة تُلعب بقطعة: الوزير."
+   },
+   "why": {
+    "fr": "Qa5 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Qa5 Bb2 Qb6 h4. Gain de matériel sur la ligne : +0.",
+    "ar": "Qa5 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Qa5 Bb2 Qb6 h4."
+   }
+  },
+  {
+   "id": "pz140",
+   "level": 3,
+   "theme": [
+    "quiet-move"
+   ],
+   "fen": "r1b2rk1/pp3ppp/nn6/2bNp3/4P3/P4N2/q2BBPPP/1R1Q1RK1 w - - 4 17",
+   "turn": "w",
+   "solution": [
+    "Ra1"
+   ],
+   "line": [
+    "Ra1",
+    "Qxa1",
+    "Qxa1",
+    "Nxd5",
+    "exd5",
+    "Bg4",
+    "Re1"
+   ],
+   "pieceFrom": "b1",
+   "piece": "r",
+   "gain": 4,
+   "eval": 571,
+   "hint1": {
+    "fr": "Cherche les captures, les échecs et les menaces avant de jouer.",
+    "ar": "ابحث عن الأكل والكشات والتهديدات قبل أن تلعب."
+   },
+   "hint2": {
+    "fr": "Le coup se joue avec une tour.",
+    "ar": "النقلة تُلعب بقطعة: الرخ."
+   },
+   "why": {
+    "fr": "Ra1 est le seul coup gagnant selon Stockfish (écart ≥ 2 pions avec le 2e meilleur coup). Ligne probable : Ra1 Qxa1 Qxa1 Nxd5. Gain de matériel sur la ligne : +4.",
+    "ar": "Ra1 هي النقلة الرابحة الوحيدة بحسب ستوكفيش. الخط المحتمل: Ra1 Qxa1 Qxa1 Nxd5."
+   }
+  }
+ ]
+}

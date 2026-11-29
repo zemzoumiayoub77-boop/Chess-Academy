@@ -1,0 +1,2817 @@
+{
+ "openings": [
+  {
+   "id": "italian",
+   "side": "white",
+   "level": 1,
+   "eco": "C50",
+   "name": {
+    "ar": "الافتتاحية الإيطالية",
+    "fr": "Partie italienne",
+    "en": "Italian Game"
+   },
+   "history": {
+    "ar": "من أقدم الافتتاحيات المعروفة، وقد حلّلها لاعبو القرن السادس عشر. هدفها تطوير سريع واستهداف f7.",
+    "fr": "L’une des plus anciennes ouvertures connues, analysée dès le XVIe siècle. Elle vise un développement rapide et la case f7."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "e5",
+     "idea": {
+      "ar": "الأسود يرد بالمثل ويتحدّى المركز.",
+      "fr": "Noir répond de la même façon et conteste le centre."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يخرج إلى f3: يهاجم e5 ويقرّب التبييت.",
+      "fr": "Le cavalier sort en f3 : il attaque e5 et prépare le roque."
+     }
+    },
+    {
+     "san": "Nc6",
+     "idea": {
+      "ar": "الحصان إلى c6 يدافع عن e5 ويطوّر قطعة.",
+      "fr": "Le cavalier en c6 défend e5 et développe une pièce."
+     }
+    },
+    {
+     "san": "Bc4",
+     "idea": {
+      "ar": "الفيل إلى c4 يستهدف f7، أضعف نقطة عند الأسود.",
+      "fr": "Le fou en c4 vise f7, le point faible des Noirs."
+     }
+    },
+    {
+     "san": "Bc5",
+     "idea": {
+      "ar": "الفيل إلى c5 يرد بالمثل ويستهدف f2.",
+      "fr": "Le fou en c5 répond et vise f2."
+     }
+    },
+    {
+     "san": "c3",
+     "idea": {
+      "ar": "c3 يحضّر d4 لبناء مركز قوي من بيدقين.",
+      "fr": "c3 prépare d4 pour construire un grand centre de pions."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يكسر المركز الأسود ويفتح اللعب.",
+      "fr": "d4 casse le centre noir et ouvre le jeu."
+     }
+    },
+    {
+     "san": "exd4",
+     "idea": {
+      "ar": "الأسود يأخذ؛ وبعد cxd4 يتحرك الفيل b4 مع كش.",
+      "fr": "Noir prend ; après cxd4 le fou noir peut donner échec en b4."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "لعبة إيفانز",
+      "fr": "Gambit Evans"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bc4",
+      "Bc5",
+      "b4",
+      "Bxb4",
+      "c3",
+      "Ba5",
+      "d4",
+      "d6"
+     ],
+     "note": {
+      "ar": "يضحّي الأبيض ببيدق مقابل مركز وتطوير سريع.",
+      "fr": "Blanc sacrifie un pion contre le centre et le développement."
+     }
+    },
+    {
+     "name": {
+      "ar": "لعبة الحصانين",
+      "fr": "Défense des deux cavaliers"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bc4",
+      "Nf6",
+      "Ng5",
+      "d5",
+      "exd5",
+      "Na5"
+     ],
+     "note": {
+      "ar": "الأسود يرد بـ Nf6 بدل الفيل ويقبل الصراع.",
+      "fr": "Noir développe le cavalier au lieu du fou et accepte la lutte."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "تحريك الحصان إلى g5 مبكرًا دون دعم لا يعطي شيئًا إذا دافع الأسود جيدًا.",
+     "fr": "Jouer Cg5 trop tôt sans soutien ne mène à rien si Noir se défend bien."
+    },
+    {
+     "ar": "نسيان التبييت: الملك في الوسط يتعرض للخطر.",
+     "fr": "Oublier de roquer : le roi au centre est en danger."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 0
+    },
+    {
+     "level": 1,
+     "ply": 2
+    },
+    {
+     "level": 2,
+     "ply": 4
+    },
+    {
+     "level": 3,
+     "ply": 6
+    },
+    {
+     "level": 3,
+     "ply": 8
+    }
+   ]
+  },
+  {
+   "id": "ruylopez",
+   "side": "white",
+   "level": 2,
+   "eco": "C60",
+   "name": {
+    "ar": "روي لوبيز (الافتتاحية الإسبانية)",
+    "fr": "Partie espagnole (Ruy Lopez)",
+    "en": "Ruy Lopez"
+   },
+   "history": {
+    "ar": "سُميت باسم القس الإسباني روي لوبيز دي سيغورا في القرن السادس عشر. تضغط على الحصان الذي يحمي e5.",
+    "fr": "Nommée d’après le prêtre espagnol Ruy López de Segura (XVIe siècle). Elle met la pression sur le cavalier qui défend e5."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "e5",
+     "idea": {
+      "ar": "الأسود يرد بالمثل ويتحدّى المركز.",
+      "fr": "Noir répond de la même façon et conteste le centre."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يخرج إلى f3: يهاجم e5 ويقرّب التبييت.",
+      "fr": "Le cavalier sort en f3 : il attaque e5 et prépare le roque."
+     }
+    },
+    {
+     "san": "Nc6",
+     "idea": {
+      "ar": "الحصان إلى c6 يدافع عن e5 ويطوّر قطعة.",
+      "fr": "Le cavalier en c6 défend e5 et développe une pièce."
+     }
+    },
+    {
+     "san": "Bb5",
+     "idea": {
+      "ar": "الفيل إلى b5 يضغط على الحصان c6 الذي يحمي e5.",
+      "fr": "Le fou en b5 attaque le cavalier c6, défenseur de e5."
+     }
+    },
+    {
+     "san": "a6",
+     "idea": {
+      "ar": "a6 يسأل الفيل ماذا سيفعل: التبادل أو التراجع.",
+      "fr": "a6 demande au fou de se décider : échanger ou reculer."
+     }
+    },
+    {
+     "san": "Ba4",
+     "idea": {
+      "ar": "الفيل يتراجع ويحتفظ بالضغط.",
+      "fr": "Le fou se retire en gardant la pression."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "O-O",
+     "idea": {
+      "ar": "التبييت: الملك في أمان والقلعة تقترب من المركز.",
+      "fr": "Le roque met le roi à l’abri et rapproche la tour du centre."
+     }
+    },
+    {
+     "san": "Be7",
+     "idea": {
+      "ar": "الفيل إلى e7 يستعد للتبييت.",
+      "fr": "Le fou en e7 prépare le roque."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "الدفاع البرليني",
+      "fr": "Défense berlinoise"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bb5",
+      "Nf6",
+      "O-O",
+      "Nxe4",
+      "d4",
+      "Nd6"
+     ],
+     "note": {
+      "ar": "دفاع صلب جدًا يُلعب على أعلى مستوى.",
+      "fr": "Une défense très solide, jouée au plus haut niveau."
+     }
+    },
+    {
+     "name": {
+      "ar": "التبادل",
+      "fr": "Variante d’échange"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bb5",
+      "a6",
+      "Bxc6",
+      "dxc6",
+      "O-O"
+     ],
+     "note": {
+      "ar": "الأبيض يبدّل ويُضعف بيادق الأسود.",
+      "fr": "Blanc échange et abîme la structure de pions noire."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "تبديل الفيل على c6 مبكرًا دون هدف يتخلّى عن زوج الفيلين.",
+     "fr": "Échanger le fou en c6 sans plan abandonne la paire de fous."
+    },
+    {
+     "ar": "الاعتقاد أن e5 يسقط فورًا: Bxc6 ثم Nxe5 يُرد عليه بـ Qd4.",
+     "fr": "Croire que e5 tombe tout de suite : après Fxc6 Cxe5, Dd4 rétablit l’équilibre."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 0
+    },
+    {
+     "level": 1,
+     "ply": 2
+    },
+    {
+     "level": 2,
+     "ply": 4
+    },
+    {
+     "level": 3,
+     "ply": 6
+    },
+    {
+     "level": 3,
+     "ply": 8
+    }
+   ]
+  },
+  {
+   "id": "scotch",
+   "side": "white",
+   "level": 2,
+   "eco": "C45",
+   "name": {
+    "ar": "لعبة سكوتش",
+    "fr": "Partie écossaise",
+    "en": "Scotch Game"
+   },
+   "history": {
+    "ar": "اشتهرت بعد مباراة المراسلة بين إدنبرة ولندن عام 1824. يفتح الأبيض المركز مباشرة.",
+    "fr": "Popularisée par le match par correspondance Édimbourg–Londres en 1824. Blanc ouvre le centre immédiatement."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "e5",
+     "idea": {
+      "ar": "الأسود يرد بالمثل ويتحدّى المركز.",
+      "fr": "Noir répond de la même façon et conteste le centre."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يخرج إلى f3: يهاجم e5 ويقرّب التبييت.",
+      "fr": "Le cavalier sort en f3 : il attaque e5 et prépare le roque."
+     }
+    },
+    {
+     "san": "Nc6",
+     "idea": {
+      "ar": "الحصان إلى c6 يدافع عن e5 ويطوّر قطعة.",
+      "fr": "Le cavalier en c6 défend e5 et développe une pièce."
+     }
+    },
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يفتح المركز مبكرًا ويستغل تفوق التطوير.",
+      "fr": "d4 ouvre le centre tôt pour profiter du développement."
+     }
+    },
+    {
+     "san": "exd4",
+     "idea": {
+      "ar": "الأسود يأخذ البيدق.",
+      "fr": "Noir prend le pion."
+     }
+    },
+    {
+     "san": "Nxd4",
+     "idea": {
+      "ar": "الحصان يستعيد البيدق ويحتل مركزًا قويًا.",
+      "fr": "Le cavalier reprend et s’installe au centre."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "Nxc6",
+     "idea": {
+      "ar": "الأبيض يبدّل الحصان المتمركز ليُفسد بيادق الأسود.",
+      "fr": "Blanc échange le cavalier central pour abîmer les pions noirs."
+     }
+    },
+    {
+     "san": "bxc6",
+     "idea": {
+      "ar": "الأسود يستعيد بالبيدق ويحصل على مركز بيادق قوي.",
+      "fr": "Noir reprend du pion et garde un centre de pions."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "لعبة سكوتش مع الفيل",
+      "fr": "Gambit écossais"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "d4",
+      "exd4",
+      "Bc4",
+      "Bc5",
+      "O-O",
+      "d6",
+      "c3",
+      "Nf6"
+     ],
+     "note": {
+      "ar": "الأبيض يطوّر بسرعة مقابل بيدق.",
+      "fr": "Blanc se développe vite pour un pion."
+     }
+    },
+    {
+     "name": {
+      "ar": "متابعة e5",
+      "fr": "Continuation 6.e5"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "d4",
+      "exd4",
+      "Nxd4",
+      "Nf6",
+      "Nxc6",
+      "bxc6",
+      "e5",
+      "Qe7",
+      "Qe2",
+      "Nd5"
+     ],
+     "note": {
+      "ar": "الأبيض يطرد الحصان ويحصل على مساحة.",
+      "fr": "Blanc chasse le cavalier et gagne de l’espace."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "الإسراع بالوزير: يمكن مطاردتها بقطع صغيرة.",
+     "fr": "Sortir la dame trop tôt : elle sera chassée par les pièces mineures."
+    },
+    {
+     "ar": "نسيان استرجاع البيدق على d4 بعد الأخذ.",
+     "fr": "Oublier de reprendre le pion en d4 après la prise."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 0
+    },
+    {
+     "level": 1,
+     "ply": 2
+    },
+    {
+     "level": 2,
+     "ply": 4
+    },
+    {
+     "level": 3,
+     "ply": 6
+    },
+    {
+     "level": 3,
+     "ply": 8
+    }
+   ]
+  },
+  {
+   "id": "vienna",
+   "side": "white",
+   "level": 2,
+   "eco": "C25",
+   "name": {
+    "ar": "لعبة فيينا",
+    "fr": "Partie viennoise",
+    "en": "Vienna Game"
+   },
+   "history": {
+    "ar": "اشتهرت في بطولات فيينا بين القرنين التاسع عشر والعشرين. يدعم الأبيض بالحصان c3 قبل f4.",
+    "fr": "Rendue célèbre par les tournois viennois. Blanc développe le cavalier c3 avant de jouer f4."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "e5",
+     "idea": {
+      "ar": "الأسود يرد بالمثل ويتحدّى المركز.",
+      "fr": "Noir répond de la même façon et conteste le centre."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم e4 ويمهّد لـ f4.",
+      "fr": "Le cavalier en c3 soutient e4 et prépare f4."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "f4",
+     "idea": {
+      "ar": "f4 هجوم على المركز (لعبة فيينا).",
+      "fr": "f4 attaque le centre (Gambit viennois)."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 رد مركزي مباشر.",
+      "fr": "d5 : réaction centrale directe."
+     }
+    },
+    {
+     "san": "fxe5",
+     "idea": {
+      "ar": "الأبيض يأخذ ويفتح خط f.",
+      "fr": "Blanc prend et ouvre la colonne f."
+     }
+    },
+    {
+     "san": "Nxe4",
+     "idea": {
+      "ar": "الحصان يأخذ e4 ويقفز إلى مركز قوي.",
+      "fr": "Le cavalier prend e4 et s’installe au centre."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان إلى f3 يطوّر قطعة ويدعم e5.",
+      "fr": "Cf3 développe et soutient e5."
+     }
+    },
+    {
+     "san": "Be7",
+     "idea": {
+      "ar": "الفيل إلى e7 يستعد للتبييت.",
+      "fr": "Le fou en e7 prépare le roque."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "فيينا مع g3",
+      "fr": "Vienne avec g3"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "Nc3",
+      "Nf6",
+      "g3",
+      "d5",
+      "exd5",
+      "Nxd5",
+      "Bg2",
+      "Nxc3",
+      "bxc3"
+     ],
+     "note": {
+      "ar": "نسخة هادئة: الفيل على القطر الطويل.",
+      "fr": "Version calme : le fou occupe la grande diagonale."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "لعب f4 دون استعداد: الملك يضعف.",
+     "fr": "Jouer f4 sans préparation : le roi s’affaiblit."
+    },
+    {
+     "ar": "نسيان أن بيدق e4 قد يُهاجَم بعد f4.",
+     "fr": "Oublier que le pion e4 peut être attaqué après f4."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 0
+    },
+    {
+     "level": 1,
+     "ply": 2
+    },
+    {
+     "level": 2,
+     "ply": 4
+    },
+    {
+     "level": 3,
+     "ply": 6
+    },
+    {
+     "level": 3,
+     "ply": 8
+    }
+   ]
+  },
+  {
+   "id": "queensgambit",
+   "side": "white",
+   "level": 1,
+   "eco": "D20",
+   "name": {
+    "ar": "لعبة وزير (الجامبي)",
+    "fr": "Gambit dame accepté",
+    "en": "Queen's Gambit Accepted"
+   },
+   "history": {
+    "ar": "من أقدم وأشهر الافتتاحيات؛ يعرض الأبيض بيدق c4 للسيطرة على المركز. (ويظهر المرفوض ضمن دفاعات الأسود.)",
+    "fr": "Parmi les plus anciennes et les plus connues ; Blanc offre le pion c4 pour dominer le centre. (Le gambit refusé figure dans les défenses noires.)"
+   },
+   "line": [
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يحتل المركز ويواجه بيدق d4.",
+      "fr": "d5 occupe le centre et fait face au pion d4."
+     }
+    },
+    {
+     "san": "c4",
+     "idea": {
+      "ar": "c4 يهاجم المركز الأسود ويعرض بيدقًا لاستدراج d5.",
+      "fr": "c4 attaque le centre noir et met la pression sur d5."
+     }
+    },
+    {
+     "san": "dxc4",
+     "idea": {
+      "ar": "الأسود يقبل البيدق ويتخلى عن المركز.",
+      "fr": "Noir accepte le pion et abandonne le centre."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان إلى f3 يطوّر قطعة ويستعد لاسترجاع c4.",
+      "fr": "Cf3 se développe et prépare la reprise de c4."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "e3",
+     "idea": {
+      "ar": "e3 يفتح الطريق لفيل f1 ويدعم المركز.",
+      "fr": "e3 ouvre la voie au fou f1 et soutient le centre."
+     }
+    },
+    {
+     "san": "e6",
+     "idea": {
+      "ar": "e6 يدعم d5 ويفتح الطريق لفيل المربعات الفاتحة.",
+      "fr": "e6 soutient d5 et ouvre la voie au fou des cases claires."
+     }
+    },
+    {
+     "san": "Bxc4",
+     "idea": {
+      "ar": "الفيل يسترجع البيدق بتطوير نشط.",
+      "fr": "Le fou reprend le pion en se développant."
+     }
+    },
+    {
+     "san": "c5",
+     "idea": {
+      "ar": "c5 يضرب مركز الأبيض بحثًا عن الندية.",
+      "fr": "c5 attaque le centre blanc pour égaliser."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "3.e3 e5",
+      "fr": "3.e3 e5"
+     },
+     "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "dxc4",
+      "e3",
+      "e5",
+      "Bxc4",
+      "exd4",
+      "exd4"
+     ],
+     "note": {
+      "ar": "الأسود يحاول المركز فورًا.",
+      "fr": "Noir riposte aussitôt au centre."
+     }
+    },
+    {
+     "name": {
+      "ar": "3...a6",
+      "fr": "3...a6"
+     },
+     "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "dxc4",
+      "Nf3",
+      "a6",
+      "e3",
+      "Bg4",
+      "Bxc4",
+      "e6"
+     ],
+     "note": {
+      "ar": "a6 يمنع Nb5 ويحضّر b5.",
+      "fr": "a6 empêche Cb5 et prépare b5."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "ظن أن البيدق c4 لن يُسترجع: يعود الأبيض بسهولة.",
+     "fr": "Croire que le pion c4 ne sera pas repris : Blanc le récupère facilement."
+    },
+    {
+     "ar": "تأخير التطوير ومحاولة الاحتفاظ بالبيدق بـ b5.",
+     "fr": "Retarder le développement pour garder le pion avec b5."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 0
+    },
+    {
+     "level": 1,
+     "ply": 2
+    },
+    {
+     "level": 2,
+     "ply": 4
+    },
+    {
+     "level": 3,
+     "ply": 6
+    },
+    {
+     "level": 3,
+     "ply": 8
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "side": "white",
+   "level": 2,
+   "eco": "A20",
+   "name": {
+    "ar": "الافتتاحية الإنجليزية",
+    "fr": "Partie anglaise",
+    "en": "English Opening"
+   },
+   "history": {
+    "ar": "سُميت لأن هوارد ستونتون لعبها في مباراته ضد سان أمان عام 1843. يتحكم الأبيض في d5 من الجانب.",
+    "fr": "Nommée ainsi car Howard Staunton la joua contre Saint-Amant en 1843. Blanc contrôle d5 depuis le flanc."
+   },
+   "line": [
+    {
+     "san": "c4",
+     "idea": {
+      "ar": "c4 يراقب d5 من الجناح ويبقي الخيارات مفتوحة.",
+      "fr": "c4 contrôle d5 depuis l’aile et garde les options ouvertes."
+     }
+    },
+    {
+     "san": "e5",
+     "idea": {
+      "ar": "e5 يحتل المركز (الصقلي المقلوب).",
+      "fr": "e5 prend le centre (Sicilienne inversée)."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان إلى f3 يهاجم e5.",
+      "fr": "Cf3 attaque e5."
+     }
+    },
+    {
+     "san": "Nc6",
+     "idea": {
+      "ar": "الحصان إلى c6 يدافع عن e5 ويطوّر قطعة.",
+      "fr": "Le cavalier en c6 défend e5 et développe une pièce."
+     }
+    },
+    {
+     "san": "g3",
+     "idea": {
+      "ar": "g3 يمهّد لفيانكيتو الفيل.",
+      "fr": "g3 prépare le fianchetto du fou."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يكسر المركز بالمواجهة.",
+      "fr": "d5 conteste le centre."
+     }
+    },
+    {
+     "san": "cxd5",
+     "idea": {
+      "ar": "الأبيض يفتح خط c.",
+      "fr": "Blanc ouvre la colonne c."
+     }
+    },
+    {
+     "san": "Nxd5",
+     "idea": {
+      "ar": "الحصان يستعيد البيدق ويحتل d5.",
+      "fr": "Le cavalier reprend et occupe d5."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "الإنجليزية مع c5",
+      "fr": "Symétrique avec c5"
+     },
+     "moves": [
+      "c4",
+      "c5",
+      "Nf3",
+      "Nf6",
+      "Nc3",
+      "Nc6",
+      "g3",
+      "d5",
+      "cxd5",
+      "Nxd5"
+     ],
+     "note": {
+      "ar": "ردّ متماثل وعمق استراتيجي.",
+      "fr": "Réponse symétrique, jeu stratégique."
+     }
+    },
+    {
+     "name": {
+      "ar": "مع Nf6 و e6",
+      "fr": "Avec Cf6 et e6"
+     },
+     "moves": [
+      "c4",
+      "Nf6",
+      "Nc3",
+      "e6",
+      "Nf3",
+      "d5",
+      "d4",
+      "Be7"
+     ],
+     "note": {
+      "ar": "تتحول غالبًا إلى لعبة الوزير.",
+      "fr": "Se transpose souvent dans un jeu de dame."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "تجاهل المركز تمامًا: يجب إيجاد خطة ضد e5.",
+     "fr": "Ignorer le centre : il faut un plan contre e5."
+    },
+    {
+     "ar": "تحريك g3 قبل تطوير الحصانين.",
+     "fr": "Jouer g3 avant de développer les cavaliers."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 0
+    },
+    {
+     "level": 1,
+     "ply": 2
+    },
+    {
+     "level": 2,
+     "ply": 4
+    },
+    {
+     "level": 3,
+     "ply": 6
+    },
+    {
+     "level": 3,
+     "ply": 8
+    }
+   ]
+  },
+  {
+   "id": "reti",
+   "side": "white",
+   "level": 3,
+   "eco": "A09",
+   "name": {
+    "ar": "افتتاحية ريتي",
+    "fr": "Ouverture Réti",
+    "en": "Réti Opening"
+   },
+   "history": {
+    "ar": "سُميت باسم ريتشارد ريتي، من أعلام المدرسة الحديثة في العشرينيات: تحكّم في المركز من بعيد.",
+    "fr": "Nommée d’après Richard Réti, figure de l’école hypermoderne des années 1920 : contrôler le centre à distance."
+   },
+   "line": [
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان إلى f3 يراقب المركز ويحافظ على المرونة.",
+      "fr": "Cf3 surveille le centre et garde de la souplesse."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يحتل المركز ويواجه بيدق d4.",
+      "fr": "d5 occupe le centre et fait face au pion d4."
+     }
+    },
+    {
+     "san": "c4",
+     "idea": {
+      "ar": "c4 يهاجم المركز الأسود ويعرض بيدقًا لاستدراج d5.",
+      "fr": "c4 attaque le centre noir et met la pression sur d5."
+     }
+    },
+    {
+     "san": "e6",
+     "idea": {
+      "ar": "e6 يدعم d5 ويفتح الطريق لفيل المربعات الفاتحة.",
+      "fr": "e6 soutient d5 et ouvre la voie au fou des cases claires."
+     }
+    },
+    {
+     "san": "g3",
+     "idea": {
+      "ar": "g3 يعدّ فيانكيتو الفيل.",
+      "fr": "g3 prépare le fianchetto."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "Bg2",
+     "idea": {
+      "ar": "الفيل على القطر الطويل يضغط على d5.",
+      "fr": "Le fou sur la grande diagonale pèse sur d5."
+     }
+    },
+    {
+     "san": "Be7",
+     "idea": {
+      "ar": "الفيل إلى e7 يستعد للتبييت.",
+      "fr": "Le fou en e7 prépare le roque."
+     }
+    },
+    {
+     "san": "O-O",
+     "idea": {
+      "ar": "التبييت: الملك في أمان والقلعة تقترب من المركز.",
+      "fr": "Le roque met le roi à l’abri et rapproche la tour du centre."
+     }
+    },
+    {
+     "san": "O-O",
+     "idea": {
+      "ar": "التبييت: الأسود يؤمّن ملكه أيضًا.",
+      "fr": "Noir met aussi son roi en sécurité."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "2...d4",
+      "fr": "2...d4"
+     },
+     "moves": [
+      "Nf3",
+      "d5",
+      "c4",
+      "d4",
+      "e3",
+      "Nc6",
+      "exd4",
+      "Nxd4",
+      "Nxd4",
+      "Qxd4"
+     ],
+     "note": {
+      "ar": "الأسود يتقدم في المركز.",
+      "fr": "Noir gagne de l’espace au centre."
+     }
+    },
+    {
+     "name": {
+      "ar": "مع g3 مبكرًا",
+      "fr": "Avec g3 tôt"
+     },
+     "moves": [
+      "Nf3",
+      "d5",
+      "g3",
+      "Nf6",
+      "Bg2",
+      "c6",
+      "O-O",
+      "Bg4",
+      "d3",
+      "Nbd7"
+     ],
+     "note": {
+      "ar": "نسخة هادئة.",
+      "fr": "Version tranquille."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "لعب e3 المتأخر الذي يحبس الفيل c1.",
+     "fr": "Jouer e3 tard et enfermer le fou c1."
+    },
+    {
+     "ar": "نسيان أن d5 يجب الضغط عليه بـ c4.",
+     "fr": "Oublier que d5 doit être attaqué par c4."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 0
+    },
+    {
+     "level": 1,
+     "ply": 2
+    },
+    {
+     "level": 2,
+     "ply": 4
+    },
+    {
+     "level": 3,
+     "ply": 6
+    },
+    {
+     "level": 3,
+     "ply": 8
+    }
+   ]
+  },
+  {
+   "id": "kingsgambit",
+   "side": "white",
+   "level": 3,
+   "eco": "C30",
+   "name": {
+    "ar": "لعبة الملك (الجامبي)",
+    "fr": "Gambit du roi",
+    "en": "King's Gambit"
+   },
+   "history": {
+    "ar": "افتتاحية رومانسية قديمة اشتهرت في القرن التاسع عشر؛ يضحّي الأبيض ببيدق f لفتح خط f والهجوم.",
+    "fr": "Ouverture romantique très ancienne, célèbre au XIXe siècle ; Blanc sacrifie le pion f pour ouvrir la colonne f et attaquer."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "e5",
+     "idea": {
+      "ar": "الأسود يرد بالمثل ويتحدّى المركز.",
+      "fr": "Noir répond de la même façon et conteste le centre."
+     }
+    },
+    {
+     "san": "f4",
+     "idea": {
+      "ar": "f4 يعرض بيدقًا لفتح خط f وإزاحة e5.",
+      "fr": "f4 offre un pion pour ouvrir la colonne f et chasser e5."
+     }
+    },
+    {
+     "san": "exf4",
+     "idea": {
+      "ar": "الأسود يقبل البيدق.",
+      "fr": "Noir accepte le pion."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يطوّر قطعة ويمنع Qh4+.",
+      "fr": "Le cavalier se développe et empêche Dh4+."
+     }
+    },
+    {
+     "san": "g5",
+     "idea": {
+      "ar": "g5 يدافع عن البيدق f4.",
+      "fr": "g5 défend le pion f4."
+     }
+    },
+    {
+     "san": "h4",
+     "idea": {
+      "ar": "h4 يهاجم سلسلة البيادق.",
+      "fr": "h4 attaque la chaîne de pions."
+     }
+    },
+    {
+     "san": "g4",
+     "idea": {
+      "ar": "g4 يطرد الحصان.",
+      "fr": "g4 chasse le cavalier."
+     }
+    },
+    {
+     "san": "Ne5",
+     "idea": {
+      "ar": "الحصان إلى e5 مركز قوي.",
+      "fr": "Le cavalier s’installe en e5."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "فالكبير",
+      "fr": "Contre-gambit Falkbeer"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "f4",
+      "d5",
+      "exd5",
+      "e4",
+      "d3",
+      "Nf6",
+      "dxe4",
+      "Nxe4"
+     ],
+     "note": {
+      "ar": "الأسود يرد بهجوم مركزي.",
+      "fr": "Noir contre-attaque au centre."
+     }
+    },
+    {
+     "name": {
+      "ar": "دفاع فيشر",
+      "fr": "Défense avec ...d6"
+     },
+     "moves": [
+      "e4",
+      "e5",
+      "f4",
+      "exf4",
+      "Nf3",
+      "d6",
+      "d4",
+      "g5",
+      "h4",
+      "g4",
+      "Ng1"
+     ],
+     "note": {
+      "ar": "خطة أكثر مرونة للأسود.",
+      "fr": "Plan plus souple pour Noir."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "نسيان تطوير القطع والاكتفاء بالهجوم على f.",
+     "fr": "Ne penser qu’à la colonne f sans développer ses pièces."
+    },
+    {
+     "ar": "إهمال أمان الملك بعد f4.",
+     "fr": "Négliger la sécurité du roi après f4."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 0
+    },
+    {
+     "level": 1,
+     "ply": 2
+    },
+    {
+     "level": 2,
+     "ply": 4
+    },
+    {
+     "level": 3,
+     "ply": 6
+    },
+    {
+     "level": 3,
+     "ply": 8
+    }
+   ]
+  },
+  {
+   "id": "sicilian",
+   "side": "black",
+   "level": 2,
+   "eco": "B90",
+   "name": {
+    "ar": "الدفاع الصقلي",
+    "fr": "Défense sicilienne",
+    "en": "Sicilian Defense"
+   },
+   "history": {
+    "ar": "ورد ذكره عند مؤلفين إيطاليين منذ القرن السادس عشر. هو الدفاع الأكثر لعبًا ضد e4 لأنه يخلق عدم توازن.",
+    "fr": "Cité par des auteurs italiens dès le XVIe siècle. C’est la défense la plus jouée contre e4 car elle crée du déséquilibre."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "c5",
+     "idea": {
+      "ar": "c5 يهاجم d4 دون أن يقلّد الأبيض.",
+      "fr": "c5 attaque d4 sans imiter Blanc."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يخرج إلى f3: يهاجم e5 ويقرّب التبييت.",
+      "fr": "Le cavalier sort en f3 : il attaque e5 et prépare le roque."
+     }
+    },
+    {
+     "san": "d6",
+     "idea": {
+      "ar": "d6 يدعم المركز ويفتح الطريق للفيل.",
+      "fr": "d6 soutient le centre et ouvre la voie au fou."
+     }
+    },
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "cxd4",
+     "idea": {
+      "ar": "الأسود يبدّل بيدق جناح بوسطى (c مقابل d).",
+      "fr": "Noir échange un pion de flanc contre un pion central."
+     }
+    },
+    {
+     "san": "Nxd4",
+     "idea": {
+      "ar": "الحصان يسترجع ويحتل المركز.",
+      "fr": "Le cavalier reprend et occupe le centre."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يهاجم e4.",
+      "fr": "Cf6 attaque e4."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "a6",
+     "idea": {
+      "ar": "a6 (ناجدورف) يمنع Nb5/Bb5 ويحضّر b5.",
+      "fr": "a6 (Najdorf) empêche Cb5/Fb5 et prépare b5."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "التنين",
+      "fr": "Dragon"
+     },
+     "moves": [
+      "e4",
+      "c5",
+      "Nf3",
+      "d6",
+      "d4",
+      "cxd4",
+      "Nxd4",
+      "Nf6",
+      "Nc3",
+      "g6",
+      "Be3",
+      "Bg7",
+      "f3",
+      "O-O"
+     ],
+     "note": {
+      "ar": "فيانكيتو الفيل إلى g7.",
+      "fr": "Fianchetto du fou en g7."
+     }
+    },
+    {
+     "name": {
+      "ar": "ريختر-راوزر",
+      "fr": "Richter-Rauzer"
+     },
+     "moves": [
+      "e4",
+      "c5",
+      "Nf3",
+      "Nc6",
+      "d4",
+      "cxd4",
+      "Nxd4",
+      "Nf6",
+      "Nc3",
+      "d6",
+      "Bg5",
+      "e6",
+      "Qd2",
+      "a6"
+     ],
+     "note": {
+      "ar": "لعبة هجومية حادة.",
+      "fr": "Jeu tranchant et attaquant."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "لعب ...e5 الخاطئ بعد d4 دون تحضير: يترك d5 ضعيفًا.",
+     "fr": "Jouer ...e5 trop tôt : la case d5 devient faible."
+    },
+    {
+     "ar": "ترك الوزير يخرج لأكل البيادق الجانبية.",
+     "fr": "Sortir la dame pour manger des pions de flanc."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  },
+  {
+   "id": "french",
+   "side": "black",
+   "level": 1,
+   "eco": "C11",
+   "name": {
+    "ar": "الدفاع الفرنسي",
+    "fr": "Défense française",
+    "en": "French Defense"
+   },
+   "history": {
+    "ar": "سُمّي بعد مباراة بين باريس ولندن (1834). بنية صلبة، وفيل المربعات الفاتحة هو المشكلة الدائمة.",
+    "fr": "Nommée d’après le match Paris–Londres (1834). Structure solide, le fou des cases claires est le problème classique."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "e6",
+     "idea": {
+      "ar": "e6 يحضّر d5 ببنية صلبة.",
+      "fr": "e6 prépare d5 avec une structure solide."
+     }
+    },
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يحتل المركز ويواجه بيدق d4.",
+      "fr": "d5 occupe le centre et fait face au pion d4."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "Bg5",
+     "idea": {
+      "ar": "الفيل إلى g5 يضغط على الحصان f6 المدافع عن d5/e4.",
+      "fr": "Le fou en g5 clouant la pression sur le cavalier f6."
+     }
+    },
+    {
+     "san": "Be7",
+     "idea": {
+      "ar": "الفيل يفك الكسر ويدعم المركز.",
+      "fr": "Le fou rompt le clouage et soutient le centre."
+     }
+    },
+    {
+     "san": "e5",
+     "idea": {
+      "ar": "e5 يطرد الحصان f6 ويكسب مساحة.",
+      "fr": "e5 chasse le cavalier f6 et gagne de l’espace."
+     }
+    },
+    {
+     "san": "Nfd7",
+     "idea": {
+      "ar": "الحصان يتراجع ويستعد للهجوم على d4.",
+      "fr": "Le cavalier se replie et vise d4."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "وينافر",
+      "fr": "Winawer"
+     },
+     "moves": [
+      "e4",
+      "e6",
+      "d4",
+      "d5",
+      "Nc3",
+      "Bb4",
+      "e5",
+      "c5",
+      "a3",
+      "Bxc3+",
+      "bxc3"
+     ],
+     "note": {
+      "ar": "لعبة حادة وبنية بيادق غير متوازنة.",
+      "fr": "Jeu tranchant, structures déséquilibrées."
+     }
+    },
+    {
+     "name": {
+      "ar": "المتقدم",
+      "fr": "Variante d’avance"
+     },
+     "moves": [
+      "e4",
+      "e6",
+      "d4",
+      "d5",
+      "e5",
+      "c5",
+      "c3",
+      "Nc6",
+      "Nf3",
+      "Qb6"
+     ],
+     "note": {
+      "ar": "الأسود يضرب مركز الأبيض بـ c5.",
+      "fr": "Noir attaque le centre blanc par c5."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "نسيان فيل c8 المحبوس خلف e6.",
+     "fr": "Oublier le fou c8 enfermé derrière e6."
+    },
+    {
+     "ar": "تجاهل ضرب القاعدة d4 بـ c5.",
+     "fr": "Ne pas attaquer la base d4 par c5."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  },
+  {
+   "id": "carokann",
+   "side": "black",
+   "level": 1,
+   "eco": "B18",
+   "name": {
+    "ar": "دفاع كارو-كان",
+    "fr": "Défense Caro-Kann",
+    "en": "Caro-Kann Defense"
+   },
+   "history": {
+    "ar": "سُمّي باسم هوراشيو كارو وماركوس كان اللذين حلّلاه عام 1886. صلب وآمن: الفيل c8 يخرج قبل e6.",
+    "fr": "Nommée d’après Horatio Caro et Marcus Kann (1886). Solide : le fou c8 sort avant e6."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "c6",
+     "idea": {
+      "ar": "c6 يدعم d5 ويعدّ قاعدة صلبة.",
+      "fr": "c6 soutient d5 et prépare une structure solide."
+     }
+    },
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يحتل المركز ويواجه بيدق d4.",
+      "fr": "d5 occupe le centre et fait face au pion d4."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "dxe4",
+     "idea": {
+      "ar": "الأسود يبدّل البيدق المركزي لتخفيف التوتر.",
+      "fr": "Noir échange le pion central pour relâcher la tension."
+     }
+    },
+    {
+     "san": "Nxe4",
+     "idea": {
+      "ar": "الحصان يسترجع ويحتل المركز.",
+      "fr": "Le cavalier reprend et occupe le centre."
+     }
+    },
+    {
+     "san": "Bf5",
+     "idea": {
+      "ar": "الفيل يخرج إلى f5 قبل e6 لكي لا يُحبس خلف البيادق.",
+      "fr": "Le fou sort en f5 avant e6 pour ne pas rester enfermé."
+     }
+    },
+    {
+     "san": "Ng3",
+     "idea": {
+      "ar": "الحصان يطرد الفيل.",
+      "fr": "Le cavalier chasse le fou."
+     }
+    },
+    {
+     "san": "Bg6",
+     "idea": {
+      "ar": "الفيل يتراجع بأمان ويبقى نشطًا.",
+      "fr": "Le fou se replie en restant actif."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "المتقدم",
+      "fr": "Variante d’avance"
+     },
+     "moves": [
+      "e4",
+      "c6",
+      "d4",
+      "d5",
+      "e5",
+      "Bf5",
+      "Nf3",
+      "e6",
+      "Be2",
+      "c5"
+     ],
+     "note": {
+      "ar": "الأسود يخرج الفيل ثم يضرب بـ c5.",
+      "fr": "Noir sort le fou puis frappe avec c5."
+     }
+    },
+    {
+     "name": {
+      "ar": "بانوف",
+      "fr": "Attaque Panov"
+     },
+     "moves": [
+      "e4",
+      "c6",
+      "d4",
+      "d5",
+      "exd5",
+      "cxd5",
+      "c4",
+      "Nf6",
+      "Nc3",
+      "e6"
+     ],
+     "note": {
+      "ar": "بنية بيادق معزولة محتملة.",
+      "fr": "Structure à pion isolé possible."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "تحريك e6 قبل إخراج الفيل c8.",
+     "fr": "Jouer e6 avant de sortir le fou c8."
+    },
+    {
+     "ar": "إضاعة الوقت بنقلات الوزير المبكرة.",
+     "fr": "Perdre du temps avec des coups de dame précoces."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  },
+  {
+   "id": "scandinavian",
+   "side": "black",
+   "level": 1,
+   "eco": "B01",
+   "name": {
+    "ar": "الدفاع الإسكندنافي",
+    "fr": "Défense scandinave",
+    "en": "Scandinavian Defense"
+   },
+   "history": {
+    "ar": "من أقدم الدفاعات المعروفة؛ يضرب الأسود e4 مباشرة بـ d5 ويخرج الوزير مبكرًا.",
+    "fr": "L’une des plus anciennes défenses ; Noir attaque e4 immédiatement avec d5."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يهاجم e4 مباشرة.",
+      "fr": "d5 attaque directement e4."
+     }
+    },
+    {
+     "san": "exd5",
+     "idea": {
+      "ar": "الأبيض يأخذ البيدق.",
+      "fr": "Blanc prend le pion."
+     }
+    },
+    {
+     "san": "Qxd5",
+     "idea": {
+      "ar": "الوزير تسترجع البيدق وتصبح في المركز.",
+      "fr": "La dame reprend et s’installe au centre."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان يكسب وقتًا بمهاجمة الوزير.",
+      "fr": "Le cavalier gagne un temps en attaquant la dame."
+     }
+    },
+    {
+     "san": "Qa5",
+     "idea": {
+      "ar": "الوزير إلى a5 بأمان وتضغط على c3.",
+      "fr": "La dame va en a5, en sécurité, et pèse sur c3."
+     }
+    },
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يخرج إلى f3: يهاجم e5 ويقرّب التبييت.",
+      "fr": "Le cavalier sort en f3 : il attaque e5 et prépare le roque."
+     }
+    },
+    {
+     "san": "c6",
+     "idea": {
+      "ar": "c6 يدعم d5 ويعدّ قاعدة صلبة.",
+      "fr": "c6 soutient d5 et prépare une structure solide."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "2...Nf6",
+      "fr": "2...Cf6"
+     },
+     "moves": [
+      "e4",
+      "d5",
+      "exd5",
+      "Nf6",
+      "d4",
+      "Nxd5",
+      "Nf3",
+      "g6"
+     ],
+     "note": {
+      "ar": "الأسود يسترجع بالحصان.",
+      "fr": "Noir reprend avec le cavalier."
+     }
+    },
+    {
+     "name": {
+      "ar": "الخط الرئيسي موسّعًا",
+      "fr": "Ligne principale prolongée"
+     },
+     "moves": [
+      "e4",
+      "d5",
+      "exd5",
+      "Qxd5",
+      "Nc3",
+      "Qa5",
+      "d4",
+      "Nf6",
+      "Nf3",
+      "c6",
+      "Bc4",
+      "Bf5",
+      "Bd2",
+      "e6"
+     ],
+     "note": {
+      "ar": "الأسود يُخرج الفيل f5 قبل e6.",
+      "fr": "Noir sort le fou en f5 avant de jouer e6."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "تحريك الوزير أكثر من مرة دون تطوير.",
+     "fr": "Déplacer la dame plusieurs fois sans se développer."
+    },
+    {
+     "ar": "نسيان أن الوزير يمكن مطاردتها بالحصان.",
+     "fr": "Oublier que la dame peut être chassée par un cavalier."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  },
+  {
+   "id": "pirc",
+   "side": "black",
+   "level": 2,
+   "eco": "B08",
+   "name": {
+    "ar": "دفاع بيرتس",
+    "fr": "Défense Pirc",
+    "en": "Pirc Defense"
+   },
+   "history": {
+    "ar": "سُمّي باسم الأستاذ السلوفيني فاسيا بيرتس (منتصف القرن العشرين). يترك الأسود المركز للأبيض ثم يهاجمه.",
+    "fr": "Nommée d’après le grand maître slovène Vasja Pirc. Noir laisse le centre à Blanc puis l’attaque."
+   },
+   "line": [
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "يحتل e4 المركز ويفتح الطريق للفيل والوزير.",
+      "fr": "Le pion occupe le centre et libère le fou et la dame."
+     }
+    },
+    {
+     "san": "d6",
+     "idea": {
+      "ar": "d6 يدعم المركز ويفتح الطريق للفيل.",
+      "fr": "d6 soutient le centre et ouvre la voie au fou."
+     }
+    },
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "g6",
+     "idea": {
+      "ar": "g6 يمهّد لتطوير الفيل إلى g7 (الفيانكيتو).",
+      "fr": "g6 prépare le fianchetto du fou en g7."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يخرج إلى f3: يهاجم e5 ويقرّب التبييت.",
+      "fr": "Le cavalier sort en f3 : il attaque e5 et prépare le roque."
+     }
+    },
+    {
+     "san": "Bg7",
+     "idea": {
+      "ar": "الفيل إلى g7 يراقب القطر الطويل.",
+      "fr": "Le fou en g7 surveille la grande diagonale."
+     }
+    },
+    {
+     "san": "Be2",
+     "idea": {
+      "ar": "الفيل إلى e2 يطوّر قطعة ويستعد للتبييت.",
+      "fr": "Le fou en e2 se développe et prépare le roque."
+     }
+    },
+    {
+     "san": "O-O",
+     "idea": {
+      "ar": "التبييت: الأسود يؤمّن ملكه أيضًا.",
+      "fr": "Noir met aussi son roi en sécurité."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "الهجوم النمساوي",
+      "fr": "Attaque autrichienne"
+     },
+     "moves": [
+      "e4",
+      "d6",
+      "d4",
+      "Nf6",
+      "Nc3",
+      "g6",
+      "f4",
+      "Bg7",
+      "Nf3",
+      "O-O",
+      "Bd3",
+      "Na6"
+     ],
+     "note": {
+      "ar": "الأبيض يبني مركزًا ضخمًا.",
+      "fr": "Blanc bâtit un énorme centre."
+     }
+    },
+    {
+     "name": {
+      "ar": "نظام 150",
+      "fr": "Système 150"
+     },
+     "moves": [
+      "e4",
+      "d6",
+      "d4",
+      "Nf6",
+      "Nc3",
+      "g6",
+      "Be3",
+      "c6",
+      "Qd2",
+      "b5"
+     ],
+     "note": {
+      "ar": "الأبيض يستعد للتبييت الطويل.",
+      "fr": "Blanc se prépare au grand roque."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "ترك الأبيض يبني مركزًا ضخمًا دون هجوم مضاد بـ c5 أو e5.",
+     "fr": "Laisser Blanc construire un centre énorme sans contre-attaque par c5 ou e5."
+    },
+    {
+     "ar": "تأخير التبييت.",
+     "fr": "Retarder le roque."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  },
+  {
+   "id": "kingsindian",
+   "side": "black",
+   "level": 3,
+   "eco": "E92",
+   "name": {
+    "ar": "الدفاع الهندي الملكي",
+    "fr": "Défense est-indienne",
+    "en": "King's Indian Defense"
+   },
+   "history": {
+    "ar": "افتتاحية حديثة اشتهرت في خمسينيات القرن العشرين؛ يسمح الأسود للأبيض بمركز كبير ثم يهاجمه.",
+    "fr": "Ouverture hypermoderne popularisée dans les années 1950 ; Noir laisse un grand centre puis l’attaque."
+   },
+   "line": [
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "c4",
+     "idea": {
+      "ar": "c4 يهاجم المركز الأسود ويعرض بيدقًا لاستدراج d5.",
+      "fr": "c4 attaque le centre noir et met la pression sur d5."
+     }
+    },
+    {
+     "san": "g6",
+     "idea": {
+      "ar": "g6 يمهّد لتطوير الفيل إلى g7 (الفيانكيتو).",
+      "fr": "g6 prépare le fianchetto du fou en g7."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "Bg7",
+     "idea": {
+      "ar": "الفيل إلى g7 يراقب القطر الطويل.",
+      "fr": "Le fou en g7 surveille la grande diagonale."
+     }
+    },
+    {
+     "san": "e4",
+     "idea": {
+      "ar": "الأبيض يبني مركزًا قويًا بالبيادق d4 و c4 و e4.",
+      "fr": "Blanc forme un grand centre c4-d4-e4."
+     }
+    },
+    {
+     "san": "d6",
+     "idea": {
+      "ar": "d6 يدعم المركز ويفتح الطريق للفيل.",
+      "fr": "d6 soutient le centre et ouvre la voie au fou."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يخرج إلى f3: يهاجم e5 ويقرّب التبييت.",
+      "fr": "Le cavalier sort en f3 : il attaque e5 et prépare le roque."
+     }
+    },
+    {
+     "san": "O-O",
+     "idea": {
+      "ar": "التبييت: الأسود يؤمّن ملكه أيضًا.",
+      "fr": "Noir met aussi son roi en sécurité."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "ساميش",
+      "fr": "Variante Sämisch"
+     },
+     "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "g6",
+      "Nc3",
+      "Bg7",
+      "e4",
+      "d6",
+      "f3",
+      "O-O",
+      "Be3",
+      "e5"
+     ],
+     "note": {
+      "ar": "f3 يدعم e4 والأسود يضرب بـ e5.",
+      "fr": "f3 soutient e4 et Noir frappe avec e5."
+     }
+    },
+    {
+     "name": {
+      "ar": "الفيانكيتو",
+      "fr": "Fianchetto"
+     },
+     "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "g6",
+      "g3",
+      "Bg7",
+      "Bg2",
+      "O-O",
+      "Nc3",
+      "d6",
+      "Nf3",
+      "Nbd7"
+     ],
+     "note": {
+      "ar": "لعبة أهدأ بالفيلين على القطر.",
+      "fr": "Jeu plus calme avec les fous en fianchetto."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "مهاجمة المركز قبل إنهاء التطوير.",
+     "fr": "Attaquer le centre avant d’avoir fini de se développer."
+    },
+    {
+     "ar": "نسيان التبييت قبل بدء الهجوم على الجناح.",
+     "fr": "Oublier de roquer avant l’attaque sur l’aile."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  },
+  {
+   "id": "qgd",
+   "side": "black",
+   "level": 2,
+   "eco": "D37",
+   "name": {
+    "ar": "رفض لعبة الوزير",
+    "fr": "Gambit dame refusé",
+    "en": "Queen's Gambit Declined"
+   },
+   "history": {
+    "ar": "من أصلب الدفاعات: يتمسك الأسود بالبيدق d5 ويبني مركزًا متينًا.",
+    "fr": "Une des défenses les plus solides : Noir garde le pion d5 et bâtit un centre robuste."
+   },
+   "line": [
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يحتل المركز ويواجه بيدق d4.",
+      "fr": "d5 occupe le centre et fait face au pion d4."
+     }
+    },
+    {
+     "san": "c4",
+     "idea": {
+      "ar": "c4 يهاجم المركز الأسود ويعرض بيدقًا لاستدراج d5.",
+      "fr": "c4 attaque le centre noir et met la pression sur d5."
+     }
+    },
+    {
+     "san": "e6",
+     "idea": {
+      "ar": "e6 يدعم d5 دون أن يقبل البيدق.",
+      "fr": "e6 soutient d5 sans accepter le pion."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "Bg5",
+     "idea": {
+      "ar": "الفيل إلى g5 يضغط على الحصان f6 المدافع عن d5/e4.",
+      "fr": "Le fou en g5 clouant la pression sur le cavalier f6."
+     }
+    },
+    {
+     "san": "Be7",
+     "idea": {
+      "ar": "الفيل إلى e7 يستعد للتبييت.",
+      "fr": "Le fou en e7 prépare le roque."
+     }
+    },
+    {
+     "san": "e3",
+     "idea": {
+      "ar": "e3 يفتح الطريق لفيل f1 ويدعم المركز.",
+      "fr": "e3 ouvre la voie au fou f1 et soutient le centre."
+     }
+    },
+    {
+     "san": "O-O",
+     "idea": {
+      "ar": "التبييت: الأسود يؤمّن ملكه أيضًا.",
+      "fr": "Noir met aussi son roi en sécurité."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "التبادل",
+      "fr": "Variante d’échange"
+     },
+     "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "e6",
+      "Nc3",
+      "Nf6",
+      "cxd5",
+      "exd5",
+      "Bg5",
+      "Be7",
+      "e3",
+      "c6"
+     ],
+     "note": {
+      "ar": "بنية بيادق واضحة وخطط معروفة.",
+      "fr": "Structure claire et plans connus."
+     }
+    },
+    {
+     "name": {
+      "ar": "مع Nf3 و Bf4",
+      "fr": "Avec Cf3 et Ff4"
+     },
+     "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "e6",
+      "Nc3",
+      "Nf6",
+      "Nf3",
+      "Be7",
+      "Bf4",
+      "O-O",
+      "e3"
+     ],
+     "note": {
+      "ar": "الأبيض يتجنب Bg5 ويطوّر بهدوء.",
+      "fr": "Blanc évite Fg5 et se développe calmement."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "فيل c8 محبوس: يجب إيجاد خطة لتحريره بـ c5 أو b6.",
+     "fr": "Le fou c8 reste enfermé : il faut le libérer par c5 ou b6."
+    },
+    {
+     "ar": "تبديل الأفيال دون ضرورة والتخلي عن المركز.",
+     "fr": "Échanger les fous sans raison et lâcher le centre."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  },
+  {
+   "id": "slav",
+   "side": "black",
+   "level": 2,
+   "eco": "D11",
+   "name": {
+    "ar": "الدفاع السلافي",
+    "fr": "Défense slave",
+    "en": "Slav Defense"
+   },
+   "history": {
+    "ar": "سُمّي لأن أساتذة سلافيين (من تشيكيا وغيرها) طوّروه في عشرينيات القرن العشرين. يدعم d5 بـ c6 ويُبقي الفيل حرًا.",
+    "fr": "Nommée car développée par des maîtres slaves dans les années 1920. c6 soutient d5 et laisse le fou libre."
+   },
+   "line": [
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يحتل المركز ويواجه بيدق d4.",
+      "fr": "d5 occupe le centre et fait face au pion d4."
+     }
+    },
+    {
+     "san": "c4",
+     "idea": {
+      "ar": "c4 يهاجم المركز الأسود ويعرض بيدقًا لاستدراج d5.",
+      "fr": "c4 attaque le centre noir et met la pression sur d5."
+     }
+    },
+    {
+     "san": "c6",
+     "idea": {
+      "ar": "c6 يدعم d5 ويعدّ قاعدة صلبة.",
+      "fr": "c6 soutient d5 et prépare une structure solide."
+     }
+    },
+    {
+     "san": "Nf3",
+     "idea": {
+      "ar": "الحصان يخرج إلى f3: يهاجم e5 ويقرّب التبييت.",
+      "fr": "Le cavalier sort en f3 : il attaque e5 et prépare le roque."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "dxc4",
+     "idea": {
+      "ar": "الأسود يقبل البيدق مع دعم b5.",
+      "fr": "Noir prend le pion avec soutien en b5."
+     }
+    },
+    {
+     "san": "a4",
+     "idea": {
+      "ar": "a4 يمنع ...b5 ويحافظ على استرجاع البيدق.",
+      "fr": "a4 empêche ...b5 et prépare la reprise du pion."
+     }
+    },
+    {
+     "san": "Bf5",
+     "idea": {
+      "ar": "الفيل يخرج إلى f5 قبل e6 لكي لا يُحبس خلف البيادق.",
+      "fr": "Le fou sort en f5 avant e6 pour ne pas rester enfermé."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "التبادل",
+      "fr": "Variante d’échange"
+     },
+     "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "c6",
+      "cxd5",
+      "cxd5",
+      "Nc3",
+      "Nf6",
+      "Bf4",
+      "Nc6"
+     ],
+     "note": {
+      "ar": "بنية متماثلة وخطط واضحة.",
+      "fr": "Structure symétrique, plans clairs."
+     }
+    },
+    {
+     "name": {
+      "ar": "مع e3",
+      "fr": "Avec e3"
+     },
+     "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "c6",
+      "Nf3",
+      "Nf6",
+      "e3",
+      "Bf5",
+      "Nc3",
+      "e6",
+      "Nh4",
+      "Bg6"
+     ],
+     "note": {
+      "ar": "الأسود يخرج الفيل قبل e6.",
+      "fr": "Noir sort le fou avant e6."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "تحريك e6 قبل الفيل c8.",
+     "fr": "Jouer e6 avant le fou c8."
+    },
+    {
+     "ar": "التمسك بالبيدق c4 بأي ثمن.",
+     "fr": "Vouloir garder à tout prix le pion c4."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  },
+  {
+   "id": "nimzo",
+   "side": "black",
+   "level": 3,
+   "eco": "E32",
+   "name": {
+    "ar": "الدفاع الهندي النمزوفيتشي",
+    "fr": "Défense Nimzo-indienne",
+    "en": "Nimzo-Indian Defense"
+   },
+   "history": {
+    "ar": "ابتكرها آرون نيمتسوفيتش في العشرينيات. الفيل b4 يضغط على c3 ويمنع e4.",
+    "fr": "Imaginée par Aron Nimzowitsch dans les années 1920. Le fou b4 cloue c3 et empêche e4."
+   },
+   "line": [
+    {
+     "san": "d4",
+     "idea": {
+      "ar": "d4 يضرب المركز ويفتح الخطوط للقطع.",
+      "fr": "d4 frappe le centre et ouvre les lignes."
+     }
+    },
+    {
+     "san": "Nf6",
+     "idea": {
+      "ar": "الحصان إلى f6 يطوّر قطعة ويهاجم المركز.",
+      "fr": "Le cavalier en f6 se développe et attaque le centre."
+     }
+    },
+    {
+     "san": "c4",
+     "idea": {
+      "ar": "c4 يهاجم المركز الأسود ويعرض بيدقًا لاستدراج d5.",
+      "fr": "c4 attaque le centre noir et met la pression sur d5."
+     }
+    },
+    {
+     "san": "e6",
+     "idea": {
+      "ar": "e6 يفتح الطريق للفيل ويحضّر التبييت.",
+      "fr": "e6 ouvre la voie au fou et prépare le roque."
+     }
+    },
+    {
+     "san": "Nc3",
+     "idea": {
+      "ar": "الحصان إلى c3 يدعم المركز ويطوّر قطعة.",
+      "fr": "Le cavalier en c3 soutient le centre et se développe."
+     }
+    },
+    {
+     "san": "Bb4",
+     "idea": {
+      "ar": "الفيل يضغط على c3 ويمنع e4 (التثبيت).",
+      "fr": "Le fou cloue c3 et empêche e4."
+     }
+    },
+    {
+     "san": "e3",
+     "idea": {
+      "ar": "e3 يؤمّن المركز ويفتح الفيل f1.",
+      "fr": "e3 renforce le centre et libère le fou f1."
+     }
+    },
+    {
+     "san": "O-O",
+     "idea": {
+      "ar": "التبييت: الأسود يؤمّن ملكه أيضًا.",
+      "fr": "Noir met aussi son roi en sécurité."
+     }
+    },
+    {
+     "san": "Bd3",
+     "idea": {
+      "ar": "الفيل إلى d3 يطوّر قطعة نحو الملك.",
+      "fr": "Le fou en d3 vise le roque adverse."
+     }
+    },
+    {
+     "san": "d5",
+     "idea": {
+      "ar": "d5 يتحدّى المركز.",
+      "fr": "d5 conteste le centre."
+     }
+    }
+   ],
+   "variations": [
+    {
+     "name": {
+      "ar": "الكلاسيكية",
+      "fr": "Variante classique"
+     },
+     "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "e6",
+      "Nc3",
+      "Bb4",
+      "Qc2",
+      "O-O",
+      "a3",
+      "Bxc3+",
+      "Qxc3",
+      "b6"
+     ],
+     "note": {
+      "ar": "الأبيض يتفادى تضاعف البيادق.",
+      "fr": "Blanc évite les pions doublés."
+     }
+    },
+    {
+     "name": {
+      "ar": "ساميش",
+      "fr": "Variante Sämisch"
+     },
+     "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "e6",
+      "Nc3",
+      "Bb4",
+      "a3",
+      "Bxc3+",
+      "bxc3",
+      "c5"
+     ],
+     "note": {
+      "ar": "الأبيض يتقبل بيادق مضاعفة مقابل الفيلين.",
+      "fr": "Blanc accepte les pions doublés pour la paire de fous."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "ar": "تبديل الفيل b4 على c3 دون سبب.",
+     "fr": "Échanger le fou b4 en c3 sans raison."
+    },
+    {
+     "ar": "نسيان أن e4 ممنوع بسبب التثبيت.",
+     "fr": "Oublier que e4 est gêné par le clouage."
+    }
+   ],
+   "exercises": [
+    {
+     "level": 1,
+     "ply": 1
+    },
+    {
+     "level": 1,
+     "ply": 3
+    },
+    {
+     "level": 2,
+     "ply": 5
+    },
+    {
+     "level": 3,
+     "ply": 7
+    },
+    {
+     "level": 3,
+     "ply": 9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1700 @@
+{
+ "lessons": [
+  {
+   "id": "str-center",
+   "topic": "strategy",
+   "level": 1,
+   "order": 1,
+   "title": {
+    "ar": "السيطرة على المركز",
+    "fr": "Le contrôle du centre"
+   },
+   "summary": {
+    "ar": "المربعات d4 وe4 وd5 وe5 هي الأهم.",
+    "fr": "Les cases d4, e4, d5, e5 sont les plus importantes."
+   },
+   "steps": [
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+     "text": {
+      "ar": "المربعات المركزية الأربعة d4 وe4 وd5 وe5 هي قلب الرقعة. القطع في المركز تغطي مربعات أكثر.",
+      "fr": "Les quatre cases centrales d4, e4, d5, e5 sont le cœur de l’échiquier. Une pièce centrale contrôle plus de cases."
+     },
+     "marks": [
+      "d4",
+      "e4",
+      "d5",
+      "e5"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+     "answers": [
+      "d4",
+      "e4",
+      "d5",
+      "e5"
+     ],
+     "prompt": {
+      "ar": "المس مربعًا من المربعات المركزية الأربعة.",
+      "fr": "Touche l’une des quatre cases centrales."
+     },
+     "hint": {
+      "ar": "الأعمدة d وe، الصفان 4 و5.",
+      "fr": "Colonnes d et e, rangées 4 et 5."
+     },
+     "why": {
+      "ar": "هذه المربعات الأربعة هي المركز.",
+      "fr": "Ces quatre cases forment le centre."
+     },
+     "check": "center"
+    },
+    {
+     "type": "move",
+     "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+     "goal": "san",
+     "prompt": {
+      "ar": "العب نقلة تقاتل بها على المركز.",
+      "fr": "Joue un coup qui lutte pour le centre."
+     },
+     "hint": {
+      "ar": "بيدق d أو حصان يهاجم e5/d4.",
+      "fr": "Le pion d, ou un cavalier qui surveille le centre."
+     },
+     "why": {
+      "ar": "Nf3 وNc3 وd4 تضغط على المركز.",
+      "fr": "Cf3, Cc3 et d4 agissent sur le centre."
+     },
+     "accept": [
+      "d4",
+      "Nf3",
+      "Nc3"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "لماذا المركز مهم؟",
+      "fr": "Pourquoi le centre est-il important ?"
+     },
+     "options": [
+      {
+       "ar": "القطع فيه تتحرك نحو كل الجهات",
+       "fr": "Les pièces y rayonnent vers tous les secteurs"
+      },
+      {
+       "ar": "لأن الملك يعيش هناك",
+       "fr": "Le roi y vit"
+      },
+      {
+       "ar": "لا أهمية له",
+       "fr": "Aucune importance"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "القطع المركزية أقوى.",
+      "fr": "Les pièces centrales sont plus actives."
+     }
+    },
+    {
+     "q": {
+      "ar": "أي مربع مركزي؟",
+      "fr": "Quelle case est centrale ?"
+     },
+     "options": [
+      {
+       "ar": "e4",
+       "fr": "e4"
+      },
+      {
+       "ar": "a1",
+       "fr": "a1"
+      },
+      {
+       "ar": "h8",
+       "fr": "h8"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "e4 من الأربعة.",
+      "fr": "e4 est l’une des quatre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-development",
+   "topic": "strategy",
+   "level": 1,
+   "order": 2,
+   "title": {
+    "ar": "تطوير القطع",
+    "fr": "Le développement"
+   },
+   "summary": {
+    "ar": "أخرج الحصانين والفيلين بسرعة.",
+    "fr": "Sortez vite cavaliers et fous."
+   },
+   "steps": [
+    {
+     "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+     "text": {
+      "ar": "طوّر القطع الصغيرة (الأحصنة والأفيلة) أولًا، ولا تحرك القطعة نفسها مرتين في الافتتاحية دون سبب.",
+      "fr": "Développez d’abord les pièces mineures (cavaliers et fous) et ne bougez pas deux fois la même sans raison."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+     "goal": "san",
+     "prompt": {
+      "ar": "طوّر قطعة صغيرة.",
+      "fr": "Développe une pièce mineure."
+     },
+     "hint": {
+      "ar": "الفيل أو الحصان الثاني.",
+      "fr": "Le fou ou l’autre cavalier."
+     },
+     "why": {
+      "ar": "الفيل والحصان الباقيان يخرجان إلى مربعات نشطة.",
+      "fr": "Fou ou cavalier restant sortent sur de bonnes cases."
+     },
+     "accept": [
+      "Bc4",
+      "Bb5",
+      "Nc3"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما القطع التي نطوّرها أولًا؟",
+      "fr": "Quelles pièces développe-t-on d’abord ?"
+     },
+     "options": [
+      {
+       "ar": "الأحصنة والأفيلة",
+       "fr": "Cavaliers et fous"
+      },
+      {
+       "ar": "الرخان",
+       "fr": "Les tours"
+      },
+      {
+       "ar": "الملك",
+       "fr": "Le roi"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "القطع الصغيرة أولًا.",
+      "fr": "Les pièces mineures d’abord."
+     }
+    },
+    {
+     "q": {
+      "ar": "ماذا نتجنب في الافتتاحية؟",
+      "fr": "Que faut-il éviter ?"
+     },
+     "options": [
+      {
+       "ar": "تحريك القطعة نفسها مرارًا",
+       "fr": "Bouger la même pièce plusieurs fois"
+      },
+      {
+       "ar": "التطوير",
+       "fr": "Développer"
+      },
+      {
+       "ar": "التبييت",
+       "fr": "Roquer"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نضيع الوقت.",
+      "fr": "On perd du temps."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-kingsafety",
+   "topic": "strategy",
+   "level": 1,
+   "order": 3,
+   "title": {
+    "ar": "أمان الملك",
+    "fr": "La sécurité du roi"
+   },
+   "summary": {
+    "ar": "بيّت مبكرًا لتحمي الملك.",
+    "fr": "Roquez tôt pour protéger le roi."
+   },
+   "steps": [
+    {
+     "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 6 5",
+     "text": {
+      "ar": "الملك في الوسط معرّض للخطر. التبييت يضعه خلف البيادق ويقرّب الرخ من المعركة.",
+      "fr": "Le roi au centre est en danger. Le roque le met à l’abri derrière ses pions et amène la tour dans le jeu."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 6 5",
+     "goal": "san",
+     "prompt": {
+      "ar": "بيّت لحماية الملك.",
+      "fr": "Roque pour protéger ton roi."
+     },
+     "hint": {
+      "ar": "الملك يذهب إلى g1.",
+      "fr": "Le roi va en g1."
+     },
+     "why": {
+      "ar": "O-O يحمي الملك ويفعّل الرخ.",
+      "fr": "O-O met le roi à l’abri et active la tour."
+     },
+     "accept": [
+      "O-O"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "لماذا نبيّت؟",
+      "fr": "Pourquoi roquer ?"
+     },
+     "options": [
+      {
+       "ar": "لحماية الملك وتفعيل الرخ",
+       "fr": "Protéger le roi et activer la tour"
+      },
+      {
+       "ar": "لأكل البيادق",
+       "fr": "Pour prendre des pions"
+      },
+      {
+       "ar": "لا سبب",
+       "fr": "Aucune raison"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "سلامة + نشاط.",
+      "fr": "Sécurité + activité."
+     }
+    },
+    {
+     "q": {
+      "ar": "أين يكون الملك بعد التبييت القصير؟",
+      "fr": "Où est le roi après le petit roque ?"
+     },
+     "options": [
+      {
+       "ar": "g1 / g8",
+       "fr": "g1 / g8"
+      },
+      {
+       "ar": "e4",
+       "fr": "e4"
+      },
+      {
+       "ar": "a1",
+       "fr": "a1"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "على الجناح خلف البيادق.",
+      "fr": "Sur l’aile, derrière les pions."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-openfiles",
+   "topic": "strategy",
+   "level": 2,
+   "order": 4,
+   "title": {
+    "ar": "الأعمدة المفتوحة",
+    "fr": "Les colonnes ouvertes"
+   },
+   "summary": {
+    "ar": "عمود بلا بيادق: طريق سريع للرخ.",
+    "fr": "Colonne sans pion : autoroute pour la tour."
+   },
+   "steps": [
+    {
+     "fen": "r4rk1/pp3ppp/8/8/8/8/PP3PPP/R4RK1 w - - 0 1",
+     "text": {
+      "ar": "العمود المفتوح لا يحتوي بيادق. الرخ هناك يخترق معسكر الخصم. هنا الأعمدة c وd وe مفتوحة.",
+      "fr": "Une colonne ouverte ne contient aucun pion. La tour y pénètre dans le camp adverse. Ici, les colonnes c, d, e sont ouvertes."
+     },
+     "marks": [
+      "c1",
+      "d1",
+      "e1"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "r4rk1/pp3ppp/8/8/8/8/PP3PPP/R4RK1 w - - 0 1",
+     "answers": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "c8",
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8"
+     ],
+     "prompt": {
+      "ar": "المس مربعًا على عمود مفتوح.",
+      "fr": "Touche une case d’une colonne ouverte."
+     },
+     "hint": {
+      "ar": "أعمدة بلا بيادق: c وd وe.",
+      "fr": "Les colonnes sans pions : c, d, e."
+     },
+     "why": {
+      "ar": "c وd وe خالية من البيادق.",
+      "fr": "c, d et e n’ont aucun pion."
+     },
+     "check": "open-file"
+    },
+    {
+     "type": "move",
+     "fen": "r4rk1/pp3ppp/8/8/8/8/PP3PPP/R4RK1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "ضع رخًا على عمود مفتوح.",
+      "fr": "Place une tour sur une colonne ouverte."
+     },
+     "hint": {
+      "ar": "رخ إلى c أو d أو e.",
+      "fr": "Tour en c, d ou e."
+     },
+     "why": {
+      "ar": "الرخ على عمود مفتوح أنشط.",
+      "fr": "La tour est plus active sur une colonne ouverte."
+     },
+     "accept": [
+      "Rac1",
+      "Rfc1",
+      "Rad1",
+      "Rfd1",
+      "Rae1",
+      "Rfe1"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما العمود المفتوح؟",
+      "fr": "Qu’est-ce qu’une colonne ouverte ?"
+     },
+     "options": [
+      {
+       "ar": "بلا بيادق",
+       "fr": "Sans aucun pion"
+      },
+      {
+       "ar": "فيه ملك",
+       "fr": "Avec le roi"
+      },
+      {
+       "ar": "على الحافة",
+       "fr": "Au bord"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا بيادق من اللونين.",
+      "fr": "Aucun pion des deux camps."
+     }
+    },
+    {
+     "q": {
+      "ar": "أي قطعة تحب الأعمدة المفتوحة؟",
+      "fr": "Quelle pièce aime les colonnes ouvertes ?"
+     },
+     "options": [
+      {
+       "ar": "الرخ",
+       "fr": "La tour"
+      },
+      {
+       "ar": "الحصان",
+       "fr": "Le cavalier"
+      },
+      {
+       "ar": "البيدق",
+       "fr": "Le pion"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الرخ قطعة خط.",
+      "fr": "La tour est une pièce de ligne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-weaksquares",
+   "topic": "strategy",
+   "level": 2,
+   "order": 5,
+   "title": {
+    "ar": "المربعات الضعيفة",
+    "fr": "Les cases faibles"
+   },
+   "summary": {
+    "ar": "مربع لا يستطيع بيدق الخصم حمايته.",
+    "fr": "Une case qu’aucun pion adverse ne peut plus défendre."
+   },
+   "steps": [
+    {
+     "fen": "r1bq1rk1/pp3ppp/2p1p3/8/8/2N2N2/PPP2PPP/R1BQ1RK1 w - - 0 1",
+     "text": {
+      "ar": "المربع الضعيف لا يمكن لأي بيدق للخصم أن يهاجمه بعد الآن. هنا الأسود لا بيدق له على العمودين c وe في الصف السابع: المربع d6 ضعيف.",
+      "fr": "Une case faible ne peut plus être attaquée par un pion adverse. Ici, les Noirs n’ont plus de pion c7 ni e7 : la case d6 est faible."
+     },
+     "marks": [
+      "d6"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "r1bq1rk1/pp3ppp/2p1p3/8/8/2N2N2/PPP2PPP/R1BQ1RK1 w - - 0 1",
+     "answers": [
+      "d6"
+     ],
+     "prompt": {
+      "ar": "المس المربع الضعيف عند الأسود.",
+      "fr": "Touche la case faible du camp noir."
+     },
+     "hint": {
+      "ar": "لا بيدق أسود يستطيع مهاجمة هذا المربع.",
+      "fr": "Aucun pion noir ne peut l’attaquer."
+     },
+     "why": {
+      "ar": "d6: لا بيدق على c7 أو e7.",
+      "fr": "d6 : plus de pion c7 ni e7."
+     },
+     "check": "weak"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "لماذا المربع الضعيف مفيد لك؟",
+      "fr": "Pourquoi une case faible est-elle utile ?"
+     },
+     "options": [
+      {
+       "ar": "قطعتك تستقر فيه بأمان من البيادق",
+       "fr": "Ta pièce s’y installe à l’abri des pions"
+      },
+      {
+       "ar": "يربح بيدقًا",
+       "fr": "Elle gagne un pion"
+      },
+      {
+       "ar": "لا فائدة",
+       "fr": "Inutile"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "البيادق هي التي تطرد القطع.",
+      "fr": "Ce sont les pions qui chassent les pièces."
+     }
+    },
+    {
+     "q": {
+      "ar": "كيف تصبح المربعات ضعيفة؟",
+      "fr": "Comment une case devient-elle faible ?"
+     },
+     "options": [
+      {
+       "ar": "بتقدم البيادق",
+       "fr": "Par l’avance des pions"
+      },
+      {
+       "ar": "بتحريك الملك",
+       "fr": "En bougeant le roi"
+      },
+      {
+       "ar": "بالتبييت",
+       "fr": "Par le roque"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "البيدق لا يعود للخلف.",
+      "fr": "Un pion ne recule jamais."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-pawnstructure",
+   "topic": "strategy",
+   "level": 2,
+   "order": 6,
+   "title": {
+    "ar": "بنية البيادق",
+    "fr": "La structure de pions"
+   },
+   "summary": {
+    "ar": "البيادق لا تعود للخلف؛ مواقعها هي أساس الخطة.",
+    "fr": "Les pions ne reculent pas : leur placement fonde le plan."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/8/8/3P4/4P3/5P1P/6K1 w - - 0 1",
+     "text": {
+      "ar": "البيدق المحمي ببيدق آخر قوي. السلسلة d4–e3–f2: القاعدة f2 هي نقطة الضعف المستهدفة عادةً.",
+      "fr": "Un pion protégé par un pion est solide. Dans la chaîne d4–e3–f2, la base f2 est la cible habituelle."
+     },
+     "arrows": [
+      "e3d4",
+      "f2e3"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/8/8/8/3P4/4P3/5P1P/6K1 w - - 0 1",
+     "answers": [
+      "d4",
+      "e3"
+     ],
+     "prompt": {
+      "ar": "المس البيادق التي يحميها بيدق آخر.",
+      "fr": "Touche les pions protégés par un autre pion."
+     },
+     "hint": {
+      "ar": "انظر إلى من يحمي من.",
+      "fr": "Regarde qui protège qui."
+     },
+     "why": {
+      "ar": "d4 يحميه e3، وe3 يحميه f2.",
+      "fr": "d4 est protégé par e3, e3 par f2."
+     },
+     "check": "pawn-protected"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما سلسلة البيادق؟",
+      "fr": "Qu’est-ce qu’une chaîne de pions ?"
+     },
+     "options": [
+      {
+       "ar": "بيادق تحمي بعضها قطريًا",
+       "fr": "Des pions qui se protègent en diagonale"
+      },
+      {
+       "ar": "بيادق على عمود واحد",
+       "fr": "Des pions sur la même colonne"
+      },
+      {
+       "ar": "بيادق منفردة",
+       "fr": "Des pions isolés"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "كل بيدق يحمي الذي أمامه.",
+      "fr": "Chacun protège le suivant."
+     }
+    },
+    {
+     "q": {
+      "ar": "أين تهاجم السلسلة؟",
+      "fr": "Où attaque-t-on la chaîne ?"
+     },
+     "options": [
+      {
+       "ar": "قاعدتها",
+       "fr": "Sa base"
+      },
+      {
+       "ar": "رأسها",
+       "fr": "Sa tête"
+      },
+      {
+       "ar": "لا تهاجم",
+       "fr": "On ne l’attaque pas"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "القاعدة لا يحميها بيدق.",
+      "fr": "La base n’est protégée par aucun pion."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-isolated",
+   "topic": "strategy",
+   "level": 2,
+   "order": 7,
+   "title": {
+    "ar": "البيدق المعزول",
+    "fr": "Le pion isolé"
+   },
+   "summary": {
+    "ar": "لا بيدق صديق على العمودين المجاورين.",
+    "fr": "Aucun pion ami sur les colonnes voisines."
+   },
+   "steps": [
+    {
+     "fen": "4k3/pp3ppp/8/8/3P4/8/PP3PPP/6K1 w - - 0 1",
+     "text": {
+      "ar": "البيدق المعزول لا يستطيع بيدق آخر حمايته؛ تحتاج القطع لحمايته. المربع أمامه نقطة استقرار للخصم.",
+      "fr": "Le pion isolé ne peut être protégé par un pion : il faut des pièces. La case devant lui est un bon poste pour l’adversaire."
+     },
+     "marks": [
+      "d4"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/pp3ppp/8/8/3P4/8/PP3PPP/6K1 w - - 0 1",
+     "answers": [
+      "d4"
+     ],
+     "prompt": {
+      "ar": "المس البيدق المعزول.",
+      "fr": "Touche le pion isolé."
+     },
+     "hint": {
+      "ar": "لا بيادق على c وe.",
+      "fr": "Pas de pion en c ni en e."
+     },
+     "why": {
+      "ar": "d4 بلا جيران على c وe.",
+      "fr": "d4 n’a pas de voisin en c ou e."
+     },
+     "check": "isolated"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما البيدق المعزول؟",
+      "fr": "Qu’est-ce qu’un pion isolé ?"
+     },
+     "options": [
+      {
+       "ar": "بلا بيدق صديق على الأعمدة المجاورة",
+       "fr": "Sans pion ami sur les colonnes voisines"
+      },
+      {
+       "ar": "بيدق متقدم",
+       "fr": "Un pion avancé"
+      },
+      {
+       "ar": "بيدق محمي",
+       "fr": "Un pion protégé"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "هذا هو التعريف.",
+      "fr": "C’est la définition."
+     }
+    },
+    {
+     "q": {
+      "ar": "لماذا هو ضعف؟",
+      "fr": "Pourquoi est-ce une faiblesse ?"
+     },
+     "options": [
+      {
+       "ar": "تحميه القطع فقط",
+       "fr": "Seules les pièces peuvent le défendre"
+      },
+      {
+       "ar": "لا يتحرك",
+       "fr": "Il ne bouge pas"
+      },
+      {
+       "ar": "ليس ضعفًا",
+       "fr": "Ce n’est pas une faiblesse"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "القطع مقيدة بحمايته.",
+      "fr": "Les pièces sont attachées à sa défense."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-doubled",
+   "topic": "strategy",
+   "level": 2,
+   "order": 8,
+   "title": {
+    "ar": "البيادق المضاعفة",
+    "fr": "Les pions doublés"
+   },
+   "summary": {
+    "ar": "بيدقان لنفس اللون على عمود واحد.",
+    "fr": "Deux pions de même couleur sur la même colonne."
+   },
+   "steps": [
+    {
+     "fen": "4k3/8/8/8/2P5/2P5/PP3PPP/6K1 w - - 0 1",
+     "text": {
+      "ar": "البيادق المضاعفة تعيق بعضها ولا تحمي بعضها. غالبًا ضعف، وأحيانًا تُعوّض بعمود مفتوح.",
+      "fr": "Les pions doublés se gênent et ne se protègent pas. Souvent une faiblesse, parfois compensée par une colonne ouverte."
+     },
+     "marks": [
+      "c3",
+      "c4"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/8/8/8/2P5/2P5/PP3PPP/6K1 w - - 0 1",
+     "answers": [
+      "c3",
+      "c4"
+     ],
+     "prompt": {
+      "ar": "المس البيدقين المضاعفين.",
+      "fr": "Touche les deux pions doublés."
+     },
+     "hint": {
+      "ar": "بيدقان على عمود واحد.",
+      "fr": "Deux pions sur la même colonne."
+     },
+     "why": {
+      "ar": "c3 وc4 على عمود c.",
+      "fr": "c3 et c4 sont sur la colonne c."
+     },
+     "check": "doubled"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما البيادق المضاعفة؟",
+      "fr": "Que sont des pions doublés ?"
+     },
+     "options": [
+      {
+       "ar": "بيدقان على عمود واحد",
+       "fr": "Deux pions sur une colonne"
+      },
+      {
+       "ar": "بيدقان متجاوران",
+       "fr": "Deux pions côte à côte"
+      },
+      {
+       "ar": "بيدقان في الزاوية",
+       "fr": "Deux pions dans un coin"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "عمود واحد.",
+      "fr": "Une seule colonne."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما سلبياتها؟",
+      "fr": "Leur défaut ?"
+     },
+     "options": [
+      {
+       "ar": "لا تحمي بعضها",
+       "fr": "Elles ne se protègent pas"
+      },
+      {
+       "ar": "تتحرك بسرعة",
+       "fr": "Elles avancent vite"
+      },
+      {
+       "ar": "لا سلبيات",
+       "fr": "Aucun"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "بيدق لا يحمي من خلفه.",
+      "fr": "Un pion ne protège pas celui qui est derrière."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-passed",
+   "topic": "strategy",
+   "level": 2,
+   "order": 9,
+   "title": {
+    "ar": "البيدق الحر",
+    "fr": "Le pion passé"
+   },
+   "summary": {
+    "ar": "لا بيدق للخصم أمامه أو على الأعمدة المجاورة.",
+    "fr": "Aucun pion adverse devant lui ni sur les colonnes voisines."
+   },
+   "steps": [
+    {
+     "fen": "4k3/pp3ppp/8/3P4/8/8/PP3PPP/6K1 w - - 0 1",
+     "text": {
+      "ar": "البيدق الحر لا يستطيع بيدق للخصم إيقافه، فقط القطع. دفعه نحو التتويج سلاح قوي في النهايات.",
+      "fr": "Aucun pion adverse ne peut l’arrêter, seules les pièces le peuvent. Le pousser vers la promotion est une arme en finale."
+     },
+     "marks": [
+      "d5"
+     ],
+     "arrows": [
+      "d5d8"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/pp3ppp/8/3P4/8/8/PP3PPP/6K1 w - - 0 1",
+     "answers": [
+      "d5"
+     ],
+     "prompt": {
+      "ar": "المس البيدق الحر.",
+      "fr": "Touche le pion passé."
+     },
+     "hint": {
+      "ar": "لا بيادق سوداء على c وd وe.",
+      "fr": "Pas de pion noir en c, d, e."
+     },
+     "why": {
+      "ar": "d5 بلا عائق من البيادق.",
+      "fr": "d5 est libre de tout pion adverse."
+     },
+     "check": "passed"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "متى يكون البيدق حرًا؟",
+      "fr": "Quand un pion est-il passé ?"
+     },
+     "options": [
+      {
+       "ar": "لا بيدق معادٍ أمامه أو بجانبه",
+       "fr": "Aucun pion adverse devant ou à côté"
+      },
+      {
+       "ar": "عندما يكون محميًا",
+       "fr": "Quand il est protégé"
+      },
+      {
+       "ar": "عندما يكون على الحافة",
+       "fr": "Au bord"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "هذا هو الشرط.",
+      "fr": "C’est la condition."
+     }
+    },
+    {
+     "q": {
+      "ar": "ماذا نفعل بالبيدق الحر؟",
+      "fr": "Que fait-on d’un pion passé ?"
+     },
+     "options": [
+      {
+       "ar": "ندفعه وندعمه",
+       "fr": "On le pousse en le soutenant"
+      },
+      {
+       "ar": "نتركه",
+       "fr": "On l’ignore"
+      },
+      {
+       "ar": "نضحي به دائمًا",
+       "fr": "On le sacrifie toujours"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "يصبح خطيرًا.",
+      "fr": "Il devient dangereux."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-outposts",
+   "topic": "strategy",
+   "level": 3,
+   "order": 10,
+   "title": {
+    "ar": "المراكز المتقدمة",
+    "fr": "Les avant-postes"
+   },
+   "summary": {
+    "ar": "مربع محمي ببيدقك ولا يطرده بيدق الخصم.",
+    "fr": "Une case protégée par ton pion et inaccessible aux pions adverses."
+   },
+   "steps": [
+    {
+     "fen": "r3k2r/pp3ppp/3p4/8/2P5/5N2/PP3PPP/R3K2R w KQkq - 0 1",
+     "text": {
+      "ar": "الحصان على d5 هنا: بيدق c4 يحميه، ولا بيدق أسود على c أو e يستطيع طرده. هذا هو الحصان المثالي.",
+      "fr": "Un cavalier en d5 ici : le pion c4 le protège, et aucun pion noir en c ou e ne peut le chasser. C’est l’idéal."
+     },
+     "marks": [
+      "d5"
+     ],
+     "arrows": [
+      "c4d5"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "r3k2r/pp3ppp/3p4/8/2P5/5N2/PP3PPP/R3K2R w KQkq - 0 1",
+     "answers": [
+      "d5"
+     ],
+     "prompt": {
+      "ar": "المس المربع الذي يصلح كمركز متقدم للأبيض.",
+      "fr": "Touche la case qui est un avant-poste pour les Blancs."
+     },
+     "hint": {
+      "ar": "محمي ببيدق c4.",
+      "fr": "Protégée par le pion c4."
+     },
+     "why": {
+      "ar": "d5 محمي بـ c4 ولا يهاجمه بيدق أسود.",
+      "fr": "d5 est protégée par c4 et inattaquable par un pion noir."
+     },
+     "check": "outpost"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما شروط الموقع المتقدم؟",
+      "fr": "Conditions d’un avant-poste ?"
+     },
+     "options": [
+      {
+       "ar": "محمي ببيدق ولا يطرده بيدق",
+       "fr": "Protégé par un pion, inchassable par pion"
+      },
+      {
+       "ar": "في الزاوية",
+       "fr": "Dans un coin"
+      },
+      {
+       "ar": "قرب الملك",
+       "fr": "Près du roi"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "حماية + أمان.",
+      "fr": "Protection + sécurité."
+     }
+    },
+    {
+     "q": {
+      "ar": "أي قطعة تناسب الموقع؟",
+      "fr": "Quelle pièce y va le mieux ?"
+     },
+     "options": [
+      {
+       "ar": "الحصان",
+       "fr": "Le cavalier"
+      },
+      {
+       "ar": "البيدق",
+       "fr": "Le pion"
+      },
+      {
+       "ar": "الملك",
+       "fr": "Le roi"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الحصان يحب المركز.",
+      "fr": "Le cavalier adore ces cases."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-coordination",
+   "topic": "strategy",
+   "level": 3,
+   "order": 11,
+   "title": {
+    "ar": "تنسيق القطع",
+    "fr": "La coordination des pièces"
+   },
+   "summary": {
+    "ar": "القطع تعمل كفريق.",
+    "fr": "Les pièces jouent en équipe."
+   },
+   "steps": [
+    {
+     "fen": "r3k2r/ppp2ppp/8/8/8/8/PPP2PPP/R3K2R w KQkq - 0 1",
+     "text": {
+      "ar": "القطع المنسقة تحمي بعضها وتهاجم هدفًا واحدًا. التبييت يوصل الرخين ويحمي الملك في خطوة واحدة.",
+      "fr": "Des pièces coordonnées se protègent et visent le même objectif. Le roque relie les tours et protège le roi en un coup."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "r3k2r/ppp2ppp/8/8/8/8/PPP2PPP/R3K2R w KQkq - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "العب نقلة تربط الرخين وتؤمّن الملك.",
+      "fr": "Joue un coup qui relie les tours et met le roi à l’abri."
+     },
+     "hint": {
+      "ar": "التبييت.",
+      "fr": "Le roque."
+     },
+     "why": {
+      "ar": "بعد التبييت يتواصل الرخان.",
+      "fr": "Après le roque, les tours communiquent."
+     },
+     "accept": [
+      "O-O",
+      "O-O-O"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما معنى تنسيق القطع؟",
+      "fr": "Que signifie coordonner ?"
+     },
+     "options": [
+      {
+       "ar": "العمل معًا على هدف واحد",
+       "fr": "Agir ensemble vers un but"
+      },
+      {
+       "ar": "تحريك الكل",
+       "fr": "Tout bouger"
+      },
+      {
+       "ar": "أكل كل شيء",
+       "fr": "Tout prendre"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "فريق واحد.",
+      "fr": "Une équipe."
+     }
+    },
+    {
+     "q": {
+      "ar": "كيف تربط الرخين؟",
+      "fr": "Comment relier les tours ?"
+     },
+     "options": [
+      {
+       "ar": "بإخلاء الصف الأول (تطوير + تبييت)",
+       "fr": "Dégager la 1re rangée (développement + roque)"
+      },
+      {
+       "ar": "بتبديلهما",
+       "fr": "En les échangeant"
+      },
+      {
+       "ar": "بتحريك الملك للوسط",
+       "fr": "Roi au centre"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا قطع بينهما.",
+      "fr": "Plus de pièces entre elles."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-advantages",
+   "topic": "strategy",
+   "level": 3,
+   "order": 12,
+   "title": {
+    "ar": "المزايا المركزية",
+    "fr": "Les avantages positionnels"
+   },
+   "summary": {
+    "ar": "نشاط القطع، المساحة، بنية أفضل وثنائي الأفيلة.",
+    "fr": "Activité, espace, meilleure structure, paire de fous."
+   },
+   "steps": [
+    {
+     "fen": "4k3/pppp1ppp/8/8/8/5N2/PPPP1PPP/4K3 w - - 0 1",
+     "text": {
+      "ar": "الميزة الموضعية صغيرة لكنها ثابتة: حصان مركزي، ثنائي الأفيلة، مساحة أكبر، بنية أفضل. تُحوَّل لاحقًا إلى ربح.",
+      "fr": "Un avantage positionnel est petit mais durable : cavalier centralisé, paire de fous, espace, meilleure structure. On le convertit ensuite."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "4k3/pppp1ppp/8/8/8/5N2/PPPP1PPP/4K3 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "ضع الحصان في مركز الرقعة.",
+      "fr": "Place le cavalier au centre."
+     },
+     "hint": {
+      "ar": "المربع d4.",
+      "fr": "La case d4."
+     },
+     "why": {
+      "ar": "الحصان المركزي يغطي 8 مربعات.",
+      "fr": "Un cavalier central contrôle 8 cases."
+     },
+     "accept": [
+      "Nd4"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما الميزة الموضعية؟",
+      "fr": "Qu’est-ce qu’un avantage positionnel ?"
+     },
+     "options": [
+      {
+       "ar": "ميزة ثابتة غير مادية",
+       "fr": "Un atout durable non matériel"
+      },
+      {
+       "ar": "ربح وزير",
+       "fr": "Gagner une dame"
+      },
+      {
+       "ar": "كش مات",
+       "fr": "Un mat"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "لا يتعلق بعدد القطع.",
+      "fr": "Indépendant du nombre de pièces."
+     }
+    },
+    {
+     "q": {
+      "ar": "أي مثال على ميزة؟",
+      "fr": "Un exemple d’avantage ?"
+     },
+     "options": [
+      {
+       "ar": "ثنائي الأفيلة",
+       "fr": "La paire de fous"
+      },
+      {
+       "ar": "بيدق مضاعف",
+       "fr": "Un pion doublé"
+      },
+      {
+       "ar": "ملك في الوسط",
+       "fr": "Roi au centre"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "ثنائي الأفيلة قوي.",
+      "fr": "La paire de fous est forte."
+     }
+    }
+   ]
+  },
+  {
+   "id": "str-planning",
+   "topic": "strategy",
+   "level": 3,
+   "order": 13,
+   "title": {
+    "ar": "التخطيط والحساب",
+    "fr": "Planification et calcul"
+   },
+   "summary": {
+    "ar": "الشيكات أولًا، ثم الأكل، ثم التهديدات.",
+    "fr": "Échecs d’abord, puis captures, puis menaces."
+   },
+   "steps": [
+    {
+     "fen": "6k1/1b3ppp/8/R7/8/2R5/5P2/6K1 w - - 0 1",
+     "text": {
+      "ar": "قبل كل نقلة: ابحث عن الكشات، ثم الأكلات، ثم التهديدات، وتخيّل رد الخصم. هنا التفكير في الكشات يكشف مات في نقلتين.",
+      "fr": "Avant chaque coup : cherche les échecs, puis les captures, puis les menaces, et imagine la réponse adverse. Ici, regarder les échecs révèle un mat en deux."
+     },
+     "line": [
+      "Ra8+",
+      "Bxa8",
+      "Rc8#"
+     ],
+     "notes": [
+      {
+       "ar": "كش يجبر الرد.",
+       "fr": "Échec forcé."
+      },
+      {
+       "ar": "الفيل مجبر على الأكل.",
+       "fr": "Le fou doit prendre."
+      },
+      {
+       "ar": "كش مات على الصف الأخير.",
+       "fr": "Mat sur la dernière rangée."
+      }
+     ],
+     "win": true
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "6k1/1b3ppp/8/R7/8/2R5/5P2/6K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "ابحث عن الكش الذي يؤدي إلى مات في نقلتين.",
+      "fr": "Trouve l’échec qui mène au mat en deux."
+     },
+     "hint": {
+      "ar": "الكشات أولًا: رخ إلى الصف الثامن.",
+      "fr": "Les échecs d’abord : tour en 8e rangée."
+     },
+     "why": {
+      "ar": "Ra8+ Bxa8 Rc8#.",
+      "fr": "Ta8+ Fxa8 Tc8#."
+     },
+     "accept": [
+      "Ra8+"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما ترتيب البحث؟",
+      "fr": "Quel ordre de recherche ?"
+     },
+     "options": [
+      {
+       "ar": "كش، أكل، تهديد",
+       "fr": "Échec, capture, menace"
+      },
+      {
+       "ar": "عشوائي",
+       "fr": "Au hasard"
+      },
+      {
+       "ar": "نقلة سريعة",
+       "fr": "Coup rapide"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الأقوى أولًا.",
+      "fr": "Les plus forcés d’abord."
+     }
+    },
+    {
+     "q": {
+      "ar": "لماذا نتخيّل رد الخصم؟",
+      "fr": "Pourquoi imaginer la réponse adverse ?"
+     },
+     "options": [
+      {
+       "ar": "لنتجنب المفاجآت",
+       "fr": "Éviter les mauvaises surprises"
+      },
+      {
+       "ar": "لا ضرورة",
+       "fr": "Inutile"
+      },
+      {
+       "ar": "لنضيع الوقت",
+       "fr": "Perdre du temps"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "الحساب يمنع الأخطاء.",
+      "fr": "Calculer évite les gaffes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mid-plan",
+   "topic": "middlegame",
+   "level": 2,
+   "order": 1,
+   "title": {
+    "ar": "ضع خطة",
+    "fr": "Faire un plan"
+   },
+   "summary": {
+    "ar": "ابحث عن ضعف الخصم وابنِ خطتك عليه.",
+    "fr": "Cherche la faiblesse adverse et bâtis ton plan dessus."
+   },
+   "steps": [
+    {
+     "fen": "4k3/pp3ppp/8/3p4/8/8/PP3PPP/3R2K1 w - - 0 1",
+     "text": {
+      "ar": "خطوات الخطة: 1) ما نقاط ضعف الخصم؟ 2) أين قطعي سيئة؟ 3) كيف أهاجم الضعف؟ هنا البيدق d5 معزول: هو الهدف.",
+      "fr": "Étapes d’un plan : 1) quelles sont les faiblesses adverses ? 2) mes pièces sont-elles bien placées ? 3) comment attaquer la faiblesse ? Ici le pion d5 est isolé : c’est la cible."
+     },
+     "marks": [
+      "d5"
+     ],
+     "arrows": [
+      "d1d5"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "tap",
+     "fen": "4k3/pp3ppp/8/3p4/8/8/PP3PPP/3R2K1 w - - 0 1",
+     "answers": [
+      "d5"
+     ],
+     "prompt": {
+      "ar": "المس هدف الهجوم: البيدق المعزول للأسود.",
+      "fr": "Touche la cible : le pion isolé noir."
+     },
+     "hint": {
+      "ar": "بيدق بلا جيران.",
+      "fr": "Pion sans voisin."
+     },
+     "why": {
+      "ar": "d5 معزول: نهاجمه بالرخ.",
+      "fr": "d5 est isolé : on l’attaque à la tour."
+     },
+     "check": "isolated"
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "أول سؤال لوضع خطة؟",
+      "fr": "Première question pour un plan ?"
+     },
+     "options": [
+      {
+       "ar": "ما ضعف الخصم؟",
+       "fr": "Quelle est la faiblesse adverse ?"
+      },
+      {
+       "ar": "كم الساعة؟",
+       "fr": "Quelle heure est-il ?"
+      },
+      {
+       "ar": "أين ملكي؟ فقط",
+       "fr": "Où est mon roi ? seulement"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نبدأ بالتقييم.",
+      "fr": "On commence par évaluer."
+     }
+    },
+    {
+     "q": {
+      "ar": "أنسب هدف هنا؟",
+      "fr": "Meilleure cible ici ?"
+     },
+     "options": [
+      {
+       "ar": "البيدق المعزول",
+       "fr": "Le pion isolé"
+      },
+      {
+       "ar": "الملك",
+       "fr": "Le roi"
+      },
+      {
+       "ar": "لا شيء",
+       "fr": "Rien"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "المعزول ضعيف.",
+      "fr": "L’isolé est faible."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mid-activity",
+   "topic": "middlegame",
+   "level": 3,
+   "order": 2,
+   "title": {
+    "ar": "نشاط القطع: الرخ على الصف السابع",
+    "fr": "L’activité : la tour en 7e rangée"
+   },
+   "summary": {
+    "ar": "الرخ على الصف السابع يهاجم البيادق من الخلف.",
+    "fr": "Une tour en 7e rangée attaque les pions par derrière."
+   },
+   "steps": [
+    {
+     "fen": "6k1/pp3p1p/6p1/8/8/8/PP3PPP/3R2K1 w - - 0 1",
+     "text": {
+      "ar": "الرخ على الصف السابع (الثاني للأسود) يهاجم البيادق ويحصر الملك. يُسمّى «الرخ على السابع» وهو قوي جدًا.",
+      "fr": "Une tour en 7e rangée attaque les pions et enferme le roi. C’est une position très forte."
+     },
+     "arrows": [
+      "d1d7"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "6k1/pp3p1p/6p1/8/8/8/PP3PPP/3R2K1 w - - 0 1",
+     "goal": "san",
+     "prompt": {
+      "ar": "ضع الرخ على الصف السابع.",
+      "fr": "Place la tour en 7e rangée."
+     },
+     "hint": {
+      "ar": "عمود d مفتوح.",
+      "fr": "La colonne d est ouverte."
+     },
+     "why": {
+      "ar": "Rd7 يهاجم b7 وf7.",
+      "fr": "Td7 attaque b7 et f7."
+     },
+     "accept": [
+      "Rd7"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "لماذا الصف السابع قوي؟",
+      "fr": "Pourquoi la 7e rangée est-elle forte ?"
+     },
+     "options": [
+      {
+       "ar": "البيادق لم تتحرك وهي ضعيفة",
+       "fr": "Les pions y sont encore, faibles"
+      },
+      {
+       "ar": "لا قطع للخصم",
+       "fr": "Aucune pièce adverse"
+      },
+      {
+       "ar": "بدون سبب",
+       "fr": "Sans raison"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "أهداف كثيرة.",
+      "fr": "Nombreuses cibles."
+     }
+    },
+    {
+     "q": {
+      "ar": "ما الشرط لدخول الرخ؟",
+      "fr": "Condition pour entrer ?"
+     },
+     "options": [
+      {
+       "ar": "عمود مفتوح",
+       "fr": "Une colonne ouverte"
+      },
+      {
+       "ar": "وزير مفقود",
+       "fr": "Perdre la dame"
+      },
+      {
+       "ar": "تبييت طويل",
+       "fr": "Grand roque"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "نحتاج الطريق.",
+      "fr": "Il faut la voie."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mid-kingattack",
+   "topic": "middlegame",
+   "level": 3,
+   "order": 3,
+   "title": {
+    "ar": "الهجوم على الملك",
+    "fr": "L’attaque du roi"
+   },
+   "summary": {
+    "ar": "نتحكم بالعمود المفتوح ونصل إلى ملك الخصم.",
+    "fr": "On contrôle la colonne ouverte et on atteint le roi."
+   },
+   "steps": [
+    {
+     "fen": "3r2k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+     "text": {
+      "ar": "الملك الأسود محاصَر بالبيادق. من يسيطر على العمود المفتوح يصل إلى الصف الأخير.",
+      "fr": "Le roi noir est enfermé par ses pions. Qui contrôle la colonne ouverte atteint la dernière rangée."
+     },
+     "arrows": [
+      "d1d8"
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "move",
+     "fen": "3r2k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+     "goal": "mate",
+     "prompt": {
+      "ar": "اربح الرخ بكش مات.",
+      "fr": "Prends la tour : c’est mat."
+     },
+     "hint": {
+      "ar": "الرخ يأكل على d8.",
+      "fr": "La tour prend en d8."
+     },
+     "why": {
+      "ar": "Rxd8#: الملك محاصر ببيادقه.",
+      "fr": "Txd8# : le roi est piégé par ses pions."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "ar": "ما المفتاح هنا؟",
+      "fr": "Clé de la position ?"
+     },
+     "options": [
+      {
+       "ar": "السيطرة على العمود d",
+       "fr": "Le contrôle de la colonne d"
+      },
+      {
+       "ar": "الدفاع فقط",
+       "fr": "Se défendre seulement"
+      },
+      {
+       "ar": "لا شيء",
+       "fr": "Rien"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "العمود المفتوح يوصل للملك.",
+      "fr": "La colonne mène au roi."
+     }
+    },
+    {
+     "q": {
+      "ar": "لماذا لا يهرب الملك؟",
+      "fr": "Pourquoi le roi ne fuit-il pas ?"
+     },
+     "options": [
+      {
+       "ar": "بيادقه تسد المربعات",
+       "fr": "Ses pions bouchent les cases"
+      },
+      {
+       "ar": "لا دور له",
+       "fr": "Pas son tour"
+      },
+      {
+       "ar": "الملك لا يتحرك",
+       "fr": "Il ne bouge pas"
+      }
+     ],
+     "correct": 0,
+     "why": {
+      "ar": "المات على الصف الأخير.",
+      "fr": "Mat du couloir."
+     }
+    }
+   ]
+  }
+ ]
+}
