@@ -38,3 +38,7 @@ TESTER SUR UN TÉLÉPHONE
      (ex. glisser-déposer le dossier app sur https://app.netlify.com/drop, ou GitHub Pages), ouvrir l'adresse
      https sur le téléphone, attendre le chargement complet, puis « Ajouter à l'écran d'accueil / Installer ».
      Ensuite couper Internet et vérifier avec VERIFICATION-HORS-LIGNE.md. (Seule cette voie teste vraiment le hors-ligne mobile.)
+
+CODE SECRET ENSEIGNANT
+  Paramètres > mode enseignant > « Code secret » : définir un code de 4 à 8 chiffres. Noter le code de secours affiché une seule fois.
+  Protection locale (empêche un élève d'entrer par curiosité), pas un coffre-fort.

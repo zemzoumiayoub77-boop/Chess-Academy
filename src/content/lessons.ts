@@ -1,3 +1,4 @@
+import { englishOf } from './english'
 import { Chess, type Move } from 'chess.js'
 import { demoMovesFrom } from '../chess/game'
 import { checkerCount } from '../chess/solver'
@@ -48,9 +49,10 @@ export const TOPIC_PATH: Record<Lesson['topic'], string> = {
   pieces: '/pieces', rules: '/rules', tactics: '/tactics', strategy: '/strategy', middlegame: '/middlegame', endgames: '/endgames',
 }
 
-/** Texte dans la langue demandée. L'anglais retombe sur le français si absent. */
+/** Texte dans la langue demandée. L'anglais vient du dictionnaire english.ts ; repli sur le français (jamais attendu : un test impose 100 % de couverture). */
 export function pick(text: Text | undefined, lang: 'ar' | 'fr' | 'en'): string {
   if (!text) return ''
+  if (lang === 'en') return text.en ?? englishOf(text.fr) ?? text.fr ?? text.ar
   return text[lang] ?? text.fr ?? text.ar
 }
 

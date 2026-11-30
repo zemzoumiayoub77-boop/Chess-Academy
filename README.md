@@ -23,6 +23,9 @@ npm run package    # build + paquet de distribution
 ```
 Tests navigateur (Playwright Python) dans `tests/e2e/` : `npm run build`, `npx vite preview --port 4173 --host 127.0.0.1`, puis `python3 tests/e2e/phaseN_*.py` (certains prennent un plan exporté par `scripts/export-*-plan.ts`).
 
+## Code secret enseignant
+Paramètres → (mode enseignant) → « Code secret » : code de 4 à 8 chiffres, stocké haché. Une fois défini, le mode enseignant est demandé à chaque session, 5 erreurs = blocage de 30 s, et un **code de secours** (affiché une seule fois à la création) permet de le réinitialiser. Si le code et le code de secours sont perdus, il faut effacer les données du site (⚠ cela supprime aussi la progression : exporter avant).
+
 ## Rigueur du contenu
 chess.js est la seule autorité sur les règles. Chaque leçon et chaque problème est vérifié par des tests (coups légaux, SAN canonique, mats forcés par recherche exhaustive) et par Stockfish (`scripts/verify-*.cjs`). Les problèmes douteux ont été retirés (`scripts/puzzle-exclusions.json`).
 
@@ -31,4 +34,4 @@ Stockfish (GPL-3.0, fichiers `public/engine/`, texte de licence inclus) ; chess.
 Le code de l'application doit rester disponible avec Stockfish (GPL) : fournir le dossier `src` avec toute distribution.
 
 ## Limites connues (honnêteté)
-Voir `docs/RAPPORT-DE-TESTS.md`. En bref : testé avec Chromium/Playwright uniquement ; **installation Windows, installation Android, toucher sur vrais téléphones et plein écran réel non testés** ; niveaux de l'ordinateur ordonnés par résultats de matchs, non étalonnés en Elo ; textes arabes/français partiellement générés à partir de modèles → relecture par un enseignant nécessaire ; l'anglais couvre l'interface et les titres seulement ; pas de mot de passe pour le mode enseignant ; **pas de synchronisation automatique** (transfert par fichier uniquement) ; pas de lanceur d'exercices collectifs dédié ; en mode Deux joueurs, l'annulation d'un coup ne restitue pas le temps de la pendule ; tactiques « interférence » et « zwischenzug » non fournies.
+Voir `docs/RAPPORT-DE-TESTS.md`. En bref : testé avec Chromium/Playwright uniquement ; **installation Windows, installation Android, toucher sur vrais téléphones et plein écran réel non testés** ; niveaux de l'ordinateur ordonnés par résultats de matchs, non étalonnés en Elo ; textes arabes/français partiellement générés à partir de modèles → relecture par un enseignant nécessaire ; l'anglais des leçons, problèmes et ouvertures est une traduction automatique à relire (100 % couvert par test, mais non relu par un enseignant) ; le code secret enseignant est une protection locale (contournable par une personne experte du navigateur) ; **pas de synchronisation automatique** (transfert par fichier uniquement) ; pas de lanceur d'exercices collectifs dédié ; en mode Deux joueurs, l'annulation d'un coup ne restitue pas le temps de la pendule ; tactiques « interférence » et « zwischenzug » non fournies.

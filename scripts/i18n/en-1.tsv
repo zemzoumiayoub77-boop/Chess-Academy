@@ -1,0 +1,350 @@
+330	Promote the black pawn to a queen.
+331	a1.
+332	a1=Q.
+333	Promote the pawn to a knight.
+334	Choose the knight.
+335	a8=N.
+336	Which piece can a pawn not promote to?
+337	King
+338	Queen
+339	Not to a king.
+340	Where does promotion take place?
+341	Last rank
+342	Last rank.
+343	Usually the best choice:
+344	The queen.
+345	Five ways to draw.
+346	Insufficient material: king against king, no checkmate possible. Draw.
+347	King + bishop against king is not enough either. Other cases: stalemate, threefold repetition, 50 moves without a capture or pawn move, mutual agreement.
+348	Don't draw: give mate.
+349	Protect the queen.
+350	Qb7#.
+351	The bishop goes diagonally.
+352	Give mate rather than a draw.
+353	A mate in one exists.
+354	How many causes of draw (listed)?
+355	Stalemate, material, repetition, 50 moves, agreement.
+356	Repetition of the position:
+357	3 times
+358	10 times
+359	3 times.
+360	King + bishop against king:
+361	Draw
+362	Win
+363	Draw.
+364	Never leave your king in check.
+365	The e2 bishop is "pinned": if it moves, our king will be in check from the e8 rook. So it has no legal move.
+366	The king does not go to an attacked square. The d3 rook controls d1 and d2.
+367	Tap a legal square for the king.
+368	Not d1 or d2.
+369	The king does not enter an attacked square.
+370	You are in check: get out of it.
+371	You can take the rook.
+372	Any move that deals with the check.
+373	Tap a legal square for the white king.
+374	Away from the e file.
+375	d1, f1, d2, f2.
+376	A pinned piece:
+377	Cannot move, it protects the king
+378	Moves freely
+379	It protects the king.
+380	Does the king go to an attacked square?
+381	A piece attacks two pieces at the same time.
+382	The fork: one piece attacks two targets at once and the opponent cannot save both. The knight is the specialist.
+383	Let's look at the solution move by move.
+384	The knight goes to c7: check to the king AND attack on the queen on a8.
+385	The king must move (check comes first).
+386	The knight takes the queen: White wins a whole queen!
+387	Find the fork: a move that gives check and attacks the queen.
+388	The knight jumps to a square that attacks the king and the queen.
+389	Nc7+ is a royal fork: check on e8 and a threat on a8.
+390	What is a fork?
+391	A piece that attacks two pieces at once
+392	A piece that protects two
+393	An exchange of pieces
+394	Fork = double attack with a single piece.
+395	Why does the fork work here?
+396	Because the king must answer the check
+397	Because the queen is protected
+398	Because the knight cannot be captured
+399	The check forces the reply, and the queen falls.
+400	A piece cannot move because it protects what is behind it.
+401	A pinned piece cannot move without exposing a more valuable piece behind it (often the king). Attack it a second time to win it.
+402	The e7 knight is already pinned by the rook against the king. The bishop now attacks it a second time.
+403	Attack the pinned knight with the bishop.
+404	The bishop can go to a diagonal that passes through e7.
+405	The knight cannot move (pinned) and defends itself badly: it is lost.
+406	Why can't the e7 knight move?
+407	Because the king would then be in check
+408	Because it is blocked by pawns
+409	Because it is not its turn
+410	A move that exposes your king is illegal.
+411	How do you exploit a pinned piece?
+412	Attack it once more
+413	Ignore it
+414	Exchange the kings
+415	A pinned piece cannot flee: attack it to win it.
+416	We attack a valuable piece: it moves and the one behind falls.
+417	The skewer is the opposite of the pin: the more valuable piece is in front. It steps aside, and we take the one behind it on the same line.
+418	Bishop check on the diagonal; the black queen waits at the end of that diagonal.
+419	The king leaves the diagonal.
+420	The bishop takes the queen!
+421	Give a check that forces the king off the line and leaves the queen.
+422	The bishop goes to the diagonal of the king and the queen.
+423	Bf3+ lines up the king and the queen: the king moves, the queen falls.
+424	In a skewer, which piece is in front?
+425	The most valuable
+426	The least valuable
+427	It doesn't matter
+428	The most valuable is in front (opposite of the pin).
+429	Which pieces can skewer?
+430	Bishop, rook and queen
+431	The knight alone
+432	Only long-range pieces.
+433	A move unmasks the attack of another piece.
+434	You move a piece that was masking the line of a rook or bishop: the moving piece threatens something, and so does the unmasked piece. The opponent cannot parry everything.
+435	The knight gives check and unmasks the rook that attacks the queen on e7.
+436	Black takes the knight, but…
+437	the rook takes the queen: White wins the queen for a knight.
+438	Move the knight with check to unmask the rook.
+439	The knight masks the e file.
+440	Ng6+ unmasks the rook on e7: two threats at once.
+441	What is the key of a discovered attack?
+442	The piece that moves opens the line of another
+443	A permanent sacrifice
+444	A passed pawn
+445	You move one piece to open the line of a second.
+446	When is it strongest?
+447	When the moving piece gives check
+448	When there is no king
+449	Only in the endgame
+450	The check forces the reply: the other target cannot be saved.
+451	Two pieces give check in one move: only the king can move.
+452	In a double check you can neither block nor capture: the king must move. It is a formidable weapon for mating.
+453	The bishop leaves the e file (unmasking the rook) and gives check itself: double check.
+454	The king has no choice but to move.
+455	The rook gives mate, protected by the bishop.
+456	Find the move that gives double check.
+457	Move the bishop so that it and the rook give check.
+458	Bb5+: check from the bishop and the rook together.
+459	How do you answer a double check?
+460	By moving the king only
+461	By blocking
+462	By capturing one of the pieces
+463	You cannot parry two pieces in one move.
+464	How many pieces give check?
+465	Two
+466	One
+467	Always three
+468	The name says it: double.
+469	You deflect a defender from its task.
+470	You force a defending piece to leave a key square, by a sacrifice or a check: the target is left undefended.
+471	The queen sacrifices herself on c8 with check: the black queen guards the last rank.
+472	The black queen must take (otherwise mate).
+473	The rook mates on the rank abandoned by the defender.
+474	Sacrifice the queen to deflect the defender from the last rank.
+475	The black queen alone guards the last rank.
+476	After Qxc8, nobody guards c8 anymore: Rxc8#.
+477	What is the aim of deflection?
+478	To draw the defender away from its duty
+479	To build a castling position
+480	To change color
+481	Once deflected, the target falls.
+482	Why must Black take the queen?
+483	Because they are in check
+484	By taste
+485	They are not obliged to
+486	The check forces the reply.
+487	You attract a piece (often the king) to a bad square.
+488	Attraction: you sacrifice to force an enemy piece onto a square where it will suffer the decisive blow.
+489	The rook sacrifices itself with check.
+490	The king must take and comes to f8.
+491	The queen mates on d8.
+492	Attract the black king to f8.
+493	Sacrifice the rook with check.
+494	After Rxf8, the queen arrives on d8: mate.
+495	Difference between attraction and deflection?
+496	Attraction draws onto a square, deflection draws away
+497	None
+498	Only for pawns
+499	One attracts, the other pulls away.
+500	Which piece is attracted here?
+501	The king
+502	The king goes to f8.
+503	You capture the piece that protects our target.
+504	If a target is defended by only one piece, you first capture (or drive away) that defender, then take the target.
+505	The bishop takes c6 with check: that pawn was defending the d5 knight.
+506	The king moves.
+507	The d5 knight is no longer defended: the bishop takes it.
+508	Capture the defender with check.
+509	Who defends the d5 knight?
+510	The c6 pawn is the only defender.
+511	First step?
+512	Eliminate the defender
+513	Move the king
+514	Wait
+515	Without a defender, the target falls.
+516	Why is a check useful?
+517	It prevents the opponent from saving the target
+518	No use
+519	It always ends the game
+520	The opponent is busy with the check.
+521	A defender has two tasks: it cannot fulfil them all.
+522	The black rook protects the c5 bishop AND guards the last rank. If we take the bishop and the rook recaptures, the rank is open.
+523	We take the bishop. If the black rook recaptures…
+524	…it leaves the last rank.
+525	Rook to e8: mate!
+526	Win the bishop by exploiting an overloaded defender.
+527	The c8 rook has two tasks.
+528	Rxc5 wins a piece; if the rook recaptures, mate.
+529	What does overloaded defender mean?
+530	It must protect two targets
+531	A heavy piece
+532	An advanced pawn
+533	It cannot guard everything.
+534	What does the black rook guard?
+535	The bishop and the last rank
+536	Nothing
+537	That is its weakness.
+538	The king is locked in by its own pawns.
+539	When the king is on its last rank, blocked by its pawns, a rook or queen on that rank gives mate.
+540	The rook arrives on the last rank: mate.
+541	The rook goes to the 8th rank.
+542	The f7, g7, h7 pawns block the king's escape.
+543	Why can't the king flee?
+544	Its pawns block the way
+545	The king is immobile
+546	The rook is protected
+547	The pawns plug the squares.
+548	How to avoid it?
+549	Make an escape square ("luft")
+550	Lose a rook
+551	Trade queens
+552	An escape square protects the king.
+553	Knight and rook trap the king at the edge of the board.
+554	The knight covers two escape squares, the rook gives check on the h file and the king's pawn blocks the rest.
+555	The rook goes to h3: mate.
+556	Find Anastasia's mate.
+557	The rook goes to the h file.
+558	The e7 knight guards g8 and g6, the g7 pawn blocks.
+559	Which pieces deliver this mate?
+560	Knight and rook
+561	Two bishops
+562	Two queens
+563	Knight + rook.
+564	Where is the king?
+565	At the edge of the board
+566	The edge reduces the escape squares.
+567	A knight mates the king surrounded by its own pieces.
+568	The king is surrounded by its own pieces and cannot escape the knight's check, which can never be blocked.
+569	The knight goes to f7: mate.
+570	Find the smothered mate.
+571	The knight jumps to a square that attacks h8.
+572	The g8 rook and the pawns smother the king.
+573	Why can't the knight's check be blocked?
+574	Because it jumps
+575	Because it is fast
+576	It never can
+577	It jumps over pieces.
+578	Who smothers the king?
+579	Its own pieces
+580	The white rook
+581	Its pieces plug the squares.
+582	Rook and knight trap the king in the corner.
+583	The king is in the corner, the rook gives check next to it, protected by the knight. The name comes from the ancient Arab game.
+584	The rook goes to h7: mate.
+585	Find the Arabian mate.
+586	The knight will protect the rook.
+587	The f6 knight protects h7 and covers g8.
+588	Why doesn't the king take the rook?
+589	Because the knight protects it
+590	The rules forbid it
+591	Because it is far away
+592	The king does not take a protected piece.
+593	In the corner
+594	On the 4th rank
+595	The corner locks it in.
+596	You free a square or a line for another piece.
+597	You move a piece with check to open the queen's line, which then strikes.
+598	The rook leaves the d file with check.
+599	The queen uses the freed file: mate.
+600	Clear the d file with check.
+601	The rook moves with check.
+602	Rg3+ frees the queen: mate.
+603	What does clearance mean?
+604	Opening a line for another piece
+605	Closing a line
+606	Taking a pawn
+607	You open the road.
+608	What is the check for here?
+609	It gains a tempo
+610	It takes the piece
+611	The opponent must answer.
+612	A piece acts on a square through another piece.
+613	The rear rook supports the front rook's attack "through" it. In the series of captures, the advantage comes to us.
+614	The rook takes the queen.
+615	The black rook recaptures.
+616	The 2nd rook (which was behind) recaptures: we win the queen for a rook.
+617	Win the queen using the power of both rooks.
+618	Two rooks on the same file.
+619	The first takes, the second recaptures.
+620	What is an X-ray?
+621	Acting on a square through another piece
+622	A new piece
+623	A type of castling
+624	The rear rook backs up the front one.
+625	What do we win?
+626	Queen for rook
+627	Rook for queen
+628	Material gain.
+629	Control of the center
+630	The squares d4, e4, d5, e5 are the most important.
+631	The four central squares d4, e4, d5, e5 are the heart of the board. A central piece controls more squares.
+632	Tap one of the four central squares.
+633	Files d and e, ranks 4 and 5.
+634	These four squares form the center.
+635	Play a move that fights for the center.
+636	The d pawn, or a knight watching the center.
+637	Nf3, Nc3 and d4 act on the center.
+638	Why is the center important?
+639	Pieces radiate from there to every sector
+640	The king lives there
+641	It doesn't matter
+642	Central pieces are more active.
+643	Which square is central?
+644	e4
+645	a1
+646	h8
+647	e4 is one of the four.
+648	Development
+649	Bring out knights and bishops quickly.
+650	Develop the minor pieces (knights and bishops) first and don't move the same piece twice without a reason.
+651	Develop a minor piece.
+652	The bishop or the other knight.
+653	The remaining bishop or knight comes out to good squares.
+654	Which pieces do we develop first?
+655	Knights and bishops
+656	The rooks
+657	Minor pieces first.
+658	What should be avoided?
+659	Moving the same piece several times
+660	Developing
+661	Castling
+662	You lose time.
+663	King safety
+664	Castle early to protect the king.
+665	A king in the center is in danger. Castling puts it safe behind its pawns and brings the rook into the game.
+666	Castle to protect your king.
+667	The king goes to g1.
+668	O-O puts the king safe and activates the rook.
+669	Why castle?
+670	To protect the king and activate the rook
+671	To take pawns
+672	No reason
+673	Safety + activity.
+674	Where is the king after short castling?
+675	g1 / g8
+676	On the wing, behind the pawns.
+677	Open files
+678	A file with no pawn: a highway for the rook.
+679	An open file contains no pawn. The rook enters the enemy camp through it. Here, the c, d, e files are open.

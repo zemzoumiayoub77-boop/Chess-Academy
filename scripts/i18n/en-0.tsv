@@ -1,0 +1,330 @@
+0	Discover the 64 squares and their names.
+1	The chessboard has 64 squares: 8 files and 8 ranks. Files are lettered a to h, ranks are numbered 1 to 8.
+2	Square name = file letter + rank number. The green square is called e4.
+3	At the start, the light square is in the corner to the right of the White player. a1 is dark, h1 is light.
+4	Tap square e4.
+5	Find file e, then rank 4.
+6	e = file, 4 = rank.
+7	Tap the white king's square.
+8	The white king is on the first rank.
+9	The white king starts on e1.
+10	Play the king's pawn from e2 to e4.
+11	The pawn advances two squares on its first move.
+12	The e2 pawn has advanced to e4.
+13	How many squares does a chessboard have?
+14	32
+15	64
+16	81
+17	8 × 8 = 64 squares.
+18	How are the files named?
+19	By the letters a–h
+20	By the numbers 1–8
+21	By colors
+22	Files = letters, ranks = numbers.
+23	What color is square a1?
+24	Light
+25	Dark
+26	The light square is on White's right, so a1 is dark.
+27	Where does each piece stand before the game?
+28	Each player has 16 pieces. On the first rank: rook, knight, bishop, queen, king, bishop, knight, rook. In front of them: 8 pawns.
+29	The queen goes on her own color: white queen on d1 (light square), black queen on d8 (dark square). The king is next to her, on e1 and e8.
+30	Tap the black queen's square.
+31	The black queen is on a dark square.
+32	The black queen starts on d8.
+33	Tap a square where a white knight stands.
+34	The knights are next to the rooks.
+35	The white knights are on b1 and g1.
+36	Tap a square where a black rook stands.
+37	The rooks are in the corners.
+38	The black rooks are on a8 and h8.
+39	How many pawns does each player have?
+40	6
+41	8
+42	10
+43	8 pawns per player.
+44	Where do the rooks stand?
+45	In the corners
+46	Next to the king
+47	In front of the pawns
+48	The white queen starts on:
+49	e1
+50	d1
+51	c1
+52	The queen is on d1 and the king on e1.
+53	The most important piece: one square at a time.
+54	The king moves one square in every direction: forward, backward, sideways, diagonally. The dots show its moves.
+55	The king cannot approach the enemy king, because it would be in check. The white king cannot go to c4, d4, e4.
+56	Tap a square where the white king can go.
+57	A neighboring square.
+58	The king goes to any neighboring square.
+59	Capture the black pawn with the king.
+60	The pawn is on the diagonal.
+61	The king takes the pawn on e5 because it is not protected.
+62	Move the king one square toward the 5th rank.
+63	The 5th rank is just above.
+64	The king moves only one square.
+65	How many squares does the king move?
+66	One square
+67	Two squares
+68	As many as it wants
+69	The king is slow: one square.
+70	Can a king stand next to the other king?
+71	Yes
+72	No
+73	It would be in check: that is forbidden.
+74	What happens if the king is captured?
+75	The game ends by checkmate before that
+76	The player continues
+77	The king comes back
+78	The king is never captured: the game stops at checkmate.
+79	The most powerful piece: rook + bishop.
+80	The queen moves as many squares as she wants in a straight line: horizontal, vertical or diagonal, without jumping over a piece.
+81	The queen captures the first piece she meets, without going past it. Here she can take the d5 pawn.
+82	Tap a square where the white queen can go.
+83	Any straight line.
+84	The queen combines rook and bishop.
+85	Take the black rook with the queen.
+86	The rook is on the same rank.
+87	The queen glides horizontally and takes on g4.
+88	Put the black king in check with the queen.
+89	Look at the black king's file.
+90	The queen attacks the king from a distance.
+91	The queen combines the moves of:
+92	The rook and the bishop
+93	The knight and the pawn
+94	The king only
+95	Rook + bishop = queen.
+96	Does the queen jump over pieces?
+97	Only the knight jumps.
+98	Which is the strongest piece?
+99	The queen
+100	The knight
+101	The pawn
+102	The queen is the strongest.
+103	It goes in a straight line: horizontal and vertical.
+104	The rook moves horizontally or vertically, as many squares as you like, never diagonally.
+105	The rook does not jump. A black pawn in front of it can be captured; a white pawn behind it blocks it.
+106	Tap a square where the rook can go.
+107	Horizontally or vertically.
+108	The rook does not pass over pieces.
+109	Take the black pawn with the rook.
+110	Straight ahead.
+111	The rook takes on d5.
+112	Check the black king with the rook.
+113	File e or rank 8.
+114	The rook attacks the king along the line.
+115	The rook moves:
+116	Diagonally
+117	Along ranks and files
+118	In an L
+119	Rook: straight lines.
+120	Where do the rooks start?
+121	In the center
+122	In the corners of the board.
+123	Does the rook jump?
+124	No, except when castling (with the king).
+125	It goes diagonally and stays on its color.
+126	The bishop moves diagonally, as many squares as you like. It does not jump.
+127	Each bishop stays on the same color all game: light-squared bishop and dark-squared bishop. Each player has two.
+128	Tap a square where the bishop can go.
+129	Only diagonally.
+130	The bishop follows the diagonals.
+131	Take the black pawn with the bishop.
+132	The pawn is on the same diagonal.
+133	The bishop takes on f6.
+134	Check the black king with the bishop.
+135	Go to a diagonal of g8.
+136	The bishop attacks the king diagonally.
+137	The bishop moves:
+138	Vertically
+139	Like the knight
+140	The bishop is diagonal.
+141	Does a bishop change square color?
+142	It always stays on the same color.
+143	How many bishops per player?
+144	1
+145	2
+146	4
+147	Two bishops: light and dark.
+148	The only one that jumps: an L-shaped move.
+149	The knight moves in an L: two squares in one direction then one square at a right angle. Here are all its moves.
+150	The knight can jump over other pieces. At the start, the knight on b1 can go to a3 or c3.
+151	Tap a square where the g1 knight can go.
+152	It jumps over the pawns.
+153	From g1, the knight goes only to f3 or h3: e2 is occupied by one of its pawns.
+154	Take the black pawn with the knight.
+155	Two squares to the right and one up.
+156	An L from d4 to f5.
+157	Check the black king with the knight.
+158	Go to c7 or f6.
+159	The knight attacks e8 from c7 or f6.
+160	The knight's move looks like the letter:
+161	L
+162	T
+163	X
+164	Two squares then one.
+165	Does the knight jump?
+166	It is the only one that jumps.
+167	How many moves does a knight have in the center?
+168	12
+169	8 moves.
+170	It advances straight and captures diagonally.
+171	The pawn advances one square. On its first move it may advance two squares. It never moves backward.
+172	The pawn captures only diagonally, not straight ahead. Here the e4 pawn can take d5.
+173	A pawn cannot advance if a piece stands right in front of it.
+174	Tap a square where the e2 pawn can go.
+175	One or two squares ahead.
+176	e3 or e4.
+177	Take the black pawn.
+178	The pawn captures diagonally.
+179	e4 takes d5 diagonally.
+180	Advance a pawn two squares.
+181	Only on the first move.
+182	The pawn's first move can be two squares.
+183	The pawn captures:
+184	In front of it
+185	Behind
+186	Can the pawn move backward?
+187	Never.
+188	How many squares on the first move?
+189	1 only
+190	1 or 2
+191	3
+192	One or two.
+193	How do you capture an enemy piece?
+194	You capture an enemy piece by placing your piece on its square. The captured piece leaves the board.
+195	You do not capture your own pieces. Here the rook cannot take its own pawn or its king. Capturing is optional, except to get out of check.
+196	Take the enemy queen.
+197	The rook is on the same file.
+198	The rook takes the queen on d4.
+199	Take the black knight.
+200	Diagonally.
+201	The bishop takes on c5.
+202	Tap a square where the d1 rook can go.
+203	The king and the pawn block it.
+204	It does not jump and does not capture its own pieces.
+205	What happens to a captured piece?
+206	It is removed
+207	It goes back to its owner
+208	It leaves the game.
+209	Can you capture your own pieces?
+210	Forbidden.
+211	Can the king be captured?
+212	No, it is checkmate
+213	The game ends by checkmate.
+214	The king is threatened: you must react.
+215	When a piece threatens the king we say "check". The black king is in check from the rook.
+216	Three ways to deal with a check: 1) move the king, 2) block, 3) capture the attacking piece.
+217	Move the black king out of check.
+218	Not on the e file.
+219	The king has left the rook's line.
+220	Block with the queen.
+221	The queen goes diagonally.
+222	Qe7 blocks the check.
+223	Get out of check by taking the queen.
+224	The queen is next to the rook.
+225	Taking the attacker solves the problem.
+226	What do you say when the king is threatened?
+227	Check
+228	Mate
+229	Stalemate
+230	Check = threat.
+231	How many ways to deal with a check?
+232	5
+233	Move, block, capture.
+234	Can you leave your king in check?
+235	You must get out of check immediately.
+236	No way out: the game is won.
+237	Checkmate: the king is in check and there is no defense. Whoever mates wins.
+238	Scholar's mate: the queen on f7 is protected by the c4 bishop, the king cannot take her.
+239	Mate in one move.
+240	The last rank.
+241	Ra8: the pawns block their own king.
+242	Mate with the queen.
+243	Rank 8 or file h.
+244	The white king controls g7 and h7.
+245	Mate with the rook.
+246	The eighth rank.
+247	Rh8# and the white king covers the rest.
+248	When does the game end by mate?
+249	King in check with no defense
+250	You lose the queen
+251	No defense = mate.
+252	Who wins?
+253	The one who mates
+254	The one with the most material
+255	The one who gives checkmate.
+256	How many moves for Scholar's mate?
+257	4 for White
+258	Four: e4, Bc4, Qh5, Qxf7#.
+259	No legal move without check: draw.
+260	Stalemate: it is a player's turn, their king is not in check, but they have no legal move. Result: draw!
+261	Careful: sometimes a win is turned into a draw. Here Qg6?? gives stalemate.
+262	Mate without causing stalemate.
+263	Have the king protect the queen.
+264	Qb7# protected by the king on c6.
+265	Give mate, not stalemate.
+266	Place the protected queen near the king.
+267	Qg7# wins, Qg6 gives stalemate.
+268	The queen on the eighth rank.
+269	One move gives mate.
+270	Stalemate is:
+271	A win
+272	A draw
+273	A loss
+274	A draw.
+275	In stalemate, the king is:
+276	In check
+277	Not in check
+278	Not in check.
+279	To avoid stalemate:
+280	Leave a move to the opponent
+281	Play fast
+282	Be careful when you are close to winning.
+283	A special move: king and rook together.
+284	Castling: the king moves two squares toward the rook, and the rook jumps to the other side. It protects the king and activates the rook.
+285	Position after short castling: king on g1, rook on f1.
+286	Castle short.
+287	Play the king to g1.
+288	O-O: king g1, rook f1.
+289	Castle long.
+290	King to c1.
+291	O-O-O: king c1, rook d1.
+292	Tap a square where the white king can castle.
+293	Two squares on either side.
+294	g1 or c1.
+295	When is castling forbidden?
+296	If the king is in check
+297	Always
+298	No castling out of check or through an attacked square.
+299	Can you castle if the king has already moved?
+300	No.
+301	How far does the king move when castling?
+302	Two squares.
+303	A special rule for pawns.
+304	Black has just advanced their pawn two squares to d5, next to our e5 pawn. We can take it as if it had advanced only one square.
+305	Condition: right after the two-square advance, otherwise the right disappears.
+306	Take the d5 pawn en passant.
+307	The pawn goes to d6.
+308	exd6 e.p.
+309	Take the e4 pawn en passant.
+310	The black pawn goes to e3.
+311	dxe3 e.p.
+312	Tap the pawn's arrival square.
+313	Behind the enemy pawn.
+314	d6.
+315	En passant is done against:
+316	A pawn
+317	A knight
+318	Against a pawn only.
+319	When?
+320	Right after
+321	At any time
+322	Immediately.
+323	The enemy pawn has advanced by:
+324	The pawn that reaches the end is transformed.
+325	When a pawn reaches the last rank it becomes a queen, rook, bishop or knight (not a king). Almost always you choose the queen.
+326	This also applies to Black: the a2 pawn is about to promote.
+327	Promote the pawn to a queen.
+328	Play the pawn to a8.
+329	a8=Q.

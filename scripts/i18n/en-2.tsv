@@ -1,0 +1,281 @@
+680	Tap a square on an open file.
+681	The files without pawns: c, d, e.
+682	c, d and e have no pawns.
+683	Place a rook on an open file.
+684	Rook on c, d or e.
+685	The rook is more active on an open file.
+686	What is an open file?
+687	With no pawn at all
+688	With the king
+689	At the edge
+690	No pawn of either side.
+691	Which piece likes open files?
+692	The rook
+693	The rook is a line piece.
+694	Weak squares
+695	A square that no enemy pawn can defend any more.
+696	A weak square can no longer be attacked by an enemy pawn. Here Black has no c7 or e7 pawn left: the d6 square is weak.
+697	Tap the weak square in Black's camp.
+698	No black pawn can attack it.
+699	d6: no more c7 or e7 pawn.
+700	Why is a weak square useful?
+701	Your piece settles there, safe from pawns
+702	It wins a pawn
+703	Useless
+704	It is pawns that chase pieces away.
+705	How does a square become weak?
+706	By the advance of pawns
+707	By moving the king
+708	By castling
+709	A pawn never goes backward.
+710	Pawn structure
+711	Pawns do not go back: their placement founds the plan.
+712	A pawn protected by a pawn is solid. In the d4–e3–f2 chain, the base f2 is the usual target.
+713	Tap the pawns protected by another pawn.
+714	Look at who protects whom.
+715	d4 is protected by e3, e3 by f2.
+716	What is a pawn chain?
+717	Pawns that protect each other diagonally
+718	Pawns on the same file
+719	Isolated pawns
+720	Each protects the next.
+721	Where do you attack the chain?
+722	Its base
+723	Its head
+724	You don't attack it
+725	The base is protected by no pawn.
+726	The isolated pawn
+727	No friendly pawn on the neighboring files.
+728	An isolated pawn cannot be protected by a pawn: pieces are needed. The square in front of it is a good post for the opponent.
+729	Tap the isolated pawn.
+730	No pawn on c or e.
+731	d4 has no neighbor on c or e.
+732	What is an isolated pawn?
+733	One with no friendly pawn on neighboring files
+734	A protected pawn
+735	That is the definition.
+736	Why is it a weakness?
+737	Only pieces can defend it
+738	It doesn't move
+739	It is not a weakness
+740	Pieces are tied to its defense.
+741	Doubled pawns
+742	Two pawns of the same color on the same file.
+743	Doubled pawns get in each other's way and do not protect each other. Often a weakness, sometimes compensated by an open file.
+744	Tap the two doubled pawns.
+745	Two pawns on the same file.
+746	c3 and c4 are on the c file.
+747	What are doubled pawns?
+748	Two pawns on one file
+749	Two pawns side by side
+750	Two pawns in a corner
+751	A single file.
+752	Their flaw?
+753	They do not protect each other
+754	They advance fast
+755	None
+756	A pawn does not protect the one behind it.
+757	The passed pawn
+758	No enemy pawn in front of it or on the neighboring files.
+759	No enemy pawn can stop it, only pieces can. Pushing it toward promotion is a weapon in the endgame.
+760	Tap the passed pawn.
+761	No black pawn on c, d, e.
+762	d5 is free of any enemy pawn.
+763	When is a pawn passed?
+764	No enemy pawn in front or beside
+765	When it is protected
+766	That is the condition.
+767	What do you do with a passed pawn?
+768	Push it while supporting it
+769	Ignore it
+770	Always sacrifice it
+771	It becomes dangerous.
+772	Outposts
+773	A square protected by your pawn and unreachable by enemy pawns.
+774	A knight on d5 here: the c4 pawn protects it, and no black pawn on c or e can chase it away. It is ideal.
+775	Tap the square that is an outpost for White.
+776	Protected by the c4 pawn.
+777	d5 is protected by c4 and cannot be attacked by a black pawn.
+778	Conditions for an outpost?
+779	Protected by a pawn, cannot be driven away by a pawn
+780	In a corner
+781	Near the king
+782	Protection + safety.
+783	Which piece fits there best?
+784	The knight loves these squares.
+785	Coordination of pieces
+786	Pieces play as a team.
+787	Coordinated pieces protect each other and aim at the same goal. Castling connects the rooks and protects the king in one move.
+788	Play a move that connects the rooks and puts the king safe.
+789	Castling.
+790	After castling, the rooks communicate.
+791	What does coordinate mean?
+792	Act together toward a goal
+793	Move everything
+794	Take everything
+795	A team.
+796	How do you connect the rooks?
+797	Clear the 1st rank (development + castling)
+798	By exchanging them
+799	King in the center
+800	No more pieces between them.
+801	Positional advantages
+802	Activity, space, better structure, bishop pair.
+803	A positional advantage is small but lasting: centralized knight, bishop pair, space, better structure. You convert it later.
+804	Place the knight in the center.
+805	The d4 square.
+806	A central knight controls 8 squares.
+807	What is a positional advantage?
+808	A lasting non-material asset
+809	Winning a queen
+810	A mate
+811	Independent of the number of pieces.
+812	An example of an advantage?
+813	The bishop pair
+814	A doubled pawn
+815	The bishop pair is strong.
+816	Planning and calculation
+817	Checks first, then captures, then threats.
+818	Before every move: look for checks, then captures, then threats, and imagine the opponent's reply. Here, looking at checks reveals a mate in two.
+819	Forced check.
+820	The bishop must take.
+821	Mate on the last rank.
+822	Find the check that leads to mate in two.
+823	Checks first: rook to the 8th rank.
+824	Ra8+ Bxa8 Rc8#.
+825	What search order?
+826	Check, capture, threat
+827	At random
+828	Quick move
+829	The most forcing first.
+830	Why imagine the opponent's reply?
+831	To avoid bad surprises
+832	To waste time
+833	Calculating avoids blunders.
+834	Making a plan
+835	Look for the opponent's weakness and build your plan on it.
+836	Steps of a plan: 1) what are the opponent's weaknesses? 2) are my pieces well placed? 3) how do I attack the weakness? Here the d5 pawn is isolated: it is the target.
+837	Tap the target: the black isolated pawn.
+838	A pawn with no neighbors.
+839	d5 is isolated: we attack it with the rook.
+840	First question for a plan?
+841	What is the opponent's weakness?
+842	What time is it?
+843	Where is my king? only
+844	We start by evaluating.
+845	Best target here?
+846	The isolated pawn is weak.
+847	Activity: the rook on the 7th rank
+848	A rook on the 7th rank attacks the pawns from behind.
+849	A rook on the 7th rank attacks pawns and locks in the king. It is a very strong position.
+850	Place the rook on the 7th rank.
+851	The d file is open.
+852	Rd7 attacks b7 and f7.
+853	Why is the 7th rank strong?
+854	The pawns are still there, weak
+855	No enemy piece
+856	No reason
+857	Many targets.
+858	Condition to enter?
+859	An open file
+860	Losing the queen
+861	Long castling
+862	You need the way in.
+863	The attack on the king
+864	We control the open file and reach the king.
+865	The black king is locked in by its pawns. Whoever controls the open file reaches the last rank.
+866	Take the rook: it is mate.
+867	The rook takes on d8.
+868	Rxd8#: the king is trapped by its pawns.
+869	Key of the position?
+870	Control of the d file
+871	Only defending
+872	The file leads to the king.
+873	Why doesn't the king flee?
+874	Its pawns plug the squares
+875	Not its turn
+876	Back-rank mate.
+877	King + queen against king
+878	The simplest mate: queen and king cooperate.
+879	The queen locks the king in and the white king approaches to protect her. Here the b6 king covers a7 and b7.
+880	Careful! Qc7?? gives stalemate: the black king has no move and is not in check.
+881	Mate in one move (without stalemate!).
+882	The queen gives check on the 8th rank.
+883	Qc8#: king caught between queen and king.
+884	What danger when mating with the queen?
+885	Stalemate (draw)
+886	Don't leave the king without a move when not in check.
+887	Is the queen alone enough?
+888	No, the king is needed too
+889	Only in the corner
+890	The king protects the queen and covers squares.
+891	King + rook against king
+892	You push the king to the edge then mate.
+893	The black king is at the edge and the white king faces it (opposition). The rook gives check on the last rank.
+894	Give mate.
+895	Rook on the 8th rank.
+896	The white king covers f7, g7, h7.
+897	Where do you mate with the rook?
+898	The edge reduces the escapes.
+899	Role of our king?
+900	Cover squares and protect the rook
+901	Move away
+902	You must cooperate.
+903	Avoiding stalemate
+904	Don't turn a win into a draw.
+905	There is a mate in one, but other moves give stalemate.
+906	Counter-example: after Qg6, Black is stalemated!
+907	Mate in one (beware of stalemate).
+908	The queen goes to g7, protected by the king.
+909	Qg7#: the queen is protected by Kf6.
+910	What is stalemate?
+911	No legal move, king not in check
+912	A sacrifice
+913	The result is a draw.
+914	Leave the king a move before the mate
+915	Ignore
+916	Always check the opponent's moves.
+917	The opposition
+918	Kings face to face: whoever must move gives way.
+919	To promote, the king goes in front of its pawn. By the opposition, you force the black king to give up the key squares.
+920	Advance the king to support the pawn.
+921	The king on the 6th rank steps aside.
+922	Kd6 and Kf6 win (by the opposition).
+923	What does the opposition mean?
+924	Kings face to face with one square between them
+925	Kings touching
+926	King without a pawn
+927	Whoever must move gives way.
+928	When to use it?
+929	In a king + pawn endgame
+930	In the opening
+931	Never
+932	Pawn endgames.
+933	The Lucena position
+934	The "bridge" method in rook endgames.
+935	The pawn is on the 7th and the king in front, but the black rook gives checks. We build a "bridge" with the rook on the 4th rank.
+936	Build the bridge with the rook.
+937	Rook on the 4th rank.
+938	Rc4 protects the king from the checks afterwards.
+939	Purpose of the bridge?
+940	To block the black rook's checks
+941	To take the rook
+942	To lock in the king
+943	The check must be able to pass.
+944	Where is the pawn?
+945	On the 7th rank
+946	On the 2nd
+947	No pawn
+948	Before promotion.
+949	Pawn promotion
+950	A pawn that reaches the last rank is transformed.
+951	The pawn on the 7th rank is transformed on arriving on the 8th; you almost always choose the queen.
+952	Promote the pawn to a queen.
+953	The pawn advances to e8.
+954	The queen is the strongest piece.
+955	What do you promote to most often?
+956	Pawn
+957	Can you promote to a king?
+958	Sometimes
+959	Look for captures, checks and threats before playing.
+960	The move is played with a pawn.

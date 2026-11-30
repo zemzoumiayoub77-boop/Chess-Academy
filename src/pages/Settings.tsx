@@ -2,6 +2,7 @@ import { LANGS, useSettings } from '../state/settings'
 import { useOfflineState } from '../state/offline'
 import ProfilePanel from '../components/ProfilePanel'
 import BackupPanel from '../components/BackupPanel'
+import PinPanel from '../components/PinPanel'
 
 const btn = (active: boolean) =>
   `rounded-xl border px-4 py-2 font-semibold transition ${
@@ -48,6 +49,11 @@ export default function Settings() {
             🎓 {t('mode.teacher')}
           </button>
         </div>
+      </section>
+
+      <section className={card}>
+        <h2 className="mb-3 text-lg font-extrabold text-gold-soft">🔒 {t('pin.title')}</h2>
+        <PinPanel />
       </section>
 
       <section className={card}>
