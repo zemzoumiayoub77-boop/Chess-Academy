@@ -5,7 +5,6 @@ const en: Record<keyof typeof ar, string> = {
   appTagline: 'Offline chess learning platform',
   school: 'Collège Al Khawarizmi',
   directorate: 'El Hajeb Directorate, Morocco',
-  supervisors: 'Supervisors: Izem El Hassaine and Ayoub Zemzmi',
 
   'nav.dashboard': 'Dashboard',
   'nav.learn': 'Learn Chess',

@@ -1,7 +1,6 @@
 # Chess Academy Offline — Collège Al Khawarizmi (El Hajeb)
 
 Application web progressive (PWA) d'apprentissage des échecs, **100 % hors ligne** après la première ouverture. Arabe (par défaut, RTL), français, anglais ; thème sombre/clair ; mode enseignant et mode élève.
-Superviseurs : Izem El Hassaine, Ayoub Zemzmi.
 
 ## Sections (toutes implémentées)
 Tableau de bord · Apprendre · Pièces · Règles · Ouvertures · Tactique · Stratégie · Milieu de partie · Finales · Échiquier libre · Problèmes (140 vérifiés) · Jouer contre l'ordinateur (Stockfish local, 8 niveaux) · Deux joueurs (pendule) · Tournoi (suisse / toutes-rondes) · Progression de l'élève · Tableau de bord enseignant · Paramètres (profils, sauvegarde).

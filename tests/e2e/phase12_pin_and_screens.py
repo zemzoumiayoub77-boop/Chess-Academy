@@ -65,6 +65,19 @@ with sync_playwright() as p:
                 ov = pg.evaluate("document.documentElement.scrollWidth - window.innerWidth")
                 if ov > 1: bad.append((lang, w, r, ov))
             c2.close()
+    # menu latéral visible sur ordinateur dans les 3 langues, caché (menu ☰) sur téléphone ; plus de mention des superviseurs
+    side = []
+    for lang in ["ar", "fr", "en"]:
+        for (w, h, want) in [(1366, 768, True), (1920, 1080, True), (390, 844, False)]:
+            c3 = b.new_context(viewport={"width": w, "height": h}); q = c3.new_page()
+            q.goto(URL); q.evaluate(f"localStorage.setItem('chess-academy.settings.v1', JSON.stringify({{lang:'{lang}',theme:'dark',mode:'student'}}))")
+            q.goto(URL + "#/"); q.reload(); q.wait_for_selector("aside nav a"); q.wait_for_timeout(500)
+            box = q.locator("aside").bounding_box()
+            vis = box["x"] >= -1 and box["x"] + box["width"] <= w + 1
+            if vis != want: side.append((lang, w, box))
+            if "Izem" in q.content() or "إيزم" in q.content(): side.append((lang, w, "superviseurs"))
+            c3.close()
+    check("menu latéral : visible sur PC / caché sur téléphone (ar, fr, en)", not side, str(side))
     check(f"aucun débordement horizontal ({3*len(SIZES)*len(ROUTES)} pages)", not bad, str(bad[:8]))
     check("aucune erreur JS", not errs, str(errs[:2]))
     b.close()

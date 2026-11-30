@@ -5,7 +5,6 @@ const fr: Record<keyof typeof ar, string> = {
   appTagline: 'Plateforme d’apprentissage des échecs hors ligne',
   school: 'Collège Al Khawarizmi',
   directorate: 'Direction provinciale d’El Hajeb',
-  supervisors: 'Encadrement : Izem El Hassaine et Ayoub Zemzmi',
 
   'nav.dashboard': 'Tableau de bord',
   'nav.learn': 'Apprendre les échecs',

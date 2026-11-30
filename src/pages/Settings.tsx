@@ -77,8 +77,7 @@ export default function Settings() {
         <h2 className="mb-2 text-lg font-extrabold text-gold-soft">{t('settings.about')}</h2>
         <p>{t('appName')} · {t('school')}</p>
         <p className="text-muted">{t('directorate')}</p>
-        <p className="text-muted">{t('supervisors')}</p>
-        <p className="mt-2 text-sm text-muted">{t('settings.version')} 0.9.0</p>
+        <p className="mt-2 text-sm text-muted">{t('settings.version')} 1.0.0</p>
       </section>
     </div>
   )

@@ -21,7 +21,7 @@ export default function Layout() {
       {open && <div className="fixed inset-0 z-30 bg-black/60 lg:hidden" onClick={() => setOpen(false)} aria-hidden />}
 
       <aside
-        className={`print:hidden fixed inset-y-0 start-0 z-40 flex w-72 flex-col border-e border-line bg-surface transition-transform duration-300 lg:static lg:translate-x-0 lg:rtl:translate-x-0 ${
+        className={`print:hidden fixed inset-y-0 start-0 z-40 flex w-72 flex-col border-e border-line bg-surface transition-transform duration-300 lg:static lg:ltr:translate-x-0 lg:rtl:translate-x-0 ${
           open ? 'translate-x-0' : 'ltr:-translate-x-full rtl:translate-x-full'
         }`}
         aria-label="Navigation"
@@ -61,7 +61,6 @@ export default function Layout() {
 
         <div className="border-t border-line p-4 text-xs leading-relaxed text-muted">
           <div>{t('directorate')}</div>
-          <div>{t('supervisors')}</div>
         </div>
       </aside>
 
@@ -76,7 +75,7 @@ export default function Layout() {
             ☰
           </button>
           <button
-            className={`${pill} ${atHome ? 'invisible' : ''}`}
+            className={`${pill} ${atHome ? 'hidden' : ''}`}
             onClick={() => (window.history.length > 1 ? navigate(-1) : navigate('/'))}
             aria-label={t('nav.back')}
             data-testid="back-button"
