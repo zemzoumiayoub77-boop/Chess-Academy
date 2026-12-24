@@ -14,9 +14,12 @@
   --gold-soft: #e9cf75;
   --green: #2f6b4f;
   --green-strong: #3f8f68;
-  --danger: #e0645a;
-  --board-light: #ecdcb8;
-  --board-dark: #5f8f6b;
+  --danger: #ea7a70;
+  --blue: #6fb1d6;
+  --warn: #f0a050;
+  --green-text: #62b98d; /* vert lisible pour du texte sur fond sombre */
+  --hero: color-mix(in srgb, var(--green) 36%, var(--surface));
+  --title: #e9cf75;
 }
 [data-theme="light"] {
   --bg: #f4f1e8;
@@ -26,13 +29,29 @@
   --text: #1c2620;
   --muted: #5d6b62;
   --gold: #9a7a12;
-  --gold-soft: #b8962a;
+  --gold-soft: #7a5c05;
   --green: #2f6b4f;
   --green-strong: #25563f;
-  --danger: #c0392b;
-  --board-light: #efe3c4;
-  --board-dark: #6f9a78;
+  --danger: #b93527;
+  --blue: #22678f;
+  --warn: #a04f06;
+  --green-text: #25563f;
+  --hero: color-mix(in srgb, var(--green) 14%, var(--surface));
+  --title: #9a7a12;
 }
+
+/* Thèmes d'échiquier (sur <html>, ou sur un échantillon dans les réglages). */
+[data-board] { --board-light-fill: initial; --board-dark-fill: initial; }
+[data-board="academy"] { --board-light: #ecdcb8; --board-dark: #5f8f6b; }
+[data-board="wood"] {
+  --board-light: #f0d9b5; --board-dark: #b07f56;
+  --board-light-fill: repeating-linear-gradient(96deg, rgb(150 100 50 / .10) 0 2px, transparent 2px 9px), #f0d9b5;
+  --board-dark-fill: repeating-linear-gradient(84deg, rgb(70 35 10 / .13) 0 2px, transparent 2px 8px), #b07f56;
+}
+[data-board="ocean"] { --board-light: #e3edf4; --board-dark: #5e92b5; }
+[data-board="slate"] { --board-light: #e2e5e9; --board-dark: #8690a0; }
+[data-board="sand"] { --board-light: #fbf0d9; --board-dark: #d39a62; }
+[data-board="plum"] { --board-light: #f1e8f5; --board-dark: #9a7bb5; }
 
 @theme inline {
   --color-bg: var(--bg);
@@ -46,6 +65,10 @@
   --color-green: var(--green);
   --color-green-strong: var(--green-strong);
   --color-danger: var(--danger);
+  --color-blue: var(--blue);
+  --color-warn: var(--warn);
+  --color-title: var(--title);
+  --text-color-green-strong: var(--green-text);
   --font-sans: "Cairo Variable", "Inter Variable", system-ui, sans-serif;
 }
 
@@ -69,6 +92,13 @@ button { font-family: inherit; cursor: pointer; }
 
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .rise { animation: rise .35s ease both; }
+/* Bandeau d'en-tête : le halo part du côté du texte, de gauche à droite comme de droite à gauche. */
+.hero { background: linear-gradient(to bottom right, var(--hero), var(--surface) 60%); }
+[dir="rtl"] .hero { background: linear-gradient(to bottom left, var(--hero), var(--surface) 60%); }
+.hero-gold { --hero: color-mix(in srgb, var(--gold) 18%, var(--surface)); }
+
+@keyframes piece-slide { from { transform: translate(var(--dx), var(--dy)); } to { transform: none; } }
+.piece-slide { animation: piece-slide .2s cubic-bezier(.25,.8,.35,1) both; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }

@@ -27,7 +27,7 @@ export default function LessonsPage() {
 
   return (
     <div className="space-y-6">
-      <header className="rounded-3xl border border-line bg-gradient-to-br from-green/30 via-surface to-surface p-6">
+      <header className="rounded-3xl border border-line hero p-6">
         <h2 className="text-2xl font-extrabold">{t(heading)}</h2>
         <p className="mt-1 text-muted">{t(intro)}</p>
         <div className="mt-4 flex items-center gap-3">
@@ -42,7 +42,7 @@ export default function LessonsPage() {
 
       {levels.map((lv) => (
         <section key={lv}>
-          <h3 className="mb-3 text-lg font-extrabold text-gold-soft">{t(`level.${lv}` as TKey)}</h3>
+          <h3 className="mb-3 text-lg font-extrabold text-title">{t(`level.${lv}` as TKey)}</h3>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {lessons
               .filter((l) => l.level === lv)

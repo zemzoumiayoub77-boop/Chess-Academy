@@ -1,7 +1,12 @@
 import json, sys
+import tempfile
+SHOTDIR = tempfile.gettempdir() + "/chess-academy-shots"
 from playwright.sync_api import sync_playwright
 URL = "http://127.0.0.1:4173/"
-PLAN = json.load(open(sys.argv[1]))
+PLAN = json.load(open(sys.argv[1], encoding="utf-8"))
+# 2e argument facultatif « k/n » : partie k sur n (sans argument : toutes les ouvertures). Les contrôles généraux sont dans la partie 1.
+PART, PARTS = map(int, (sys.argv[2] if len(sys.argv) > 2 else "1/1").split("/"))
+TODO = PLAN[PART - 1::PARTS]
 results = []
 def check(name, ok, info=""):
     results.append(ok); print(("PASS" if ok else "FAIL"), name, info)
@@ -27,9 +32,9 @@ with sync_playwright() as p:
     check("Library lists 17 openings", page.locator("[data-opening]").count() == 17)
     page.click("button:has-text('افتتاحيات الأبيض')"); check("Filter white = 8", page.locator("[data-opening]").count() == 8)
     page.click("button:has-text('دفاعات الأسود')"); check("Filter black = 9", page.locator("[data-opening]").count() == 9)
-    page.screenshot(path="/tmp/shots/openings_list.png")
+    page.screenshot(path=SHOTDIR + "/openings_list.png")
 
-    for op in PLAN:
+    for op in TODO:
         page.goto(URL + f"#/opening/{op['id']}"); page.wait_for_selector("[data-testid=controls]")
         n_before = pieces(page)
         ok = True
@@ -65,8 +70,11 @@ with sync_playwright() as p:
     # persistence
     page.goto(URL + "#/openings"); page.wait_for_selector("[data-testid=known-count]")
     page.reload(); page.wait_for_selector("[data-testid=known-count]")
-    page.wait_for_function("document.querySelector('[data-testid=known-count]').innerText.startsWith('17/17')", timeout=5000)
-    check("Opening knowledge persists after reload (17/17)", True)
+    page.wait_for_function("document.querySelector('[data-testid=known-count]').innerText.startsWith('%d/17')" % len(TODO), timeout=5000)
+    check(f"Opening knowledge persists after reload ({len(TODO)}/17)", True)
+    if PART > 1:
+        check("No console errors", len(errors) == 0, str(errors[:3])); b.close()
+        print(sum(results), "/", len(results), "passed"); sys.exit(0 if all(results) else 1)
 
     # wrong move in practice, playback controls, PGN copy text
     page.goto(URL + "#/opening/italian"); page.wait_for_selector("[data-testid=controls]")
@@ -82,9 +90,9 @@ with sync_playwright() as p:
     page.click("[data-tab=practice]"); page.wait_for_selector("[data-exercise='0']")
     click(page, "a2"); click(page, "a3")
     check("Wrong theory move rejected in practice", page.locator("[data-testid=wrong]").count() == 1)
-    page.screenshot(path="/tmp/shots/opening_practice.png")
+    page.screenshot(path=SHOTDIR + "/opening_practice.png")
     page.click("[data-tab=study]"); page.locator("[data-testid=controls] button.bg-green").click()
-    page.screenshot(path="/tmp/shots/opening_study.png")
+    page.screenshot(path=SHOTDIR + "/opening_study.png")
 
     # languages
     page.select_option("[data-testid=lang-select]", "fr"); check("French idea text", "centre" in page.inner_text("[data-testid=idea]").lower() or "cavalier" in page.inner_text("[data-testid=idea]").lower() or "e4" in page.inner_text("[data-testid=idea]"))
@@ -103,10 +111,11 @@ with sync_playwright() as p:
     m.goto(URL + "#/opening/french"); m.wait_for_selector("[data-testid=controls]")
     check("Mobile: no horizontal overflow (opening)", not m.evaluate("document.documentElement.scrollWidth > window.innerWidth"))
     m.locator("[data-testid=controls] button.bg-green").tap()
-    m.screenshot(path="/tmp/shots/opening_mobile.png")
+    m.screenshot(path=SHOTDIR + "/opening_mobile.png")
     m.goto(URL + "#/openings"); m.wait_for_selector("[data-opening]")
     check("Mobile: no horizontal overflow (library)", not m.evaluate("document.documentElement.scrollWidth > window.innerWidth"))
 
     check("No console errors", len(errors) == 0, str(errors[:3]))
     b.close()
 print(sum(results), "/", len(results), "passed")
+sys.exit(0 if all(results) else 1)

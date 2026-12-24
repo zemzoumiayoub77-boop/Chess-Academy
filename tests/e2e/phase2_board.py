@@ -1,3 +1,5 @@
+import tempfile
+SHOTDIR = tempfile.gettempdir() + "/chess-academy-shots"
 from playwright.sync_api import sync_playwright
 URL = "http://127.0.0.1:4173/"
 results = []
@@ -70,7 +72,7 @@ with sync_playwright() as p:
         click(page, a); click(page, c)
     check("Checkmate detected", "كش مات! فاز الأبيض" in page.inner_text("[role=status]"), page.inner_text("[role=status]"))
     check("Board locked after mate", (click(page, "a7"), click(page, "a6"), has_piece(page, "a7"))[2])
-    page.screenshot(path="/tmp/shots/board_mate.png")
+    page.screenshot(path=SHOTDIR + "/board_mate.png")
 
     # promotion via FEN
     page.fill("#fen", "8/P6k/8/8/8/8/8/K7 w - - 0 1"); btn(page, "تحميل FEN").click()
@@ -136,6 +138,6 @@ with sync_playwright() as p:
     check("Touch tap-to-move", has_piece(m, "e4") and not has_piece(m, "e2"))
     tap("g8"); tap("f6")
     check("Touch tap-to-move (black)", has_piece(m, "f6"))
-    m.screenshot(path="/tmp/shots/board_mobile.png", full_page=False)
+    m.screenshot(path=SHOTDIR + "/board_mobile.png", full_page=False)
     b.close()
 print(sum(results), "/", len(results), "passed")

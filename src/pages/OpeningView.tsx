@@ -108,7 +108,7 @@ function View({ op }: { op: Opening }) {
       ) : (
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_400px]">
         <div className="space-y-3">
-          <ChessBoard fen={fen} orientation={flipped ? 'b' : 'w'} interactive={false} demo lastMove={last} checkSquare={check} labels={{ board: 'board', promote: '', cancel: '' }} />
+          <ChessBoard fen={fen} orientation={flipped ? 'b' : 'w'} interactive={false} demo lastMove={last} checkSquare={check} labels={{ board: t('board.label'), promote: '', cancel: '' }} />
           <div className="flex flex-wrap justify-center gap-2" data-testid="controls">
             <button className={btn} onClick={() => go(0)} disabled={ply === 0} aria-label="start">⏮</button>
             <button className={btn} onClick={() => go(ply - 1)} disabled={ply === 0}>‹ {t('lesson.prev')}</button>
@@ -160,7 +160,7 @@ function View({ op }: { op: Opening }) {
 
           {tab === 'variations' && (
             <section className="space-y-2 rounded-2xl border border-line bg-surface p-4">
-              <button className={`${btn} w-full text-start ${varIdx === null ? 'border-gold bg-green text-white' : ''}`} onClick={() => { choose(null); setTab('study') }}>{t('opening.mainLine')}</button>
+              <button className={`${btn} w-full text-start ${varIdx === null ? 'border-gold! bg-green! text-white' : ''}`} onClick={() => { choose(null); setTab('study') }}>{t('opening.mainLine')}</button>
               {op.variations.map((v, i) => (
                 <div key={i} className={`rounded-xl border p-3 ${varIdx === i ? 'border-gold' : 'border-line'}`}>
                   <button className="mb-1 w-full text-start font-extrabold hover:text-gold-soft" data-variation={i} onClick={() => { choose(i); setTab('study') }}>{pick(v.name, lang)} ›</button>

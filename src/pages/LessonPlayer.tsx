@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import type { Square } from 'chess.js'
+import { playSound } from '../board/sound'
 import ChessBoard, { type Arrow, type SquareMark } from '../components/ChessBoard'
 import { checkSquareOfFen } from '../chess/game'
 import { getLesson, pick, TOPIC_PATH } from '../content/lessons'
@@ -65,6 +66,7 @@ function Player({ lesson }: { lesson: Lesson }) {
       quizTotal: total,
     })
     setSaved(r !== null)
+    if (ok) playSound('win')
   }
 
   const restart = () => {
@@ -201,7 +203,7 @@ function StepsView({ lesson, idx, setIdx, onDone }: { lesson: Lesson; idx: numbe
         arrows={toArrows(step.arrows, GOLD)}
         marks={marks}
         checkSquare={check}
-        labels={{ board: lesson.id, promote: '', cancel: '' }}
+        labels={{ board: t('board.label'), promote: '', cancel: '' }}
       />
       <div className="space-y-4 rounded-2xl border border-line bg-surface p-5">
         <div className="text-sm font-bold text-gold-soft">{t('lesson.step')} {idx + 1} {t('lesson.of')} {lesson.steps.length}</div>
@@ -234,7 +236,7 @@ function QuizView({ lesson, index, lang, onNext }: { lesson: Lesson; index: numb
         {q.options.map((o, i) => {
           const state = !answered ? 'border-line bg-surface-2 hover:border-gold' : i === q.correct ? 'border-green-strong bg-green/30' : i === picked ? 'border-danger bg-danger/15' : 'border-line bg-surface-2 opacity-60'
           return (
-            <button key={i} data-option={i} disabled={answered} onClick={() => setPicked(i)} className={`rounded-xl border px-4 py-3 text-start font-semibold transition ${state}`}>
+            <button key={i} data-option={i} disabled={answered} onClick={() => { setPicked(i); playSound(i === q.correct ? 'good' : 'bad') }} className={`rounded-xl border px-4 py-3 text-start font-semibold transition ${state}`}>
               {pick(o, lang)}
             </button>
           )

@@ -1,7 +1,7 @@
 import json, sys
 from playwright.sync_api import sync_playwright
 URL = "http://127.0.0.1:4173/"
-PLAN = json.load(open(sys.argv[1]))
+PLAN = json.load(open(sys.argv[1], encoding="utf-8"))
 results = []
 def check(name, ok, info=""):
     results.append(ok); print(("PASS" if ok else "FAIL"), name, info)
@@ -46,6 +46,9 @@ with sync_playwright() as p:
     page.wait_for_selector("[data-testid=puzzle-solution]")
     check("reveal shows solution line", len(page.locator("[data-testid=puzzle-solution]").inner_text()) > 1)
     page.goto(URL + "#/puzzles"); page.wait_for_selector("[data-puzzle]"); page.reload(); page.wait_for_selector("[data-testid=puzzle-solved]")
+    # IndexedDB est lue après le premier affichage (« 0/140 » pendant un instant) : on attend la valeur, sans l'exiger d'emblée
+    try: page.wait_for_function(f"document.querySelector('[data-testid=puzzle-solved]').innerText.startsWith('{len(PLAN)}/{len(PLAN)}')", timeout=5000)
+    except Exception: pass
     txt = page.locator("[data-testid=puzzle-solved]").inner_text()
     # le puzzle 11 a été résolu avant d'être révélé : reste résolu ; tout est conservé après rechargement
     check("stats persisted after reload (IndexedDB)", txt.startswith(f"{len(PLAN)}/{len(PLAN)}"), txt)

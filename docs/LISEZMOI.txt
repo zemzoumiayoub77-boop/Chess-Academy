@@ -26,6 +26,7 @@ TABLETTES / TÉLÉPHONES
 LOGICIELS TIERS
   Stockfish (moteur d'échecs, WebAssembly) — licence GPL-3.0, texte dans app\engine\COPYING-GPL-3.0.txt.
   chess.js (BSD-2), React (MIT), idb (ISC), polices Cairo et Inter (OFL), tous fournis localement.
+  Pièces « Classique » : dessins de Colin M. L. Burnett (Wikimedia Commons), via react-chessboard (MIT).
   Code source de l'application : dossier « src » du projet de développement.
 
 SAUVEGARDE ET RESTAURATION : voir SAUVEGARDE.md

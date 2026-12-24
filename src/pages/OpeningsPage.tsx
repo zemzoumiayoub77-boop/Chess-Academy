@@ -33,7 +33,7 @@ export default function OpeningsPage() {
 
   return (
     <div className="space-y-6">
-      <header className="rounded-3xl border border-line bg-gradient-to-br from-green/30 via-surface to-surface p-6">
+      <header className="rounded-3xl border border-line hero p-6">
         <h2 className="text-2xl font-extrabold">{t('nav.openings')}</h2>
         <p className="mt-1 text-muted">{t('openings.intro')}</p>
         <div className="mt-4 flex flex-wrap items-center gap-2">
@@ -49,7 +49,7 @@ export default function OpeningsPage() {
         if (!items.length) return null
         return (
           <section key={lv}>
-            <h3 className="mb-3 text-lg font-extrabold text-gold-soft">{t(`diff.${lv}` as TKey)}</h3>
+            <h3 className="mb-3 text-lg font-extrabold text-title">{t(`diff.${lv}` as TKey)}</h3>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {items.map((o) => {
                 const p = progress[`opening:${o.id}`]

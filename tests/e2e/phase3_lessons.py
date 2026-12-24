@@ -1,7 +1,14 @@
 import json, sys
+import tempfile
+SHOTDIR = tempfile.gettempdir() + "/chess-academy-shots"
 from playwright.sync_api import sync_playwright
 URL = "http://127.0.0.1:4173/"
-PLAN = json.load(open(sys.argv[1]))
+PLAN = json.load(open(sys.argv[1], encoding="utf-8"))
+# 2e argument facultatif « k/n » : partie k sur n. La partie 1 joue les 17 leçons de base et tous les autres contrôles.
+PART, PARTS = map(int, (sys.argv[2] if len(sys.argv) > 2 else "1/1").split("/"))
+BASE = [l for l in PLAN if l["id"].split("-")[0] not in ("tac", "str", "mid", "end")]
+OTHERS = [l for l in PLAN if l not in BASE]
+TODO = PLAN if PARTS == 1 else BASE if PART == 1 else OTHERS[PART - 2::PARTS - 1]
 results = []
 def check(name, ok, info=""):
     results.append(ok); print(("PASS" if ok else "FAIL"), name, info)
@@ -58,10 +65,13 @@ with sync_playwright() as p:
     check("Pieces (9) + Rules (8) split", (n_p, n_r) == (9, 8), f"{n_p},{n_r}")
 
     # play every lesson with the correct answers
-    for lp in PLAN:
+    for lp in TODO:
         score = play_lesson(page, lp)
         total = len(lp["quiz"])
         check(f"Lesson {lp['id']}: full run, quiz {score}", score == f"{total}/{total}")
+    if PART > 1:
+        check("No console errors", len(errors) == 0, str(errors[:3])); b.close()
+        print(sum(results), "/", len(results), "passed"); sys.exit(0 if all(results) else 1)
     page.goto(URL + "#/learn"); page.wait_for_selector("[data-lesson]")
     page.wait_for_function("document.querySelector('[data-testid=done-count]').innerText.startsWith('17/17')", timeout=5000)
     check("All 17 lessons recorded as completed", True)
@@ -70,7 +80,7 @@ with sync_playwright() as p:
     page.reload(); page.wait_for_selector("[data-testid=done-count]")
     page.wait_for_function("document.querySelector('[data-testid=done-count]').innerText.startsWith('17/17')", timeout=5000)
     check("Progress persists after reload (IndexedDB)", True)
-    page.screenshot(path="/tmp/shots/lessons_list_done.png")
+    page.screenshot(path=SHOTDIR + "/lessons_list_done.png")
 
     # wrong answers: feedback, hint, solution reveal, failing quiz
     page.goto(URL + "#/lesson/king"); page.wait_for_selector("[data-testid=step-text]")
@@ -84,7 +94,7 @@ with sync_playwright() as p:
     check("Solution button after 2 mistakes", page.locator("button:has-text('أرني الحل')").count() == 1)
     page.locator("button:has-text('أرني الحل')").click()
     check("Solution reveals explanation", page.locator("[data-testid=feedback]").count() == 1)
-    page.screenshot(path="/tmp/shots/lesson_exercise.png")
+    page.screenshot(path=SHOTDIR + "/lesson_exercise.png")
 
     # illegal move in a move exercise does not count as an attempt / does not pass
     page.goto(URL + "#/lesson/pawn"); page.wait_for_selector("[data-testid=step-text]")
@@ -123,15 +133,16 @@ with sync_playwright() as p:
     m = b.new_context(viewport={"width":390,"height":780}, has_touch=True, is_mobile=True).new_page()
     m.goto(URL + "#/lesson/queen"); m.wait_for_selector("[data-testid=step-text]")
     check("Mobile: no horizontal overflow (lesson)", not m.evaluate("document.documentElement.scrollWidth > window.innerWidth"))
-    m.screenshot(path="/tmp/shots/lesson_mobile_steps.png")
+    m.screenshot(path=SHOTDIR + "/lesson_mobile_steps.png")
     m.locator("button:has-text('التالي')").click(); m.locator("button:has-text('إلى التمارين')").click()
     m.wait_for_selector("[data-exercise='0']")
     ex0 = [x for x in PLAN if x["id"] == "queen"][0]["exercises"][0]
     x, y = center(m, ex0["squares"][0]); m.touchscreen.tap(x, y)
     m.wait_for_selector("[data-testid=feedback]", timeout=3000)
     check("Mobile: touch tap answers exercise", True)
-    m.screenshot(path="/tmp/shots/lesson_mobile_exercise.png")
+    m.screenshot(path=SHOTDIR + "/lesson_mobile_exercise.png")
 
     check("No console errors", len(errors) == 0, str(errors[:3]))
     b.close()
 print(sum(results), "/", len(results), "passed")
+sys.exit(0 if all(results) else 1)
