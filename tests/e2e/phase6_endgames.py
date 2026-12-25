@@ -1,7 +1,7 @@
 import json, sys
 from playwright.sync_api import sync_playwright
 URL = "http://127.0.0.1:4173/"
-PLAN = json.load(open(sys.argv[1]))
+PLAN = json.load(open(sys.argv[1], encoding="utf-8"))
 results = []
 def check(name, ok, info=""):
     results.append(ok); print(("PASS" if ok else "FAIL"), name, info)

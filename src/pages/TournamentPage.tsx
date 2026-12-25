@@ -40,7 +40,7 @@ export default function TournamentPage() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      <header className="rounded-3xl border border-line bg-gradient-to-br from-green/30 via-surface to-surface p-6">
+      <header className="rounded-3xl border border-line hero p-6">
         <h2 className="text-2xl font-extrabold">{t('nav.tournament')}</h2>
         <p className="mt-1 text-muted">{t('tour.intro')}</p>
       </header>
@@ -51,7 +51,7 @@ export default function TournamentPage() {
           <input className={field} value={name} onChange={(e) => setName(e.target.value)} data-testid="tour-name" /></label>
         <div className="flex flex-wrap gap-3">
           {(['swiss', 'roundrobin'] as Format[]).map((f) => (
-            <button key={f} className={`${btn} ${format === f ? 'border-gold text-gold-soft' : ''}`} onClick={() => setFormat(f)} data-testid={`tour-format-${f}`}>{t(`tour.${f}`)}</button>
+            <button key={f} className={`${btn} ${format === f ? 'border-gold! text-gold-soft' : ''}`} onClick={() => setFormat(f)} data-testid={`tour-format-${f}`}>{t(`tour.${f}`)}</button>
           ))}
         </div>
         <label className="block"><span className="mb-1 block text-sm text-muted">{t('tour.players')}</span>
@@ -132,7 +132,7 @@ function Viewer({ tour, onChange, onBack }: { tour: Tournament; onChange: (t: To
 
       <div className="flex gap-2 print:hidden">
         {(['standings', 'rounds'] as const).map((k) => (
-          <button key={k} className={`${btn} ${tab === k ? 'border-gold text-gold-soft' : ''}`} onClick={() => setTab(k)} data-testid={`tab-${k}`}>{t(k === 'standings' ? 'tour.standings' : 'tour.roundsTab')}</button>
+          <button key={k} className={`${btn} ${tab === k ? 'border-gold! text-gold-soft' : ''}`} onClick={() => setTab(k)} data-testid={`tab-${k}`}>{t(k === 'standings' ? 'tour.standings' : 'tour.roundsTab')}</button>
         ))}
       </div>
 

@@ -53,7 +53,7 @@ function useEngine() {
 type Grade = 'best' | 'inaccuracy' | 'mistake' | 'blunder'
 interface Review { loss: number[]; best: string[]; grade: Grade[]; done: boolean }
 const gradeOf = (loss: number): Grade => (loss < 50 ? 'best' : loss < 120 ? 'inaccuracy' : loss < 250 ? 'mistake' : 'blunder')
-const GRADE_STYLE: Record<Grade, string> = { best: 'text-green-strong', inaccuracy: 'text-gold-soft', mistake: 'text-orange-400', blunder: 'text-danger' }
+const GRADE_STYLE: Record<Grade, string> = { best: 'text-green-strong', inaccuracy: 'text-gold-soft', mistake: 'text-warn', blunder: 'text-danger' }
 const GRADE_MARK: Record<Grade, string> = { best: '✓', inaccuracy: '?!', mistake: '?', blunder: '??' }
 
 export default function ComputerPage() {
@@ -82,7 +82,7 @@ export default function ComputerPage() {
   const wins = past.filter((g) => g.result === 'win').length
   return (
     <div className="mx-auto max-w-2xl space-y-6">
-      <header className="rounded-3xl border border-line bg-gradient-to-br from-green/30 via-surface to-surface p-6">
+      <header className="rounded-3xl border border-line hero p-6">
         <h2 className="text-2xl font-extrabold">{t('nav.computer')}</h2>
         <p className="mt-1 text-muted">{t('computer.intro')}</p>
         <p className="mt-2 text-xs text-muted">{t('computer.engineInfo')}</p>
@@ -93,7 +93,7 @@ export default function ComputerPage() {
           <div className="flex flex-wrap gap-2" role="group">
             {(['w', 'b', 'r'] as const).map((c) => (
               <button key={c} data-color={c} aria-pressed={setup.color === c} onClick={() => setSetup({ ...setup, color: c })}
-                className={`${btn} ${setup.color === c ? 'border-gold text-gold-soft' : ''}`}>
+                className={`${btn} ${setup.color === c ? 'border-gold! text-gold-soft' : ''}`}>
                 {t(c === 'w' ? 'computer.white' : c === 'b' ? 'computer.black' : 'computer.random')}
               </button>
             ))}
@@ -104,7 +104,7 @@ export default function ComputerPage() {
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4" role="group">
             {LEVELS.map((l) => (
               <button key={l.id} data-level={l.id} aria-pressed={setup.level === l.id} onClick={() => setSetup({ ...setup, level: l.id })}
-                className={`${btn} text-sm ${setup.level === l.id ? 'border-gold text-gold-soft' : ''}`}>
+                className={`${btn} text-sm ${setup.level === l.id ? 'border-gold! text-gold-soft' : ''}`}>
                 {l.id} · {t(`computer.level${l.id}` as TKey)}
               </button>
             ))}
@@ -301,7 +301,7 @@ function Game({ init, engine, engineState, onExit }: {
             <div className="rounded-lg bg-surface-2 p-3 text-sm" data-testid="computer-review-summary">
               <span className="me-3 text-green-strong">✓ {counts('best')}</span>
               <span className="me-3 text-gold-soft">?! {counts('inaccuracy')}</span>
-              <span className="me-3 text-orange-400">? {counts('mistake')}</span>
+              <span className="me-3 text-warn">? {counts('mistake')}</span>
               <span className="text-danger">?? {counts('blunder')}</span>
             </div>
           )}

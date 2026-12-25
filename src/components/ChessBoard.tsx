@@ -1,7 +1,10 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Chess, type PieceSymbol, type Square } from 'chess.js'
-import { defaultPieces } from 'react-chessboard'
+import PieceImage from '../board/PieceImage'
+import { playSound } from '../board/sound'
+import { slides, soundOf, type Slide } from '../board/transition'
 import { demoMovesFrom, isPromotion, legalMovesFrom } from '../chess/game'
+import { useSettings } from '../state/settings'
 
 export interface Arrow { from: Square; to: Square; color: string }
 export interface SquareMark { square: Square; color: string }
@@ -22,6 +25,8 @@ interface Props {
   arrows?: Arrow[]
   marks?: SquareMark[]
   showCoordinates?: boolean
+  /** Échiquier décoratif (accueil, aperçu) : ni son, ni sélection ; le doigt peut faire défiler la page. */
+  passive?: boolean
   onMove?: (from: Square, to: Square, promotion?: PieceSymbol) => boolean
   onArrow?: (from: Square, to: Square) => void
   onMark?: (square: Square) => void
@@ -45,13 +50,14 @@ function squareCenter(sq: Square, o: 'w' | 'b'): [number, number] {
 
 export default function ChessBoard({
   fen, orientation = 'w', interactive = true, demo = false, annotate = false, showMovesFrom = null,
-  lastMove, checkSquare, arrows = [], marks = [], showCoordinates = true,
+  lastMove, checkSquare, arrows = [], marks = [], showCoordinates = true, passive = false,
   onMove, onArrow, onMark,
   labels = { board: 'Chessboard', promote: 'Promote to', cancel: 'Cancel' },
 }: Props) {
+  const { pieceSet, animations } = useSettings()
   const boardRef = useRef<HTMLDivElement>(null)
   const [selected, setSelected] = useState<Square | null>(null)
-  const [drag, setDrag] = useState<{ from: Square; x: number; y: number; active: boolean; startX: number; startY: number } | null>(null)
+  const [drag, setDrag] = useState<{ from: Square; x: number; y: number; active: boolean; startX: number; startY: number; size: number } | null>(null)
   const [ann, setAnn] = useState<Square | null>(null)
   const [promo, setPromo] = useState<{ from: Square; to: Square } | null>(null)
 
@@ -63,14 +69,28 @@ export default function ChessBoard({
     return map
   }, [chess])
 
+  // Pièces à faire glisser vers leur nouvelle case. La pièce déposée à la main y est déjà : on ne l'anime pas.
+  const [slide, setSlide] = useState<{ n: number; list: Slide[] }>({ n: 0, list: [] })
+  const [dropped, setDropped] = useState<Square | null>(null)
+
   // Si la position change (coup joué, annulation, FEN chargée), la sélection est réinitialisée.
   const [seenFen, setSeenFen] = useState(fen)
   if (seenFen !== fen) {
     setSeenFen(fen)
+    setSlide({ n: slide.n + 1, list: animations ? slides(seenFen, fen).filter((s) => s.to !== dropped) : [] })
+    setDropped(null)
     setSelected(null)
     setDrag(null)
     setPromo(null)
   }
+
+  const heard = useRef(fen)
+  useEffect(() => {
+    if (heard.current === fen) return
+    const sound = passive ? null : soundOf(heard.current, fen)
+    heard.current = fen
+    if (sound) playSound(sound)
+  }, [fen, passive])
 
   const targets = useMemo(() => {
     const active = selected ?? showMovesFrom
@@ -105,7 +125,8 @@ export default function ChessBoard({
 
   const onPointerDown = (e: React.PointerEvent) => {
     const sq = squareAt(e.clientX, e.clientY)
-    if (!sq || promo) return
+    if (!sq || promo || passive) return
+    setDropped(null)
     // Annotations : clic droit, ou mode annotation activé.
     if (e.button === 2 || annotate) {
       e.preventDefault()
@@ -121,7 +142,7 @@ export default function ChessBoard({
     if (canPick(sq)) {
       boardRef.current?.setPointerCapture(e.pointerId)
       setSelected(sq)
-      setDrag({ from: sq, x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY, active: false })
+      setDrag({ from: sq, x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY, active: false, size: (boardRef.current?.clientWidth ?? 0) / 8 })
     } else {
       setSelected(null)
     }
@@ -136,14 +157,15 @@ export default function ChessBoard({
   const onPointerUp = (e: React.PointerEvent) => {
     if (ann) {
       const to = squareAt(e.clientX, e.clientY)
-      if (to) (to === ann ? onMark?.(to) : onArrow?.(ann, to))
+      if (to === ann) onMark?.(to)
+      else if (to) onArrow?.(ann, to)
       setAnn(null)
       return
     }
     if (!drag) return
     if (drag.active) {
       const to = squareAt(e.clientX, e.clientY)
-      if (to && to !== drag.from && !demo) attemptMove(drag.from, to)
+      if (to && to !== drag.from && !demo) { setDropped(to); attemptMove(drag.from, to) }
     }
     setDrag(null)
   }
@@ -154,7 +176,6 @@ export default function ChessBoard({
     setPromo(null)
   }
 
-  const rect = boardRef.current?.getBoundingClientRect()
   const cells = []
   for (let row = 0; row < 8; row++) {
     for (let col = 0; col < 8; col++) {
@@ -165,6 +186,8 @@ export default function ChessBoard({
       const isCapture = targets.get(sq)
       const mark = marks.find((m) => m.square === sq)
       const dragging = drag?.active && drag.from === sq
+      const from = slide.list.find((s) => s.to === sq)?.from
+      const [fx, fy] = from ? squareCenter(from, orientation) : [0, 0]
       cells.push(
         <div
           key={sq}
@@ -172,7 +195,8 @@ export default function ChessBoard({
           className="absolute"
           style={{
             left: `${col * 12.5}%`, top: `${row * 12.5}%`, width: '12.5%', height: '12.5%',
-            background: light ? 'var(--board-light)' : 'var(--board-dark)',
+            background: light ? 'var(--board-light-fill, var(--board-light))' : 'var(--board-dark-fill, var(--board-dark))',
+            zIndex: from ? 5 : undefined, // la pièce qui glisse passe au-dessus des autres cases
           }}
         >
           {(lastMove?.from === sq || lastMove?.to === sq) && <div className="absolute inset-0" style={{ background: 'rgba(212,175,55,.42)' }} />}
@@ -180,8 +204,12 @@ export default function ChessBoard({
           {checkSquare === sq && <div className="absolute inset-0" style={{ background: 'radial-gradient(circle, rgba(224,50,40,.95) 0%, rgba(224,50,40,.55) 45%, transparent 75%)' }} />}
           {mark && <div className="absolute inset-0" style={{ background: mark.color, opacity: 0.6 }} />}
           {piece && (
-            <div className="absolute inset-0 select-none" style={{ opacity: dragging ? 0.35 : 1 }}>
-              {defaultPieces[`${piece.color}${piece.type.toUpperCase()}`]({ svgStyle: { width: '100%', height: '100%' } })}
+            <div
+              key={from ? slide.n : 'still'}
+              className={`absolute inset-0 select-none ${from ? 'piece-slide' : ''}`}
+              style={{ opacity: dragging ? 0.35 : 1, '--dx': `${(fx - col - 0.5) * 100}%`, '--dy': `${(fy - row - 0.5) * 100}%` } as React.CSSProperties}
+            >
+              <PieceImage set={pieceSet} color={piece.color} type={piece.type} />
             </div>
           )}
           {isTarget && !isCapture && <div className="absolute rounded-full" style={{ left: '35%', top: '35%', width: '30%', height: '30%', background: 'rgba(20,40,30,.4)' }} />}
@@ -208,7 +236,7 @@ export default function ChessBoard({
         role="img"
         aria-label={labels.board}
         className="relative aspect-square w-full overflow-hidden rounded-lg shadow-2xl ring-4 ring-[var(--border)]"
-        style={{ touchAction: 'none', cursor: annotate ? 'crosshair' : 'pointer' }}
+        style={{ touchAction: passive ? 'auto' : 'none', cursor: passive ? 'default' : annotate ? 'crosshair' : 'pointer' }}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
@@ -217,7 +245,7 @@ export default function ChessBoard({
       >
         {cells}
 
-        <svg className="pointer-events-none absolute inset-0 h-full w-full" viewBox="0 0 8 8" aria-hidden>
+        <svg className="pointer-events-none absolute inset-0 z-10 h-full w-full" viewBox="0 0 8 8" aria-hidden>
           {arrows.map((a, i) => {
             const [x1, y1] = squareCenter(a.from, orientation)
             const [x2, y2] = squareCenter(a.to, orientation)
@@ -248,7 +276,7 @@ export default function ChessBoard({
                     data-promo={p}
                     className="h-16 w-16 rounded-xl border border-[var(--border)] bg-[var(--board-light)] hover:border-[var(--gold)] sm:h-20 sm:w-20"
                   >
-                    {defaultPieces[`${turn}${p.toUpperCase()}`]({ svgStyle: { width: '100%', height: '100%' } })}
+                    <PieceImage set={pieceSet} color={turn} type={p} />
                   </button>
                 ))}
               </div>
@@ -259,12 +287,12 @@ export default function ChessBoard({
       </div>
 
       {/* Pièce « fantôme » qui suit le doigt ou la souris pendant le glisser-déposer. */}
-      {drag?.active && rect && pieces.get(drag.from) && (
+      {drag?.active && pieces.get(drag.from) && (
         <div
           className="pointer-events-none fixed z-50"
-          style={{ left: drag.x - rect.width / 16, top: drag.y - rect.width / 16, width: rect.width / 8, height: rect.width / 8, filter: 'drop-shadow(0 6px 8px rgba(0,0,0,.5))' }}
+          style={{ left: drag.x - drag.size / 2, top: drag.y - drag.size / 2, width: drag.size, height: drag.size, filter: 'drop-shadow(0 6px 8px rgba(0,0,0,.5))' }}
         >
-          {defaultPieces[`${pieces.get(drag.from)!.color}${pieces.get(drag.from)!.type.toUpperCase()}`]({ svgStyle: { width: '100%', height: '100%' } })}
+          <PieceImage set={pieceSet} {...pieces.get(drag.from)!} />
         </div>
       )}
     </div>

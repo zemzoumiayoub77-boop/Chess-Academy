@@ -3,6 +3,7 @@ import { clearAllProgress } from '../storage/db'
 import { TOPIC_ORDER, type Summary, type TopicKey } from '../storage/summary'
 import { useSettings, type TKey } from '../state/settings'
 import { useSummaries } from '../state/summaries'
+import { displayName } from '../state/names'
 
 const TOPIC_LABEL: Record<TopicKey, TKey> = {
   pieces: 'nav.pieces', rules: 'nav.rules', openings: 'nav.openings', tactics: 'nav.tactics',
@@ -38,7 +39,7 @@ export function ProgressView({ s }: { s: Summary }) {
   return (
     <div className="space-y-4" data-testid="progress-view">
       <section className={card}>
-        <h3 className="mb-3 text-lg font-extrabold text-gold-soft">{t('progress.lessons')} — {s.lessonsDone}/{s.lessonsTotal}</h3>
+        <h3 className="mb-3 text-lg font-extrabold text-title">{t('progress.lessons')} — {s.lessonsDone}/{s.lessonsTotal}</h3>
         <div className="grid gap-3 sm:grid-cols-2">
           {TOPIC_ORDER.map((k) => <Bar key={k} label={t(TOPIC_LABEL[k])} value={s.topics[k].done} total={s.topics[k].total} />)}
         </div>
@@ -46,18 +47,18 @@ export function ProgressView({ s }: { s: Summary }) {
       </section>
       <div className="grid gap-4 sm:grid-cols-2">
         <section className={card}>
-          <h3 className="mb-3 text-lg font-extrabold text-gold-soft">{t('progress.puzzles')}</h3>
+          <h3 className="mb-3 text-lg font-extrabold text-title">{t('progress.puzzles')}</h3>
           <Bar label={t('puzzles.solved')} value={s.puzzlesSolved} total={s.puzzlesTotal} />
           <p className="mt-2 text-sm text-muted">{s.puzzleMistakes} {t('progress.mistakes')} · {s.puzzleHints} {t('progress.hints')}</p>
         </section>
         <section className={card}>
-          <h3 className="mb-3 text-lg font-extrabold text-gold-soft">{t('progress.games')}</h3>
+          <h3 className="mb-3 text-lg font-extrabold text-title">{t('progress.games')}</h3>
           <p className="text-2xl font-extrabold" data-testid="games-count">{s.games}</p>
           <p className="text-sm text-muted">{s.wins} {t('progress.wins')}</p>
         </section>
       </div>
       <section className={card}>
-        <h3 className="mb-3 text-lg font-extrabold text-gold-soft">{t('progress.activity')}</h3>
+        <h3 className="mb-3 text-lg font-extrabold text-title">{t('progress.activity')}</h3>
         <div className="flex h-28 items-end gap-1" role="img" aria-label={t('progress.activity')} dir="ltr">
           {s.activity.map((n, i) => (
             <div key={i} className="flex flex-1 flex-col items-center justify-end gap-1" title={`${days[i]} : ${n}`}>
@@ -80,8 +81,8 @@ export default function ProgressPage() {
   const s = rows[0]
   return (
     <div className="space-y-5">
-      <header className="rounded-3xl border border-line bg-gradient-to-br from-green/30 via-surface to-surface p-6">
-        <h2 className="text-2xl font-extrabold">{t('progress.title')}{s ? ` — ${s.profile.name}` : ''}</h2>
+      <header className="rounded-3xl border border-line hero p-6">
+        <h2 className="text-2xl font-extrabold">{t('progress.title')}{s ? ` — ${displayName(s.profile.name, t)}` : ''}</h2>
         <p className="mt-1 text-sm text-muted">{t('lesson.saved')}</p>
       </header>
       {loaded && s && <ProgressView s={s} />}

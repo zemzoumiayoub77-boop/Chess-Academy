@@ -21,7 +21,7 @@ export default function TwoPlayerPage() {
   if (cfg) return <Match key={cfg.preset + String(cfg.rotate)} cfg={cfg} onExit={() => setCfg(null)} />
   return (
     <div className="mx-auto max-w-2xl space-y-6">
-      <header className="rounded-3xl border border-line bg-gradient-to-br from-green/30 via-surface to-surface p-6">
+      <header className="rounded-3xl border border-line hero p-6">
         <h2 className="text-2xl font-extrabold">{t('nav.twoPlayers')}</h2>
         <p className="mt-1 text-muted">{t('two.intro')}</p>
       </header>
@@ -31,7 +31,7 @@ export default function TwoPlayerPage() {
           <div className="flex flex-wrap gap-2" role="group">
             {PRESETS.map((p) => (
               <button key={p.id} data-preset={p.id} aria-pressed={setup.preset === p.id} onClick={() => setSetup({ ...setup, preset: p.id })}
-                className={`${btn} ${setup.preset === p.id ? 'border-gold text-gold-soft' : ''}`}>
+                className={`${btn} ${setup.preset === p.id ? 'border-gold! text-gold-soft' : ''}`}>
                 {p.label ? t(p.label) : p.id}
               </button>
             ))}

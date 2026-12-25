@@ -1,6 +1,8 @@
+import { displayName } from '../state/names'
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import BackupPanel from '../components/BackupPanel'
+import Icon from '../components/Icon'
 import ProfilePanel from '../components/ProfilePanel'
 import { ProgressView, fmtDate } from './ProgressPage'
 import { backupFileName, downloadText, exportData } from '../storage/backup'
@@ -22,20 +24,20 @@ export default function TeacherPage() {
     return (
       <div className={`${card} space-y-3 text-center`}>
         <p>{t('teacher.only')}</p>
-        <button className={btn} onClick={() => setMode('teacher')} data-testid="teacher-switch">🎓 {t('teacher.switch')}</button>
+        <button className={btn} onClick={() => setMode('teacher')} data-testid="teacher-switch"><Icon name="teacher" className="me-1.5 h-5 w-5 align-[-0.2em]" />{t('teacher.switch')}</button>
       </div>
     )
   }
   return (
     <div className="space-y-5">
-      <header className="rounded-3xl border border-line bg-gradient-to-br from-gold/20 via-surface to-surface p-6">
+      <header className="rounded-3xl border border-line hero hero-gold p-6">
         <h2 className="text-2xl font-extrabold">{t('teacher.title')}</h2>
         <p className="mt-1 text-muted">{t('teacher.intro')}</p>
       </header>
 
       <section className={card}>
         <div className="mb-3 flex flex-wrap items-center gap-2">
-          <h3 className="me-auto text-lg font-extrabold text-gold-soft">{t('teacher.class')} ({rows.length})</h3>
+          <h3 className="me-auto text-lg font-extrabold text-title">{t('teacher.class')} ({rows.length})</h3>
           <button className={btn} data-testid="teacher-csv"
             onClick={() => downloadText(backupFileName('classe').replace('.json', '.csv'), classCsv(rows), 'text/csv;charset=utf-8')}>
             ⬇ {t('teacher.exportCsv')}
@@ -54,7 +56,7 @@ export default function TeacherPage() {
             <tbody>
               {rows.map((s) => (
                 <tr key={s.profile.id} className="border-b border-line/50" data-student={s.profile.name}>
-                  <td className="p-2 font-bold">👤 {s.profile.name}</td>
+                  <td className="p-2 font-bold"><Icon name="person" className="me-1.5 h-5 w-5 align-[-0.2em] text-title" />{displayName(s.profile.name, t)}</td>
                   <td className="p-2" data-col="lessons">{s.lessonsDone}/{s.lessonsTotal}</td>
                   <td className="p-2" data-col="quiz">{s.quizPct === null ? '—' : `${s.quizPct}%`}</td>
                   <td className="p-2" data-col="puzzles">{s.puzzlesSolved}/{s.puzzlesTotal}</td>
@@ -76,17 +78,17 @@ export default function TeacherPage() {
 
       {open && (
         <section data-testid="teacher-detail" className="space-y-3">
-          <h3 className="text-lg font-extrabold text-gold-soft">{open.profile.name}</h3>
+          <h3 className="text-lg font-extrabold text-title">{displayName(open.profile.name, t)}</h3>
           <ProgressView s={open} />
         </section>
       )}
 
       <section className={card}>
-        <h3 className="mb-3 text-lg font-extrabold text-gold-soft">{t('profile.label')}</h3>
+        <h3 className="mb-3 text-lg font-extrabold text-title">{t('profile.label')}</h3>
         <ProfilePanel />
       </section>
       <section className={card}>
-        <h3 className="mb-3 text-lg font-extrabold text-gold-soft">{t('backup.title')}</h3>
+        <h3 className="mb-3 text-lg font-extrabold text-title">{t('backup.title')}</h3>
         <BackupPanel onChanged={reload} />
       </section>
     </div>

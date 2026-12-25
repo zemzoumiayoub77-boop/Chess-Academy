@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { PieceSymbol, Square } from 'chess.js'
+import Icon from '../components/Icon'
 import ChessBoard, { type Arrow, type SquareMark } from '../components/ChessBoard'
 import {
   checkSquare, exportPgn, fenAt, goTo, lastMoveOf, loadFen, loadPgn, newGame, playMove,
@@ -206,7 +207,7 @@ export default function BoardPage() {
           <section className={card}>
             <div className="flex flex-wrap gap-2">
               <button className={toggle(teaching)} aria-pressed={teaching} onClick={() => setTeaching((v) => !v)}>
-                🎓 {t('board.teaching')}
+                <Icon name="teacher" className="me-1.5 h-5 w-5 align-[-0.2em]" />{t('board.teaching')}
               </button>
               <button className={toggle(annotate)} aria-pressed={annotate} onClick={() => setAnnotate((v) => !v)}>
                 ✏ {t('board.annotate')}

@@ -1,13 +1,18 @@
 import { useState } from 'react'
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { SECTIONS } from '../nav'
+import { displayName } from '../state/names'
+import Icon from './Icon'
 import { LANGS, useSettings } from '../state/settings'
 
 const pill =
-  'rounded-full border border-line bg-surface-2 px-3 py-1.5 text-sm font-semibold text-ink transition hover:border-gold hover:text-gold-soft'
+  'h-11 rounded-full border border-line bg-surface-2 px-3.5 text-sm font-semibold text-ink transition hover:border-gold hover:text-gold-soft'
+/** Bouton rond qui ne contient qu'une icône. */
+const round = `${pill} w-11 shrink-0 px-0!`
+const glyph = 'mx-auto h-5 w-5'
 
 export default function Layout() {
-  const { t, mode, setMode, theme, setTheme, lang, setLang, profiles, profileId, switchProfile } = useSettings()
+  const { t, mode, setMode, theme, setTheme, lang, setLang, profiles, profileId, switchProfile, sound, setAppearance } = useSettings()
   const [open, setOpen] = useState(false)
   const location = useLocation()
   const navigate = useNavigate()
@@ -29,7 +34,7 @@ export default function Layout() {
         <div className="flex items-center gap-3 border-b border-line p-5">
           <img src="./icons/icon-192.png" alt="" width={48} height={48} className="rounded-xl" />
           <div className="leading-tight">
-            <div className="text-lg font-extrabold text-gold-soft">{t('appName')}</div>
+            <div className="text-lg font-extrabold text-title">{t('appName')}</div>
             <div className="text-xs text-muted">{t('school')}</div>
           </div>
         </div>
@@ -48,11 +53,13 @@ export default function Layout() {
                     }`
                   }
                 >
-                  <span className="w-7 text-center text-xl text-gold-soft" aria-hidden>
-                    {s.glyph}
-                  </span>
-                  <span className="flex-1">{t(s.label)}</span>
-                  {!s.implemented && <span className="h-2 w-2 rounded-full bg-gold/60" title={t('status.planned')} />}
+                  {({ isActive }) => (
+                    <>
+                      <Icon name={s.icon} className={`h-6 w-6 shrink-0 ${isActive ? 'text-[#f3dc8b]' : 'text-title'}`} />
+                      <span className="flex-1">{t(s.label)}</span>
+                      {!s.implemented && <span className="h-2 w-2 rounded-full bg-gold/60" title={t('status.planned')} />}
+                    </>
+                  )}
                 </NavLink>
               </li>
             ))}
@@ -67,12 +74,12 @@ export default function Layout() {
       <div className="flex min-w-0 flex-1 flex-col">
         <header className="print:hidden sticky top-0 z-20 flex flex-wrap items-center gap-2 border-b border-line bg-bg/90 px-4 py-3 backdrop-blur">
           <button
-            className={`${pill} lg:hidden`}
+            className={`${round} lg:hidden`}
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? t('menu.close') : t('menu.open')}
             aria-expanded={open}
           >
-            ☰
+            <Icon name="menu" className={glyph} />
           </button>
           <button
             className={`${pill} ${atHome ? 'hidden' : ''}`}
@@ -86,22 +93,27 @@ export default function Layout() {
           <h1 className="me-auto text-lg font-extrabold">{current ? t(current.label) : t('appName')}</h1>
 
           <button
-            className={`${pill} ${mode === 'teacher' ? 'border-gold text-gold-soft' : ''}`}
+            className={`${pill} ${mode === 'teacher' ? 'border-gold! text-gold-soft!' : ''}`}
             onClick={() => setMode(mode === 'teacher' ? 'student' : 'teacher')}
             title={`${t('mode.switchTo')} ${t(mode === 'teacher' ? 'mode.student' : 'mode.teacher')}`}
+            data-testid="mode-toggle"
           >
-            {mode === 'teacher' ? '🎓' : '🧒'} {t(mode === 'teacher' ? 'mode.teacher' : 'mode.student')}
+            <Icon name={mode} className="h-5 w-5 text-title sm:me-1.5" />
+            <span className="hidden sm:inline">{t(mode === 'teacher' ? 'mode.teacher' : 'mode.student')}</span>
           </button>
           {profiles.length > 0 && (
-            <select
-              className={`${pill} max-w-36 truncate`}
-              value={profileId}
-              onChange={(e) => switchProfile(e.target.value)}
-              aria-label={t('profile.label')}
-              data-testid="profile-select"
-            >
-              {profiles.map((p) => <option key={p.id} value={p.id}>👤 {p.name}</option>)}
-            </select>
+            <span className="relative">
+              <Icon name="person" className="pointer-events-none absolute start-3 top-1/2 h-5 w-5 -translate-y-1/2 text-title" />
+              <select
+                className={`${pill} max-w-40 truncate ps-9`}
+                value={profileId}
+                onChange={(e) => switchProfile(e.target.value)}
+                aria-label={t('profile.label')}
+                data-testid="profile-select"
+              >
+                {profiles.map((p) => <option key={p.id} value={p.id}>{displayName(p.name, t)}</option>)}
+              </select>
+            </span>
           )}
           <select
             className={pill}
@@ -117,12 +129,21 @@ export default function Layout() {
             ))}
           </select>
           <button
-            className={pill}
+            className={`${round} hidden sm:block`}
+            onClick={() => setAppearance({ sound: !sound })}
+            aria-label={t(sound ? 'sound.mute' : 'sound.unmute')}
+            title={t(sound ? 'sound.mute' : 'sound.unmute')}
+            data-testid="sound-toggle"
+          >
+            <Icon name={sound ? 'sound' : 'mute'} className={glyph} />
+          </button>
+          <button
+            className={round}
             onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
             aria-label={t(theme === 'dark' ? 'theme.light' : 'theme.dark')}
             title={t(theme === 'dark' ? 'theme.light' : 'theme.dark')}
           >
-            {theme === 'dark' ? '☀' : '☾'}
+            <Icon name={theme === 'dark' ? 'sun' : 'moon'} className={glyph} />
           </button>
         </header>
 

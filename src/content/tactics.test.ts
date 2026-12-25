@@ -69,7 +69,7 @@ describe('tactiques : contenu vérifié par chess.js', () => {
     // surcharge : la ligne mate en 3 si l'adversaire reprend
     const ov = by('overloading').exercises[0] as MoveExercise
     expect(forcedMate(new Chess(ov.fen).fen(), 3).length).toBe(0) // pas un mat forcé : on gagne d'abord une pièce
-  })
+  }, 60_000) // recherche exhaustive : durée variable selon l'ordinateur
 
   it('goal doublecheck : coup accepté = vraiment 2 attaquants', () => {
     const ex = by('doublecheck') as MoveExercise

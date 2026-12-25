@@ -1,10 +1,12 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from 'react'
 import ar from '../i18n/ar'
 import { activeProfileId, createProfile, deleteProfile, listProfiles, renameProfile, setActiveProfileId, type Profile } from '../storage/db'
 import fr from '../i18n/fr'
 import en from '../i18n/en'
 import PinDialog from '../components/PinDialog'
 import { hasPin } from '../teacher/pin'
+import { DEFAULT_APPEARANCE, readAppearance, type Appearance } from '../board/appearance'
+import { setSoundEnabled } from '../board/sound'
 
 export type Lang = 'ar' | 'fr' | 'en'
 export type Theme = 'dark' | 'light'
@@ -18,7 +20,9 @@ export const LANGS: { id: Lang; label: string }[] = [
   { id: 'en', label: 'English' },
 ]
 
-interface Settings {
+interface Settings extends Appearance {
+  /** Thème d'échiquier, jeu de pièces, sons, animations (réglages de l'appareil). */
+  setAppearance: (patch: Partial<Appearance>) => void
   lang: Lang
   theme: Theme
   mode: Mode
@@ -42,13 +46,14 @@ interface Settings {
 
 const KEY = 'chess-academy.settings.v1'
 
-function load(): { lang: Lang; theme: Theme; mode: Mode } {
-  const fallback = { lang: 'ar' as Lang, theme: 'dark' as Theme, mode: 'student' as Mode }
+function load(): { lang: Lang; theme: Theme; mode: Mode } & Appearance {
+  const fallback = { lang: 'ar' as Lang, theme: 'dark' as Theme, mode: 'student' as Mode, ...DEFAULT_APPEARANCE }
   try {
     const raw = localStorage.getItem(KEY)
     if (!raw) return fallback
     const p = JSON.parse(raw)
     return {
+      ...readAppearance(p),
       lang: ['ar', 'fr', 'en'].includes(p.lang) ? p.lang : fallback.lang,
       theme: p.theme === 'light' ? 'light' : 'dark',
       // avec un code enseignant, le mode enseignant n'est jamais conservé d'une session à l'autre
@@ -75,11 +80,14 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     void reloadProfiles()
   }, [reloadProfiles])
 
-  useEffect(() => {
+  // Avant l'affichage : langue, sens, thème et couleurs de l'échiquier sont justes dès la première image.
+  useLayoutEffect(() => {
     const root = document.documentElement
     root.lang = state.lang
     root.dir = dir
     root.dataset.theme = state.theme
+    root.dataset.board = state.boardTheme
+    setSoundEnabled(state.sound)
     const meta = document.querySelector('meta[name="theme-color"]')
     meta?.setAttribute('content', state.theme === 'dark' ? '#14211b' : '#f4f1e8')
     try {
@@ -94,6 +102,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
       ...state,
       dir,
       setLang: (lang) => setState((s) => ({ ...s, lang })),
+      setAppearance: (patch) => setState((s) => ({ ...s, ...patch })),
       setTheme: (theme) => setState((s) => ({ ...s, theme })),
       setMode: (mode) => {
         if (mode === 'teacher' && pinSet && state.mode !== 'teacher') { setAsking(true); return }

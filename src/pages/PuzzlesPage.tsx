@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Chess, type PieceSymbol, type Square } from 'chess.js'
 import ChessBoard from '../components/ChessBoard'
+import { playSound } from '../board/sound'
 import { checkSquareOfFen } from '../chess/game'
 import { forcedMate } from '../chess/solver'
 import { PUZZLES, getPuzzle, type Puzzle } from '../content/puzzles'
@@ -41,7 +42,7 @@ function PuzzleList() {
   const first = PUZZLES.find((p) => !stats[p.id]?.solved) ?? PUZZLES[0]
   return (
     <div className="space-y-6">
-      <header className="rounded-3xl border border-line bg-gradient-to-br from-green/30 via-surface to-surface p-6">
+      <header className="rounded-3xl border border-line hero p-6">
         <h2 className="text-2xl font-extrabold">{t('nav.puzzles')}</h2>
         <p className="mt-1 text-muted">{t('puzzles.intro')}</p>
         <div className="mt-4 flex flex-wrap items-center gap-4 text-sm font-bold" data-testid="puzzle-stats">
@@ -54,7 +55,7 @@ function PuzzleList() {
       <div className="flex flex-wrap gap-2" role="group" aria-label={t('puzzles.level')}>
         {([0, 1, 2, 3] as const).map((l) => (
           <button key={l} onClick={() => setLevel(l)} aria-pressed={level === l}
-            className={`${btn} ${level === l ? 'border-gold text-gold-soft' : ''}`}>
+            className={`${btn} ${level === l ? 'border-gold! text-gold-soft' : ''}`}>
             {l === 0 ? t('puzzles.all') : `${t('puzzles.level')} ${l}`}
           </button>
         ))}
@@ -141,12 +142,14 @@ function PuzzlePlayer({ puzzle, onRetry }: { puzzle: Puzzle; onRetry: () => void
     try { mv = c.move({ from, to, promotion }) } catch { return false }
     if (!isGood(mv.san)) {
       setWrong(true); setPartial(false); setMistakes((m) => m + 1)
+      playSound('bad')
       return false
     }
     setWrong(false); setFen(c.fen()); setLast({ from: mv.from, to: mv.to })
     const done = mateN ? c.isCheckmate() : k + 1 >= puzzle.solution.length
     if (done) {
       setPhase('solved'); setPartial(false)
+      playSound('good', 0.25)
       finish(true, false, mistakes, hints)
       return true
     }
@@ -181,7 +184,7 @@ function PuzzlePlayer({ puzzle, onRetry }: { puzzle: Puzzle; onRetry: () => void
           lastMove={last}
           checkSquare={check}
           onMove={onMove}
-          labels={{ board: 'board', promote: t('board.promote'), cancel: t('board.cancel') }}
+          labels={{ board: t('board.label'), promote: t('board.promote'), cancel: t('board.cancel') }}
         />
         <div className="space-y-4 rounded-2xl border border-line bg-surface p-5" data-testid="puzzle-panel">
           <div className="text-sm font-bold text-gold-soft">

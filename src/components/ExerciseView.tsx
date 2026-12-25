@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Chess, type PieceSymbol, type Square } from 'chess.js'
 import ChessBoard, { type Arrow, type SquareMark } from './ChessBoard'
+import { playSound } from '../board/sound'
 import { checkSquareOfFen } from '../chess/game'
 import { acceptedMoves, acceptedSquares, isExerciseCorrectMove, pick } from '../content/lessons'
 import type { Exercise } from '../content/types'
@@ -40,9 +41,11 @@ export default function ExerciseView({
       const c = new Chess(fen)
       c.move({ from, to, promotion })
       setFen(c.fen()); setLast({ from, to }); setStatus('solved'); setWrong(false)
+      playSound('good', 0.18)
       return true
     }
     setAttempts((a) => a + 1); setWrong(true)
+    playSound('bad')
     return false
   }
 
@@ -50,8 +53,10 @@ export default function ExerciseView({
     if (exercise.type !== 'tap' || done) return
     if (acceptedSquares(exercise).includes(sq)) {
       setMarks([{ square: sq, color: GREEN }]); setStatus('solved'); setWrong(false)
+      playSound('good')
     } else {
       setMarks([{ square: sq, color: RED }]); setAttempts((a) => a + 1); setWrong(true)
+      playSound('bad')
     }
   }
 
@@ -79,7 +84,7 @@ export default function ExerciseView({
         arrows={arrows}
         onMove={onMove}
         onMark={onMark}
-        labels={{ board: 'board', promote: t('board.promote'), cancel: t('board.cancel') }}
+        labels={{ board: t('board.label'), promote: t('board.promote'), cancel: t('board.cancel') }}
       />
       <div className="space-y-4 rounded-2xl border border-line bg-surface p-5" data-exercise={index}>
         <div className="text-sm font-bold text-gold-soft">{t('lesson.exercise')} {index + 1} {t('lesson.of')} {count}</div>

@@ -27,7 +27,7 @@ export default function PinDialog({ t, onSuccess, onCancel, onRecovered }: { t: 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4" role="dialog" aria-modal="true" aria-label={t('pin.title')} data-testid="pin-dialog">
       <form onSubmit={submit} className="w-full max-w-sm space-y-4 rounded-2xl border border-line bg-surface p-6 shadow-2xl">
-        <h2 className="text-xl font-extrabold text-gold-soft">🔒 {t(rec ? 'pin.recoveryLabel' : 'pin.enter')}</h2>
+        <h2 className="text-xl font-extrabold text-title">🔒 {t(rec ? 'pin.recoveryLabel' : 'pin.enter')}</h2>
         {rec ? (
           <input ref={ref} className="w-full rounded-xl border border-line bg-surface-2 px-3 py-3 text-center font-mono text-lg tracking-widest uppercase" value={code} maxLength={12} autoComplete="off" onChange={(e) => setCode(e.target.value)} data-testid="pin-recovery" dir="ltr" />
         ) : (

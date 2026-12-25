@@ -1,3 +1,4 @@
+import Icon from '../components/Icon'
 import { useLocation } from 'react-router-dom'
 import { SECTIONS } from '../nav'
 import { useSettings } from '../state/settings'
@@ -11,7 +12,7 @@ export default function Placeholder() {
   return (
     <div className="mx-auto mt-10 max-w-xl rounded-3xl border border-line bg-surface p-8 text-center">
       <div className="text-6xl text-gold-soft" aria-hidden>
-        {section?.glyph ?? '♟'}
+        <Icon name={section?.icon ?? 'piece-p'} className="h-16 w-16" />
       </div>
       <h2 className="mt-4 text-2xl font-extrabold">{section ? t(section.label) : ''}</h2>
       <p className="mt-2 font-bold text-gold-soft">{t('placeholder.title')}</p>

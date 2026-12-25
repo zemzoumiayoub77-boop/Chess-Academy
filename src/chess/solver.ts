@@ -12,14 +12,37 @@ export function materialBalance(fen: string): number {
   return total
 }
 
-/** Coups qui donnent mat immédiatement. */
+/** Coups qui donnent mat immédiatement (chess.js suffixe « # » si et seulement si la position est mat). */
 export function mateInOne(fen: string): Move[] {
-  const c = new Chess(fen)
-  return c.moves({ verbose: true }).filter((m) => {
-    const d = new Chess(fen)
-    d.move(m.san)
-    return d.isCheckmate()
-  })
+  return new Chess(fen).moves({ verbose: true }).filter((m) => m.san.endsWith('#'))
+}
+
+/** Échecs d'abord : l'ordre ne change pas le résultat, seulement la vitesse. */
+const checksFirst = (sans: string[]) => [...sans.filter((s) => s.endsWith('+')), ...sans.filter((s) => !s.endsWith('+'))]
+
+/** Le camp au trait peut-il forcer le mat en au plus n coups ? S'arrête à la première preuve. */
+function canForceMate(c: Chess, n: number): boolean {
+  const sans = c.moves()
+  if (sans.some((s) => s.endsWith('#'))) return true
+  if (n <= 1) return false
+  return checksFirst(sans).some((san) => forcesMateAfter(c, san, n))
+}
+
+/** Après `san`, toutes les défenses perdent-elles en au plus n − 1 coups ? S'arrête à la première réfutation. */
+function forcesMateAfter(c: Chess, san: string, n: number): boolean {
+  c.move(san)
+  const replies = c.moves()
+  // aucune réponse : mat (réussi) ou pat (raté)
+  const ok = replies.length === 0
+    ? c.inCheck()
+    : n > 1 && replies.every((r) => {
+      c.move(r)
+      const forced = canForceMate(c, n - 1)
+      c.undo()
+      return forced
+    })
+  c.undo()
+  return ok
 }
 
 /**
@@ -29,21 +52,12 @@ export function mateInOne(fen: string): Move[] {
 export function forcedMate(fen: string, n: number): Move[] {
   if (n <= 1) return mateInOne(fen)
   const c = new Chess(fen)
-  const out: Move[] = []
-  for (const m of c.moves({ verbose: true })) {
-    const d = new Chess(fen)
-    d.move(m.san)
-    if (d.isCheckmate()) { out.push(m); continue }
-    const replies = d.moves()
-    if (replies.length === 0) continue // pat : pas un mat
-    const all = replies.every((r) => {
-      const e = new Chess(d.fen())
-      e.move(r)
-      return forcedMate(e.fen(), n - 1).length > 0
-    })
-    if (all) out.push(m)
-  }
-  return out
+  return c.moves({ verbose: true }).filter((m) => forcesMateAfter(c, m.san, n))
+}
+
+/** Preuve exhaustive pour un seul coup : bien plus rapide que de chercher tous les coups gagnants. */
+export function isForcedMateMove(fen: string, san: string, n: number): boolean {
+  return forcesMateAfter(new Chess(fen), san, n)
 }
 
 /** Nombre de pièces qui donnent échec au roi du camp au trait. */

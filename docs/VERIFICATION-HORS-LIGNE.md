@@ -13,4 +13,6 @@
 9. [ ] Exporter une sauvegarde `.json`, puis la ré-importer (mode fusion).
 10. [ ] Mode enseignant → plein écran sur une leçon (touche F11 ou bouton).
 11. [ ] Téléphone : tourner l'écran, vérifier que l'échiquier se déplace au toucher.
+12. [ ] Paramètres → « Échiquier et sons » : changer de thème et de pièces, « Tester le son » (écouter vraiment), puis couper les sons : jouer un coup ne fait plus de bruit.
+13. [ ] Téléphone : sur l'accueil, faire défiler la page avec le doigt posé sur l'échiquier.
 Si une étape échoue hors ligne alors qu'elle marche en ligne : noter la section et la signaler.

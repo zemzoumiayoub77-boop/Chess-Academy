@@ -1,7 +1,7 @@
 import json, sys, os, tempfile
 from playwright.sync_api import sync_playwright
 URL = "http://127.0.0.1:4173/"
-PLAN = json.load(open(sys.argv[1]))
+PLAN = json.load(open(sys.argv[1], encoding="utf-8"))
 results = []
 def check(name, ok, info=""):
     results.append(ok); print(("PASS" if ok else "FAIL"), name, info)
@@ -49,7 +49,7 @@ with sync_playwright() as p:
     check("Yassine sees only his own progress (1/140, not 2 or 3)", "1/140" in t and "2/140" not in t and "3/140" not in t)
     page.reload(); page.wait_for_selector("[data-testid=progress-view]")
     check("active profile persists after reload", "Yassine" in page.locator("h2").first.inner_text())
-    page.locator("[data-testid=profile-select]").select_option(label="👤 Amina"); page.wait_for_timeout(600)
+    page.locator("[data-testid=profile-select]").select_option(label="Amina"); page.wait_for_timeout(600)
     check("header profile switcher changes the displayed progress", "Amina" in page.locator("h2").first.inner_text() and "2/140" in solved_text(page).replace(" ", ""))
 
     page.goto(URL + "#/teacher")

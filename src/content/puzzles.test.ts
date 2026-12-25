@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { Chess } from 'chess.js'
 import { PUZZLES } from './puzzles'
-import { forcedMate } from '../chess/solver'
+import { isForcedMateMove } from '../chess/solver'
 
 describe('problèmes', () => {
   it('au moins 100 problèmes, ids et positions uniques', () => {
@@ -26,7 +26,7 @@ describe('problèmes', () => {
     if (p.theme[0].startsWith('mate-in-')) {
       it(`${p.id} : mat en ${p.theme[0].slice(8)} prouvé par recherche exhaustive`, () => {
         const n = Number(p.theme[0].slice(8))
-        expect(forcedMate(p.fen, n).map((m) => m.san)).toContain(p.solution[0])
+        expect(isForcedMateMove(p.fen, p.solution[0], n)).toBe(true)
         const c = new Chess(p.fen)
         for (const m of p.solution) c.move(m)
         expect(c.isCheckmate()).toBe(true)
